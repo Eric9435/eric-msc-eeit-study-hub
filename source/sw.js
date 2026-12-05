@@ -1,7 +1,7 @@
 /* Network-first versioned PWA: online changes must never be masked by stale exercise JS. */
-const CACHE='eeit-verified-exercise-pdfs-v17';
+const CACHE='eeit-verified-exercise-pdfs-v18-control-mcq';
 const CORE=[
- './','./index.html','./styles.css','./app.js','./visuals.mjs',
+ './','./index.html','./control-mcq.html','./data/control-mcq-bank.json','./styles.css','./app.js','./visuals.mjs',
  './cloud.css','./brand-ui.css','./inline-solutions.css','./a4-paper.css','./source-library.css','./source-library.mjs',
  './visuals.css','./cloud.js','./assets/eeit-study-hub-logo.webp',
  './data/content.json','./data/verified-expansion.json',
