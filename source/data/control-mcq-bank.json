@@ -2016,7 +2016,10 @@
       ],
       "correct": 0,
       "hint": "det(λI−A).",
-      "solution": "λ²−(−1)(1)=λ²+1."
+      "solution": "WHY — ဘာကြောင့်လဲ\nOscillator matrix ရဲ့ eigenvalues ကို characteristic determinant နဲ့ရှာမယ်။\n\nSTEP-BY-STEP SOLUTION\nA=[[0,1],[−1,0]], λI−A=[[λ,−1],[1,λ]]. det=λ²−(−1)(1)=λ²+1.\n\nVERIFICATION — ပြန်စစ်ခြင်း\nTrace=0, det A=1, consistent with polynomial.",
+      "why": "Oscillator matrix ရဲ့ eigenvalues ကို characteristic determinant နဲ့ရှာမယ်။",
+      "steps": "A=[[0,1],[−1,0]], λI−A=[[λ,−1],[1,λ]]. det=λ²−(−1)(1)=λ²+1.",
+      "verification": "Trace=0, det A=1, consistent with polynomial."
     },
     {
       "id": 102,
@@ -2030,7 +2033,10 @@
       ],
       "correct": 3,
       "hint": "λ²=−1.",
-      "solution": "Distinct imaginary roots."
+      "solution": "WHY — ဘာကြောင့်လဲ\nλ²=−1 ဖြစ်ရင် imaginary roots ရတယ်။\n\nSTEP-BY-STEP SOLUTION\nλ²+1=0 ⇒ λ=±i. The two roots are distinct.\n\nVERIFICATION — ပြန်စစ်ခြင်း\ni²+1=0 and (−i)²+1=0.",
+      "why": "λ²=−1 ဖြစ်ရင် imaginary roots ရတယ်။",
+      "steps": "λ²+1=0 ⇒ λ=±i. The two roots are distinct.",
+      "verification": "i²+1=0 and (−i)²+1=0."
     },
     {
       "id": 103,
@@ -2044,7 +2050,10 @@
       ],
       "correct": 2,
       "hint": "v₂=iv₁.",
-      "solution": "Av=[i,−1]ᵀ=iv."
+      "solution": "WHY — ဘာကြောင့်လဲ\nEigenvector ရှာဖို့ (A−iI)v=0 ကိုဖြေပါ။\n\nSTEP-BY-STEP SOLUTION\nFirst row −iv₁+v₂=0 ⇒ v₂=iv₁. Choose v₁=1, v₂=i.\n\nVERIFICATION — ပြန်စစ်ခြင်း\nA[1,i]ᵀ=[i,−1]ᵀ=i[1,i]ᵀ.",
+      "why": "Eigenvector ရှာဖို့ (A−iI)v=0 ကိုဖြေပါ။",
+      "steps": "First row −iv₁+v₂=0 ⇒ v₂=iv₁. Choose v₁=1, v₂=i.",
+      "verification": "A[1,i]ᵀ=[i,−1]ᵀ=i[1,i]ᵀ."
     },
     {
       "id": 104,
@@ -2058,7 +2067,10 @@
       ],
       "correct": 1,
       "hint": "Pure imaginary simple.",
-      "solution": "Bounded nondecaying oscillation."
+      "solution": "WHY — ဘာကြောင့်လဲ\nContinuous-time system မှာ simple imaginary roots က bounded oscillation ဖြစ်စေတယ်။\n\nSTEP-BY-STEP SOLUTION\nEigenvalues ±i have Re λ=0, AM=GM=1. No positive real part or defective boundary root.\n\nVERIFICATION — ပြန်စစ်ခြင်း\ne^(At) is a rotation matrix with norm1; nonzero state does not decay.",
+      "why": "Continuous-time system မှာ simple imaginary roots က bounded oscillation ဖြစ်စေတယ်။",
+      "steps": "Eigenvalues ±i have Re λ=0, AM=GM=1. No positive real part or defective boundary root.",
+      "verification": "e^(At) is a rotation matrix with norm1; nonzero state does not decay."
     },
     {
       "id": 105,
@@ -2072,7 +2084,10 @@
       ],
       "correct": 0,
       "hint": "e^(At)=I cos t+A sin t.",
-      "solution": "Multiply rotation matrix by x₀."
+      "solution": "WHY — ဘာကြောင့်လဲ\nMatrix exponential ကို A²=−I ဖြစ်တာ သုံးပြီး sine/cosine အဖြစ်ခွဲနိုင်တယ်။\n\nSTEP-BY-STEP SOLUTION\ne^(At)=I cos t+A sin t=[[cos t,sin t],[−sin t,cos t]]. Multiply x₀=[1,1]ᵀ.\n\nVERIFICATION — ပြန်စစ်ခြင်း\nAt t=0 get [1,1]ᵀ; differentiating gives ẋ₁=x₂ and ẋ₂=−x₁.",
+      "why": "Matrix exponential ကို A²=−I ဖြစ်တာ သုံးပြီး sine/cosine အဖြစ်ခွဲနိုင်တယ်။",
+      "steps": "e^(At)=I cos t+A sin t=[[cos t,sin t],[−sin t,cos t]]. Multiply x₀=[1,1]ᵀ.",
+      "verification": "At t=0 get [1,1]ᵀ; differentiating gives ẋ₁=x₂ and ẋ₂=−x₁."
     },
     {
       "id": 106,
@@ -2086,7 +2101,10 @@
       ],
       "correct": 0,
       "hint": "Diagonal.",
-      "solution": "Read diagonal."
+      "solution": "WHY — ဘာကြောင့်လဲ\nDiagonal matrix ရဲ့ eigenvalues က diagonal entries တွေပါ။\n\nSTEP-BY-STEP SOLUTION\np(λ)=(λ−1)(λ+2); λ₁=1, λ₂=−2.\n\nVERIFICATION — ပြန်စစ်ခြင်း\nSum −1=trace(A); product −2=det(A).",
+      "why": "Diagonal matrix ရဲ့ eigenvalues က diagonal entries တွေပါ။",
+      "steps": "p(λ)=(λ−1)(λ+2); λ₁=1, λ₂=−2.",
+      "verification": "Sum −1=trace(A); product −2=det(A)."
     },
     {
       "id": 107,
@@ -2100,7 +2118,10 @@
       ],
       "correct": 3,
       "hint": "First coordinate.",
-      "solution": "Av=v."
+      "solution": "WHY — ဘာကြောင့်လဲ\nDiagonal system မှာ coordinate axes တွေက eigenvector directions ဖြစ်တယ်။\n\nSTEP-BY-STEP SOLUTION\nFor λ=1, (A−I)=diag(0,−3). Thus v₂=0; choose v₁=1.\n\nVERIFICATION — ပြန်စစ်ခြင်း\nA[1,0]ᵀ=[1,0]ᵀ=1·v.",
+      "why": "Diagonal system မှာ coordinate axes တွေက eigenvector directions ဖြစ်တယ်။",
+      "steps": "For λ=1, (A−I)=diag(0,−3). Thus v₂=0; choose v₁=1.",
+      "verification": "A[1,0]ᵀ=[1,0]ᵀ=1·v."
     },
     {
       "id": 108,
@@ -2114,7 +2135,10 @@
       ],
       "correct": 2,
       "hint": "Diagonal exponential.",
-      "solution": "Each coordinate evolves independently."
+      "solution": "WHY — ဘာကြောင့်လဲ\nDecoupled system ရဲ့ states တစ်ခုချင်းစီ exponential နဲ့ evolve လုပ်တယ်။\n\nSTEP-BY-STEP SOLUTION\nẋ₁=x₁, ẋ₂=−2x₂. With both initial values1, x₁=eᵗ, x₂=e⁻²ᵗ.\n\nVERIFICATION — ပြန်စစ်ခြင်း\nAt t=0 both states equal1; derivatives match original equations.",
+      "why": "Decoupled system ရဲ့ states တစ်ခုချင်းစီ exponential နဲ့ evolve လုပ်တယ်။",
+      "steps": "ẋ₁=x₁, ẋ₂=−2x₂. With both initial values1, x₁=eᵗ, x₂=e⁻²ᵗ.",
+      "verification": "At t=0 both states equal1; derivatives match original equations."
     },
     {
       "id": 109,
@@ -2128,7 +2152,10 @@
       ],
       "correct": 1,
       "hint": "One positive root.",
-      "solution": "eᵗ grows."
+      "solution": "WHY — ဘာကြောင့်လဲ\nSystem stability ဆိုတာ initial state အားလုံးအတွက် စစ်ရတာပါ။\n\nSTEP-BY-STEP SOLUTION\nλ=1 has positive real part. Choose x₀=[ε,0]ᵀ, then x(t)=[εeᵗ,0]ᵀ.\n\nVERIFICATION — ပြန်စစ်ခြင်း\nEven arbitrarily small nonzero ε eventually grows beyond any fixed bound.",
+      "why": "System stability ဆိုတာ initial state အားလုံးအတွက် စစ်ရတာပါ။",
+      "steps": "λ=1 has positive real part. Choose x₀=[ε,0]ᵀ, then x(t)=[εeᵗ,0]ᵀ.",
+      "verification": "Even arbitrarily small nonzero ε eventually grows beyond any fixed bound."
     },
     {
       "id": 110,
@@ -2142,7 +2169,10 @@
       ],
       "correct": 0,
       "hint": "Avoid unstable mode.",
-      "solution": "x₁(0)=0; x₂ decays."
+      "solution": "WHY — ဘာကြောင့်လဲ\nUnstable mode ကို မ excite လုပ်တဲ့ initial state ကတော့ decay လုပ်နိုင်တယ်။\n\nSTEP-BY-STEP SOLUTION\nSet x₁(0)=0, x₂(0)=1. Then x₁(t)=0 and x₂(t)=e⁻²ᵗ.\n\nVERIFICATION — ပြန်စစ်ခြင်း\nThis particular trajectory converges; it does not change overall system instability.",
+      "why": "Unstable mode ကို မ excite လုပ်တဲ့ initial state ကတော့ decay လုပ်နိုင်တယ်။",
+      "steps": "Set x₁(0)=0, x₂(0)=1. Then x₁(t)=0 and x₂(t)=e⁻²ᵗ.",
+      "verification": "This particular trajectory converges; it does not change overall system instability."
     },
     {
       "id": 111,
@@ -2156,7 +2186,10 @@
       ],
       "correct": 0,
       "hint": "Distinct eigenvalues linked.",
-      "solution": "Jordan blocks cannot join different eigenvalues."
+      "solution": "WHY — ဘာကြောင့်လဲ\nTriangular matrix ဖြစ်တိုင်း Jordan canonical form မဟုတ်ဘူး။\n\nSTEP-BY-STEP SOLUTION\nA=[[0,1],[0,−1]] links two distinct diagonal eigenvalues by a nonzero superdiagonal. A Jordan block must have the same eigenvalue throughout.\n\nVERIFICATION — ပြန်စစ်ခြင်း\nDistinct eigenvalues imply diagonalizable; Jordan form is diag(0,−1) up to order.",
+      "why": "Triangular matrix ဖြစ်တိုင်း Jordan canonical form မဟုတ်ဘူး။",
+      "steps": "A=[[0,1],[0,−1]] links two distinct diagonal eigenvalues by a nonzero superdiagonal. A Jordan block must have the same eigenvalue throughout.",
+      "verification": "Distinct eigenvalues imply diagonalizable; Jordan form is diag(0,−1) up to order."
     },
     {
       "id": 112,
@@ -2170,7 +2203,10 @@
       ],
       "correct": 3,
       "hint": "Triangular.",
-      "solution": "Diagonal."
+      "solution": "WHY — ဘာကြောင့်လဲ\nUpper triangular matrix ဆိုတော့ diagonal ဖတ်ရုံပါ။\n\nSTEP-BY-STEP SOLUTION\ndet(λI−A)=λ(λ+1). Roots are 0 and −1.\n\nVERIFICATION — ပြန်စစ်ခြင်း\nTrace=−1, determinant=0.",
+      "why": "Upper triangular matrix ဆိုတော့ diagonal ဖတ်ရုံပါ။",
+      "steps": "det(λI−A)=λ(λ+1). Roots are 0 and −1.",
+      "verification": "Trace=−1, determinant=0."
     },
     {
       "id": 113,
@@ -2184,7 +2220,10 @@
       ],
       "correct": 2,
       "hint": "Simple.",
-      "solution": "AM=GM=1."
+      "solution": "WHY — ဘာကြောင့်လဲ\nSimple root တစ်ခုမှာ algebraic and geometric multiplicity တူတယ်။\n\nSTEP-BY-STEP SOLUTION\nFor λ=0, A has rank1 and size2, so GM=2−1=1. Characteristic factor λ appears once, AM=1.\n\nVERIFICATION — ပြန်စစ်ခြင်း\nker(A) consists of [a,0]ᵀ, a one-dimensional space.",
+      "why": "Simple root တစ်ခုမှာ algebraic and geometric multiplicity တူတယ်။",
+      "steps": "For λ=0, A has rank1 and size2, so GM=2−1=1. Characteristic factor λ appears once, AM=1.",
+      "verification": "ker(A) consists of [a,0]ᵀ, a one-dimensional space."
     },
     {
       "id": 114,
@@ -2198,7 +2237,10 @@
       ],
       "correct": 1,
       "hint": "ẋ₂=−x₂.",
-      "solution": "Scalar exponential."
+      "solution": "WHY — ဘာကြောင့်လဲ\nSecond row မှာ x₂ independent ဖြစ်လို့ scalar ODE အရင်ဖြေပါ။\n\nSTEP-BY-STEP SOLUTION\nẋ₂=−x₂. With x₂(0)=b, solution is be⁻ᵗ.\n\nVERIFICATION — ပြန်စစ်ခြင်း\nDifferentiate: −be⁻ᵗ=−x₂; x₂(0)=b.",
+      "why": "Second row မှာ x₂ independent ဖြစ်လို့ scalar ODE အရင်ဖြေပါ။",
+      "steps": "ẋ₂=−x₂. With x₂(0)=b, solution is be⁻ᵗ.",
+      "verification": "Differentiate: −be⁻ᵗ=−x₂; x₂(0)=b."
     },
     {
       "id": 115,
@@ -2212,7 +2254,10 @@
       ],
       "correct": 0,
       "hint": "Integrate ẋ₁=x₂.",
-      "solution": "Bounded; x₁→a+b not generally zero."
+      "solution": "WHY — ဘာကြောင့်လဲ\nx₂ ရပြီးမှ ẋ₁=x₂ ကို integrate လုပ်ပါ။\n\nSTEP-BY-STEP SOLUTION\nx₁(t)=a+∫₀ᵗbe⁻τdτ=a+b(1−e⁻ᵗ). x₂(t)=be⁻ᵗ.\n\nVERIFICATION — ပြန်စစ်ခြင်း\nBoth bounded; limit [a+b,0]ᵀ may be nonzero. Simple zero mode ⇒ marginal.",
+      "why": "x₂ ရပြီးမှ ẋ₁=x₂ ကို integrate လုပ်ပါ။",
+      "steps": "x₁(t)=a+∫₀ᵗbe⁻τdτ=a+b(1−e⁻ᵗ). x₂(t)=be⁻ᵗ.",
+      "verification": "Both bounded; limit [a+b,0]ᵀ may be nonzero. Simple zero mode ⇒ marginal."
     },
     {
       "id": 116,
@@ -2226,7 +2271,10 @@
       ],
       "correct": 0,
       "hint": "Superdiagonal one.",
-      "solution": "Single size-2 block."
+      "solution": "WHY — ဘာကြောင့်လဲ\nNilpotent Jordan block မှာ diagonal zero နဲ့ superdiagonal one ပါတယ်။\n\nSTEP-BY-STEP SOLUTION\nA=[[0,1],[0,0]]=J₂(0). It is already canonical.\n\nVERIFICATION — ပြန်စစ်ခြင်း\nA²=0 while A≠0; one size-2 block.",
+      "why": "Nilpotent Jordan block မှာ diagonal zero နဲ့ superdiagonal one ပါတယ်။",
+      "steps": "A=[[0,1],[0,0]]=J₂(0). It is already canonical.",
+      "verification": "A²=0 while A≠0; one size-2 block."
     },
     {
       "id": 117,
@@ -2240,7 +2288,10 @@
       ],
       "correct": 3,
       "hint": "p(λ)=λ².",
-      "solution": "Zero twice."
+      "solution": "WHY — ဘာကြောင့်လဲ\nEigenvalues of triangular A က diagonal နှစ်ခုစလုံး zero ပါ။\n\nSTEP-BY-STEP SOLUTION\np(λ)=det[[λ,−1],[0,λ]]=λ² ⇒ λ=0 repeated twice.\n\nVERIFICATION — ပြန်စစ်ခြင်း\nAM=2 equals matrix dimension.",
+      "why": "Eigenvalues of triangular A က diagonal နှစ်ခုစလုံး zero ပါ။",
+      "steps": "p(λ)=det[[λ,−1],[0,λ]]=λ² ⇒ λ=0 repeated twice.",
+      "verification": "AM=2 equals matrix dimension."
     },
     {
       "id": 118,
@@ -2254,7 +2305,10 @@
       ],
       "correct": 2,
       "hint": "rank A=1.",
-      "solution": "Nullity=1."
+      "solution": "WHY — ဘာကြောင့်လဲ\nGM က root multiplicity မဟုတ်ဘဲ nullspace dimension ပါ။\n\nSTEP-BY-STEP SOLUTION\nAv=0 ⇒ v₂=0 with v₁ free. rank A=1; GM=2−1=1.\n\nVERIFICATION — ပြန်စစ်ခြင်း\nOnly multiples of [1,0]ᵀ are eigenvectors.",
+      "why": "GM က root multiplicity မဟုတ်ဘဲ nullspace dimension ပါ။",
+      "steps": "Av=0 ⇒ v₂=0 with v₁ free. rank A=1; GM=2−1=1.",
+      "verification": "Only multiples of [1,0]ᵀ are eigenvectors."
     },
     {
       "id": 119,
@@ -2268,7 +2322,10 @@
       ],
       "correct": 1,
       "hint": "A²=0.",
-      "solution": "e^(At)=I+tA."
+      "solution": "WHY — ဘာကြောင့်လဲ\nNilpotent A ရဲ့ exponential series က finite polynomial ဖြစ်တယ်။\n\nSTEP-BY-STEP SOLUTION\nA²=0 ⇒ e^(At)=I+tA=[[1,t],[0,1]]. Multiply [a,b]ᵀ to obtain [a+bt,b]ᵀ.\n\nVERIFICATION — ပြန်စစ်ခြင်း\nDerivative=[b,0]ᵀ=Ax; initial [a,b]ᵀ.",
+      "why": "Nilpotent A ရဲ့ exponential series က finite polynomial ဖြစ်တယ်။",
+      "steps": "A²=0 ⇒ e^(At)=I+tA=[[1,t],[0,1]]. Multiply [a,b]ᵀ to obtain [a+bt,b]ᵀ.",
+      "verification": "Derivative=[b,0]ᵀ=Ax; initial [a,b]ᵀ."
     },
     {
       "id": 120,
@@ -2282,7 +2339,10 @@
       ],
       "correct": 0,
       "hint": "Defective boundary root.",
-      "solution": "b≠0 produces unbounded growth."
+      "solution": "WHY — ဘာကြောင့်လဲ\nZero eigenvalue မှာ defective Jordan block ရှိရင် polynomial growth ဖြစ်တယ်။\n\nSTEP-BY-STEP SOLUTION\nAM2>GM1. For b≠0, x₁(t)=a+bt grows linearly without bound.\n\nVERIFICATION — ပြန်စစ်ခြင်း\nChoose x₀=[0,ε]ᵀ; any nonzero ε leads to arbitrarily large x₁.",
+      "why": "Zero eigenvalue မှာ defective Jordan block ရှိရင် polynomial growth ဖြစ်တယ်။",
+      "steps": "AM2>GM1. For b≠0, x₁(t)=a+bt grows linearly without bound.",
+      "verification": "Choose x₀=[0,ε]ᵀ; any nonzero ε leads to arbitrarily large x₁."
     },
     {
       "id": 121,
@@ -2296,7 +2356,10 @@
       ],
       "correct": 0,
       "hint": "Expand det(sI−A).",
-      "solution": "Characteristic polynomial; trace −2, determinant 1."
+      "solution": "WHY — ဘာကြောင့်လဲ\nCharacteristic polynomial က system eigenvalues နှင့် Hurwitz test နှစ်ခုအတွက် အခြေခံဖြစ်တယ်။\n\nSTEP-BY-STEP SOLUTION\nUse sI−A=[[s,−1,0,0],[1,s+1,−1,−1],[0,0,s,−1],[−1,−1,2,s+1]]. Block elimination gives (s²+s+1)(s²+s+2)−(s+1)² = s⁴+2s³+3s²+s+1.\n\nVERIFICATION — ပြန်စစ်ခြင်း\nDirect symbolic determinant confirms p; trace=−2, det A=1.",
+      "why": "Characteristic polynomial က system eigenvalues နှင့် Hurwitz test နှစ်ခုအတွက် အခြေခံဖြစ်တယ်။",
+      "steps": "Use sI−A=[[s,−1,0,0],[1,s+1,−1,−1],[0,0,s,−1],[−1,−1,2,s+1]]. Block elimination gives (s²+s+1)(s²+s+2)−(s+1)² = s⁴+2s³+3s²+s+1.",
+      "verification": "Direct symbolic determinant confirms p; trace=−2, det A=1."
     },
     {
       "id": 122,
@@ -2310,7 +2373,10 @@
       ],
       "correct": 3,
       "hint": "Alternate coefficients.",
-      "solution": "Hurwitz rows alternate odd/even descending coefficients."
+      "solution": "WHY — ဘာကြောင့်လဲ\nHurwitz matrix က polynomial coefficients ကို alternating order နဲ့ စုစည်းထားတာပါ။\n\nSTEP-BY-STEP SOLUTION\nFor p=s⁴+a₃s³+a₂s²+a₁s+a₀, H=[[a₃,a₁,0,0],[1,a₂,a₀,0],[0,a₃,a₁,0],[0,1,a₂,a₀]]. First two rows are as asked.\n\nVERIFICATION — ပြန်စစ်ခြင်း\nThe remaining rows are right-shifted versions of first two.",
+      "why": "Hurwitz matrix က polynomial coefficients ကို alternating order နဲ့ စုစည်းထားတာပါ။",
+      "steps": "For p=s⁴+a₃s³+a₂s²+a₁s+a₀, H=[[a₃,a₁,0,0],[1,a₂,a₀,0],[0,a₃,a₁,0],[0,1,a₂,a₀]]. First two rows are as asked.",
+      "verification": "The remaining rows are right-shifted versions of first two."
     },
     {
       "id": 123,
@@ -2324,7 +2390,10 @@
       ],
       "correct": 2,
       "hint": "det[[2,1],[1,3]].",
-      "solution": "6−1=5."
+      "solution": "WHY — ဘာကြောင့်လဲ\nΔ₂ ဆိုတာ Hurwitz matrix ရဲ့ leading 2×2 determinant ပါ။\n\nSTEP-BY-STEP SOLUTION\nFor a₃=2,a₂=3,a₁=1,a₀=1, Δ₂=det[[2,1],[1,3]]=6−1=5.\n\nVERIFICATION — ပြန်စစ်ခြင်း\nΔ₂>0, one required Hurwitz inequality.",
+      "why": "Δ₂ ဆိုတာ Hurwitz matrix ရဲ့ leading 2×2 determinant ပါ။",
+      "steps": "For a₃=2,a₂=3,a₁=1,a₀=1, Δ₂=det[[2,1],[1,3]]=6−1=5.",
+      "verification": "Δ₂>0, one required Hurwitz inequality."
     },
     {
       "id": 124,
@@ -2338,7 +2407,10 @@
       ],
       "correct": 1,
       "hint": "a₃a₂a₁−a₁²−a₃²a₀.",
-      "solution": "6−1−4=1."
+      "solution": "WHY — ဘာကြောင့်လဲ\nΔ₃ ကို leading 3×3 minor ကနေတွက်ပါ။\n\nSTEP-BY-STEP SOLUTION\ndet[[2,1,0],[1,3,1],[0,2,1]]=2(3−2)−1(1−0)=1.\n\nVERIFICATION — ပြန်စစ်ခြင်း\nEquivalent formula a₃a₂a₁−a₁²−a₃²a₀=6−1−4=1.",
+      "why": "Δ₃ ကို leading 3×3 minor ကနေတွက်ပါ။",
+      "steps": "det[[2,1,0],[1,3,1],[0,2,1]]=2(3−2)−1(1−0)=1.",
+      "verification": "Equivalent formula a₃a₂a₁−a₁²−a₃²a₀=6−1−4=1."
     },
     {
       "id": 125,
@@ -2352,7 +2424,10 @@
       ],
       "correct": 0,
       "hint": "Δ₄=a₀Δ₃.",
-      "solution": "All leading minors positive."
+      "solution": "WHY — ဘာကြောင့်လဲ\nReal monic polynomial Hurwitz ဖြစ်ဖို့ leading principal minors အားလုံး positive ဖြစ်ရမယ်။\n\nSTEP-BY-STEP SOLUTION\nΔ₁=2; Δ₂=5; Δ₃=1; Δ₄=a₀Δ₃=1. All strictly positive.\n\nVERIFICATION — ပြန်စစ်ခြင်း\nHurwitz criterion certifies every root has Re λ<0, so autonomous LTI system is exponential.",
+      "why": "Real monic polynomial Hurwitz ဖြစ်ဖို့ leading principal minors အားလုံး positive ဖြစ်ရမယ်။",
+      "steps": "Δ₁=2; Δ₂=5; Δ₃=1; Δ₄=a₀Δ₃=1. All strictly positive.",
+      "verification": "Hurwitz criterion certifies every root has Re λ<0, so autonomous LTI system is exponential."
     },
     {
       "id": 126,
@@ -2366,7 +2441,10 @@
       ],
       "correct": 0,
       "hint": "Alternate odd/even.",
-      "solution": "Rows shift by one."
+      "solution": "WHY — ဘာကြောင့်လဲ\nCubic Hurwitz matrix မှာ odd/even coefficient rows ပြီး shift လုပ်ရတယ်။\n\nSTEP-BY-STEP SOLUTION\np=s³+a₂s²+a₁s+a₀ ⇒ first row [a₂,a₀,0], second [1,a₁,0], third [0,a₂,a₀].\n\nVERIFICATION — ပြန်စစ်ခြင်း\nΔ₁=a₂ and Δ₃=a₀(a₂a₁−a₀).",
+      "why": "Cubic Hurwitz matrix မှာ odd/even coefficient rows ပြီး shift လုပ်ရတယ်။",
+      "steps": "p=s³+a₂s²+a₁s+a₀ ⇒ first row [a₂,a₀,0], second [1,a₁,0], third [0,a₂,a₀].",
+      "verification": "Δ₁=a₂ and Δ₃=a₀(a₂a₁−a₀)."
     },
     {
       "id": 127,
@@ -2380,7 +2458,10 @@
       ],
       "correct": 3,
       "hint": "2×2 determinant.",
-      "solution": "det[[a₂,a₀],[1,a₁]]."
+      "solution": "WHY — ဘာကြောင့်လဲ\nΔ₂ က first two rows and columns determinant ပါ။\n\nSTEP-BY-STEP SOLUTION\nΔ₂=det[[a₂,a₀],[1,a₁]]=a₂a₁−a₀.\n\nVERIFICATION — ပြန်စစ်ခြင်း\nFor a₂=6,a₁=11,a₀=6, Δ₂=60>0.",
+      "why": "Δ₂ က first two rows and columns determinant ပါ။",
+      "steps": "Δ₂=det[[a₂,a₀],[1,a₁]]=a₂a₁−a₀.",
+      "verification": "For a₂=6,a₁=11,a₀=6, Δ₂=60>0."
     },
     {
       "id": 128,
@@ -2394,7 +2475,10 @@
       ],
       "correct": 2,
       "hint": "All minors positive.",
-      "solution": "Δ₁=a₂,Δ₂=a₂a₁−a₀,Δ₃=a₀Δ₂."
+      "solution": "WHY — ဘာကြောင့်လဲ\nCubic coefficients positive ဖြစ်ရုံနဲ့ မလုံလောက်ဘူး။\n\nSTEP-BY-STEP SOLUTION\nRequire Δ₁=a₂>0, Δ₂=a₂a₁−a₀>0, Δ₃=a₀Δ₂>0. This implies a₀>0 and also a₁>0.\n\nVERIFICATION — ပြန်စစ်ခြင်း\nAll three inequalities are equivalent to strict Hurwitz conditions.",
+      "why": "Cubic coefficients positive ဖြစ်ရုံနဲ့ မလုံလောက်ဘူး။",
+      "steps": "Require Δ₁=a₂>0, Δ₂=a₂a₁−a₀>0, Δ₃=a₀Δ₂>0. This implies a₀>0 and also a₁>0.",
+      "verification": "All three inequalities are equivalent to strict Hurwitz conditions."
     },
     {
       "id": 129,
@@ -2408,7 +2492,10 @@
       ],
       "correct": 1,
       "hint": "Check product.",
-      "solution": "(s+1)(s+2)(s+3)."
+      "solution": "WHY — ဘာကြောင့်လဲ\nCandidate polynomial တစ်ခုချင်းကို Hurwitz inequality ဖြင့်ရွေးနိုင်တယ်။\n\nSTEP-BY-STEP SOLUTION\nFor s³+6s²+11s+6, a₂=6,a₁=11,a₀=6. Δ₂=66−6=60; Δ₃=360.\n\nVERIFICATION — ပြန်စစ်ခြင်း\nFactor (s+1)(s+2)(s+3); every root negative.",
+      "why": "Candidate polynomial တစ်ခုချင်းကို Hurwitz inequality ဖြင့်ရွေးနိုင်တယ်။",
+      "steps": "For s³+6s²+11s+6, a₂=6,a₁=11,a₀=6. Δ₂=66−6=60; Δ₃=360.",
+      "verification": "Factor (s+1)(s+2)(s+3); every root negative."
     },
     {
       "id": 130,
@@ -2422,7 +2509,10 @@
       ],
       "correct": 0,
       "hint": "Factor grouping.",
-      "solution": "(s+1)(s²+1); Δ₂=0."
+      "solution": "WHY — ဘာကြောင့်လဲ\nPositive coefficients ရှိသော်လည်း imaginary axis roots ဖြစ်နိုင်တယ်။\n\nSTEP-BY-STEP SOLUTION\ns³+s²+s+1=s²(s+1)+1(s+1)=(s+1)(s²+1). Roots −1,±i.\n\nVERIFICATION — ပြန်စစ်ခြင်း\nΔ₂=1·1−1=0, so not strictly Hurwitz.",
+      "why": "Positive coefficients ရှိသော်လည်း imaginary axis roots ဖြစ်နိုင်တယ်။",
+      "steps": "s³+s²+s+1=s²(s+1)+1(s+1)=(s+1)(s²+1). Roots −1,±i.",
+      "verification": "Δ₂=1·1−1=0, so not strictly Hurwitz."
     },
     {
       "id": 131,
@@ -2436,7 +2526,10 @@
       ],
       "correct": 0,
       "hint": "Skip alternate coefficient.",
-      "solution": "Start s⁴."
+      "solution": "WHY — ဘာကြောင့်လဲ\nDegree five အတွက် first Hurwitz row က leading coefficient အောက်တစ်ဆင့်က စတယ်။\n\nSTEP-BY-STEP SOLUTION\nCollect powers s⁴,s²,s⁰: coefficients a₄,a₂,a₀. Pad with zeros to length5.\n\nVERIFICATION — ပြန်စစ်ခြင်း\nThis follows the alternating coefficient convention.",
+      "why": "Degree five အတွက် first Hurwitz row က leading coefficient အောက်တစ်ဆင့်က စတယ်။",
+      "steps": "Collect powers s⁴,s²,s⁰: coefficients a₄,a₂,a₀. Pad with zeros to length5.",
+      "verification": "This follows the alternating coefficient convention."
     },
     {
       "id": 132,
@@ -2450,7 +2543,10 @@
       ],
       "correct": 3,
       "hint": "Start leading coefficient.",
-      "solution": "s⁵,s³,s¹."
+      "solution": "WHY — ဘာကြောင့်လဲ\nSecond Hurwitz row က leading s⁵ ကနေ စပြီး alternate လုပ်တယ်။\n\nSTEP-BY-STEP SOLUTION\nCollect s⁵,s³,s¹: coefficients 1,a₃,a₁. Pad remaining entries with zero.\n\nVERIFICATION — ပြန်စစ်ခြင်း\nNext rows shift the first and second rows one column right.",
+      "why": "Second Hurwitz row က leading s⁵ ကနေ စပြီး alternate လုပ်တယ်။",
+      "steps": "Collect s⁵,s³,s¹: coefficients 1,a₃,a₁. Pad remaining entries with zero.",
+      "verification": "Next rows shift the first and second rows one column right."
     },
     {
       "id": 133,
@@ -2464,7 +2560,10 @@
       ],
       "correct": 2,
       "hint": "(s−1)p=s⁶−1.",
-      "solution": "Roots e^(±iπ/3) have positive real part."
+      "solution": "WHY — ဘာကြောင့်လဲ\nPositive coefficients သာရှိတာ stability အာမမခံဘူး။\n\nSTEP-BY-STEP SOLUTION\nLet p=1+s+⋯+s⁵. (s−1)p=s⁶−1. Roots are sixth roots of unity excluding 1.\n\nVERIFICATION — ပြန်စစ်ခြင်း\ns=e^(iπ/3) has real part 1/2>0; p(s)=0, so not Hurwitz.",
+      "why": "Positive coefficients သာရှိတာ stability အာမမခံဘူး။",
+      "steps": "Let p=1+s+⋯+s⁵. (s−1)p=s⁶−1. Roots are sixth roots of unity excluding 1.",
+      "verification": "s=e^(iπ/3) has real part 1/2>0; p(s)=0, so not Hurwitz."
     },
     {
       "id": 134,
@@ -2478,7 +2577,10 @@
       ],
       "correct": 1,
       "hint": "All roots −1.",
-      "solution": "Repeated negative root still exponential."
+      "solution": "WHY — ဘာကြောင့်လဲ\nRepeated negative roots ဟာ strict stability ကို မဖျက်ဘူး။\n\nSTEP-BY-STEP SOLUTION\np=(s+1)⁵ has only λ=−1 with AM5. Any Jordan terms tʲe⁻ᵗ, j≤4, decay exponentially with a slower bound.\n\nVERIFICATION — ပြန်စစ်ခြင်း\nAll roots lie strictly in left half-plane; no boundary mode.",
+      "why": "Repeated negative roots ဟာ strict stability ကို မဖျက်ဘူး။",
+      "steps": "p=(s+1)⁵ has only λ=−1 with AM5. Any Jordan terms tʲe⁻ᵗ, j≤4, decay exponentially with a slower bound.",
+      "verification": "All roots lie strictly in left half-plane; no boundary mode."
     },
     {
       "id": 135,
@@ -2492,7 +2594,10 @@
       ],
       "correct": 0,
       "hint": "Stable real linear and quadratic factors positive.",
-      "solution": "Product has strictly positive coefficients."
+      "solution": "WHY — ဘာကြောင့်လဲ\nReal monic Hurwitz polynomial ကို stable real and conjugate-pair factors အဖြစ်ခွဲနိုင်တယ်။\n\nSTEP-BY-STEP SOLUTION\nReal root −a gives (s+a), a>0. Complex roots −a±ib give s²+2as+a²+b², all coefficients positive. Multiply positive factors.\n\nVERIFICATION — ပြန်စစ်ခြင်း\nEvery coefficient of the product is strictly positive; positivity necessary, not sufficient.",
+      "why": "Real monic Hurwitz polynomial ကို stable real and conjugate-pair factors အဖြစ်ခွဲနိုင်တယ်။",
+      "steps": "Real root −a gives (s+a), a>0. Complex roots −a±ib give s²+2as+a²+b², all coefficients positive. Multiply positive factors.",
+      "verification": "Every coefficient of the product is strictly positive; positivity necessary, not sufficient."
     },
     {
       "id": 136,
@@ -2506,7 +2611,10 @@
       ],
       "correct": 0,
       "hint": "Input propagation.",
-      "solution": "Columns span reachable directions."
+      "solution": "WHY — ဘာကြောင့်လဲ\nControllability matrix က input direction တစ်ခုနဲ့ dynamics ကနေ ရောက်နိုင်တဲ့ state directions အားလုံးကိုစုတယ်။\n\nSTEP-BY-STEP SOLUTION\nBuild ℛ=[B,AB,A²B,…,Aⁿ⁻¹B]. For m inputs, size n×nm.\n\nVERIFICATION — ပြန်စစ်ခြင်း\nColumn span represents reachable subspace for finite-dimensional LTI with unrestricted input.",
+      "why": "Controllability matrix က input direction တစ်ခုနဲ့ dynamics ကနေ ရောက်နိုင်တဲ့ state directions အားလုံးကိုစုတယ်။",
+      "steps": "Build ℛ=[B,AB,A²B,…,Aⁿ⁻¹B]. For m inputs, size n×nm.",
+      "verification": "Column span represents reachable subspace for finite-dimensional LTI with unrestricted input."
     },
     {
       "id": 137,
@@ -2520,7 +2628,10 @@
       ],
       "correct": 3,
       "hint": "Full row rank.",
-      "solution": "All state directions reachable."
+      "solution": "WHY — ဘာကြောင့်လဲ\nState n ခုလုံးကို လွတ်လပ်စွာ ရောက်နိုင်ဖို့ reachable subspace dimension n လိုတယ်။\n\nSTEP-BY-STEP SOLUTION\nCalculate rank ℛ. If rank=n then its columns span ℝⁿ; otherwise a direction is missing.\n\nVERIFICATION — ပြန်စစ်ခြင်း\nFor n=2 and ℛ=I, rank2 guarantees controllability.",
+      "why": "State n ခုလုံးကို လွတ်လပ်စွာ ရောက်နိုင်ဖို့ reachable subspace dimension n လိုတယ်။",
+      "steps": "Calculate rank ℛ. If rank=n then its columns span ℝⁿ; otherwise a direction is missing.",
+      "verification": "For n=2 and ℛ=I, rank2 guarantees controllability."
     },
     {
       "id": 138,
@@ -2534,7 +2645,10 @@
       ],
       "correct": 2,
       "hint": "Horizontal input append.",
-      "solution": "Check each eigenvalue."
+      "solution": "WHY — ဘာကြောင့်လဲ\nPBH test က eigenmode တစ်ခုချင်းစီ input နဲ့ ထိန်းနိုင်မနိုင် စစ်တယ်။\n\nSTEP-BY-STEP SOLUTION\nFor every eigenvalue λ, form [λI−A,B]. Require row rank n; for non-eigenvalues λI−A is already invertible.\n\nVERIFICATION — ပြန်စစ်ခြင်း\nRank deficiency is equivalent to a nonzero left eigenvector w* with w*B=0.",
+      "why": "PBH test က eigenmode တစ်ခုချင်းစီ input နဲ့ ထိန်းနိုင်မနိုင် စစ်တယ်။",
+      "steps": "For every eigenvalue λ, form [λI−A,B]. Require row rank n; for non-eigenvalues λI−A is already invertible.",
+      "verification": "Rank deficiency is equivalent to a nonzero left eigenvector w* with w*B=0."
     },
     {
       "id": 139,
@@ -2548,7 +2662,10 @@
       ],
       "correct": 1,
       "hint": "rank(λI−A)≤n−2.",
-      "solution": "Adding one column gains ≤1 rank."
+      "solution": "WHY — ဘာကြောင့်လဲ\nSingle input column တစ်ခုက rank ကို အများဆုံး 1 ပဲ တိုးပေးနိုင်တယ်။\n\nSTEP-BY-STEP SOLUTION\nGM≥2 ⇒ rank(λI−A)=n−GM≤n−2. Appending B yields rank≤n−1.\n\nVERIFICATION — ပြန်စစ်ခြင်း\nPBH condition fails for every single-column B.",
+      "why": "Single input column တစ်ခုက rank ကို အများဆုံး 1 ပဲ တိုးပေးနိုင်တယ်။",
+      "steps": "GM≥2 ⇒ rank(λI−A)=n−GM≤n−2. Appending B yields rank≤n−1.",
+      "verification": "PBH condition fails for every single-column B."
     },
     {
       "id": 140,
@@ -2562,7 +2679,10 @@
       ],
       "correct": 0,
       "hint": "Only nonstable modes require control.",
-      "solution": "PBH required for Re λ≥0."
+      "solution": "WHY — ဘာကြောင့်လဲ\nStabilizability ဆိုတာ full controllability ထက် လျော့နည်းတဲ့ requirement ပါ။\n\nSTEP-BY-STEP SOLUTION\nCT: check PBH only at Re λ≥0. Stable uncontrollable modes decay without feedback.\n\nVERIFICATION — ပြန်စစ်ခြင်း\nIf any uncontrollable mode has Re λ≥0, state feedback cannot make A−BK Hurwitz.",
+      "why": "Stabilizability ဆိုတာ full controllability ထက် လျော့နည်းတဲ့ requirement ပါ။",
+      "steps": "CT: check PBH only at Re λ≥0. Stable uncontrollable modes decay without feedback.",
+      "verification": "If any uncontrollable mode has Re λ≥0, state feedback cannot make A−BK Hurwitz."
     },
     {
       "id": 141,
@@ -2576,7 +2696,10 @@
       ],
       "correct": 0,
       "hint": "Triangular.",
-      "solution": "Read diagonal."
+      "solution": "WHY — ဘာကြောင့်လဲ\nUpper triangular A ရဲ့ roots တွေက diagonal ကနေ ဖတ်နိုင်တယ်။\n\nSTEP-BY-STEP SOLUTION\np(λ)=(λ−2)(λ+1)(λ+3). Eigenvalues 2,−1,−3.\n\nVERIFICATION — ပြန်စစ်ခြင်း\nTrace=−2 and determinant=6.",
+      "why": "Upper triangular A ရဲ့ roots တွေက diagonal ကနေ ဖတ်နိုင်တယ်။",
+      "steps": "p(λ)=(λ−2)(λ+1)(λ+3). Eigenvalues 2,−1,−3.",
+      "verification": "Trace=−2 and determinant=6."
     },
     {
       "id": 142,
@@ -2590,7 +2713,10 @@
       ],
       "correct": 3,
       "hint": "Re λ≥0.",
-      "solution": "Only λ=2 nonstable."
+      "solution": "WHY — ဘာကြောင့်လဲ\nStabilizability စစ်တဲ့အခါ CT nonstable eigenvalues ကို ဦးစားပေးတယ်။\n\nSTEP-BY-STEP SOLUTION\nRe(2)=2≥0; Re(−1),Re(−3)<0. Only λ=2 requires full PBH rank.\n\nVERIFICATION — ပြန်စစ်ခြင်း\nStable negative modes need not be controllable.",
+      "why": "Stabilizability စစ်တဲ့အခါ CT nonstable eigenvalues ကို ဦးစားပေးတယ်။",
+      "steps": "Re(2)=2≥0; Re(−1),Re(−3)<0. Only λ=2 requires full PBH rank.",
+      "verification": "Stable negative modes need not be controllable."
     },
     {
       "id": 143,
@@ -2604,7 +2730,10 @@
       ],
       "correct": 2,
       "hint": "Subtract and append.",
-      "solution": "2I−A, then B."
+      "solution": "WHY — ဘာကြောင့်လဲ\nPBH matrix ကို λI−A တွက်ပြီး B ကို ညာဘက် append လုပ်တယ်။\n\nSTEP-BY-STEP SOLUTION\n2I−A=[[0,−1,0],[0,3,−1],[0,0,5]]. Append B=[0,1,0]ᵀ to obtain 3×4 matrix.\n\nVERIFICATION — ပြန်စစ်ခြင်း\nFirst column zero; columns 2,3,4 form a nonsingular 3×3 minor.",
+      "why": "PBH matrix ကို λI−A တွက်ပြီး B ကို ညာဘက် append လုပ်တယ်။",
+      "steps": "2I−A=[[0,−1,0],[0,3,−1],[0,0,5]]. Append B=[0,1,0]ᵀ to obtain 3×4 matrix.",
+      "verification": "First column zero; columns 2,3,4 form a nonsingular 3×3 minor."
     },
     {
       "id": 144,
@@ -2618,7 +2747,10 @@
       ],
       "correct": 1,
       "hint": "Columns 2,3,4 independent.",
-      "solution": "Row3 fixes col3; row2 has input; row1 col2."
+      "solution": "WHY — ဘာကြောင့်လဲ\nPBH မှာ full row rank ရှိမရှိ determinant minor နဲ့ စစ်နိုင်တယ်။\n\nSTEP-BY-STEP SOLUTION\nSelect columns 2,3,4: [[−1,0,0],[3,−1,1],[0,5,0]]. determinant=5≠0.\n\nVERIFICATION — ပြန်စစ်ခြင်း\nRank≥3 and only3 rows, hence rank=3.",
+      "why": "PBH မှာ full row rank ရှိမရှိ determinant minor နဲ့ စစ်နိုင်တယ်။",
+      "steps": "Select columns 2,3,4: [[−1,0,0],[3,−1,1],[0,5,0]]. determinant=5≠0.",
+      "verification": "Rank≥3 and only3 rows, hence rank=3."
     },
     {
       "id": 145,
@@ -2632,7 +2764,10 @@
       ],
       "correct": 0,
       "hint": "Unstable λ passes PBH.",
-      "solution": "Uncontrollable λ=−3 stable."
+      "solution": "WHY — ဘာကြောင့်လဲ\nNonstable eigenvalue λ=2 controllable ဖြစ်လို့ stabilizable ဖြစ်တယ်။\n\nSTEP-BY-STEP SOLUTION\nPBH at λ=2 has rank3. The other eigenvalues −1,−3 already have negative real parts.\n\nVERIFICATION — ပြန်စစ်ခြင်း\nFor B=[0,1,0]ᵀ, the third coordinate is unactuated and evolves as e⁻³ᵗ; stable.",
+      "why": "Nonstable eigenvalue λ=2 controllable ဖြစ်လို့ stabilizable ဖြစ်တယ်။",
+      "steps": "PBH at λ=2 has rank3. The other eigenvalues −1,−3 already have negative real parts.",
+      "verification": "For B=[0,1,0]ᵀ, the third coordinate is unactuated and evolves as e⁻³ᵗ; stable."
     },
     {
       "id": 146,
@@ -2646,7 +2781,10 @@
       ],
       "correct": 0,
       "hint": "Select column 3.",
-      "solution": "AB=A[:,3]."
+      "solution": "WHY — ဘာကြောင့်လဲ\nB=e₃ ဆိုတာ third coordinate unit vector ပါ။\n\nSTEP-BY-STEP SOLUTION\nA₁B=A₁[0,0,1]ᵀ=1·third column=[4,−1,0]ᵀ.\n\nVERIFICATION — ပြန်စစ်ခြင်း\nRow dot products are 4,−1,0.",
+      "why": "B=e₃ ဆိုတာ third coordinate unit vector ပါ။",
+      "steps": "A₁B=A₁[0,0,1]ᵀ=1·third column=[4,−1,0]ᵀ.",
+      "verification": "Row dot products are 4,−1,0."
     },
     {
       "id": 147,
@@ -2660,7 +2798,10 @@
       ],
       "correct": 3,
       "hint": "Multiply A by AB.",
-      "solution": "[12−4,4+3,−4−2]."
+      "solution": "WHY — ဘာကြောင့်လဲ\nA²B ဆိုတာ A ကို AB နဲ့ ထပ်မြှောက်တာပါ။\n\nSTEP-BY-STEP SOLUTION\nA₁[4,−1,0]ᵀ=[3·4+4(−1),1·4−3(−1),−1·4+2(−1)]ᵀ=[8,7,−6]ᵀ.\n\nVERIFICATION — ပြန်စစ်ခြင်း\nFirst entry8, second7, third−6; dimensions 3×1.",
+      "why": "A²B ဆိုတာ A ကို AB နဲ့ ထပ်မြှောက်တာပါ။",
+      "steps": "A₁[4,−1,0]ᵀ=[3·4+4(−1),1·4−3(−1),−1·4+2(−1)]ᵀ=[8,7,−6]ᵀ.",
+      "verification": "First entry8, second7, third−6; dimensions 3×1."
     },
     {
       "id": 148,
@@ -2674,7 +2815,10 @@
       ],
       "correct": 2,
       "hint": "Expand along e₃.",
-      "solution": "det[[4,8],[−1,7]]=36."
+      "solution": "WHY — ဘာကြောင့်လဲ\nSISO n=3 ဆိုတော့ controllability matrix square ဖြစ်ပြီး determinant အသုံးပြုနိုင်တယ်။\n\nSTEP-BY-STEP SOLUTION\nℛ=[[0,4,8],[0,−1,7],[1,0,−6]]. Expand along first column: det=4·7−8(−1)=36.\n\nVERIFICATION — ပြန်စစ်ခြင်း\nNonzero determinant ⇒ rank3 ⇒ controllable.",
+      "why": "SISO n=3 ဆိုတော့ controllability matrix square ဖြစ်ပြီး determinant အသုံးပြုနိုင်တယ်။",
+      "steps": "ℛ=[[0,4,8],[0,−1,7],[1,0,−6]]. Expand along first column: det=4·7−8(−1)=36.",
+      "verification": "Nonzero determinant ⇒ rank3 ⇒ controllable."
     },
     {
       "id": 149,
@@ -2688,7 +2832,10 @@
       ],
       "correct": 1,
       "hint": "Second row zero.",
-      "solution": "ℛ=[[1,−1,1],[0,0,0],[1,−2,5]] rank 2."
+      "solution": "WHY — ဘာကြောင့်လဲ\nInput က second state ကို မရောက်နိုင်တာ rank deficiency ဖြစ်စေတယ်။\n\nSTEP-BY-STEP SOLUTION\nB=[1,0,1]ᵀ; AB=[−1,0,−2]ᵀ; A²B=[1,0,5]ᵀ. Row2 of ℛ is zero.\n\nVERIFICATION — ပြန်စစ်ခြင်း\nRows1,3 independent because minor [[1,−1],[1,−2]] has det−1. Rank exactly2.",
+      "why": "Input က second state ကို မရောက်နိုင်တာ rank deficiency ဖြစ်စေတယ်။",
+      "steps": "B=[1,0,1]ᵀ; AB=[−1,0,−2]ᵀ; A²B=[1,0,5]ᵀ. Row2 of ℛ is zero.",
+      "verification": "Rows1,3 independent because minor [[1,−1],[1,−2]] has det−1. Rank exactly2."
     },
     {
       "id": 150,
@@ -2702,7 +2849,10 @@
       ],
       "correct": 0,
       "hint": "AB=[0,3,0], A²B=[3,0,6].",
-      "solution": "det[[0,0,3],[0,3,0],[3,0,6]]=−27."
+      "solution": "WHY — ဘာကြောင့်လဲ\nInput gain 3 က controllability matrix ထဲ column အားလုံးကို scale လုပ်တယ်။\n\nSTEP-BY-STEP SOLUTION\nB=[0,0,3]ᵀ; AB=[0,3,0]ᵀ; A²B=[3,0,6]ᵀ. detℛ=3·(−9)=−27.\n\nVERIFICATION — ပြန်စစ်ခြင်း\nNonzero determinant means rank3.",
+      "why": "Input gain 3 က controllability matrix ထဲ column အားလုံးကို scale လုပ်တယ်။",
+      "steps": "B=[0,0,3]ᵀ; AB=[0,3,0]ᵀ; A²B=[3,0,6]ᵀ. detℛ=3·(−9)=−27.",
+      "verification": "Nonzero determinant means rank3."
     },
     {
       "id": 151,
@@ -2716,7 +2866,10 @@
       ],
       "correct": 0,
       "hint": "Substitute u.",
-      "solution": "ẋ=(A−BK)x."
+      "solution": "WHY — ဘာကြောင့်လဲ\nNegative state feedback u=−Kx ကို plant equation ထဲ အစားထိုးပါ။\n\nSTEP-BY-STEP SOLUTION\nẋ=Ax+B(−Kx)=Ax−BKx=(A−BK)x.\n\nVERIFICATION — ပြန်စစ်ခြင်း\nA and BK both n×n; sign must be negative for this feedback convention.",
+      "why": "Negative state feedback u=−Kx ကို plant equation ထဲ အစားထိုးပါ။",
+      "steps": "ẋ=Ax+B(−Kx)=Ax−BKx=(A−BK)x.",
+      "verification": "A and BK both n×n; sign must be negative for this feedback convention."
     },
     {
       "id": 152,
@@ -2730,7 +2883,10 @@
       ],
       "correct": 3,
       "hint": "[(s+3)²+1](s+3).",
-      "solution": "Multiply (s²+6s+10)(s+3)."
+      "solution": "WHY — ဘာကြောင့်လဲ\nDesired poles ကို polynomial factor တစ်ခုစီအဖြစ်ရေးပါ။\n\nSTEP-BY-STEP SOLUTION\np_d(s)=(s+3−i)(s+3+i)(s+3)=[(s+3)²+1](s+3). Expand: (s²+6s+10)(s+3)=s³+9s²+28s+30.\n\nVERIFICATION — ပြန်စစ်ခြင်း\nRoot sum=−9, constant=30.",
+      "why": "Desired poles ကို polynomial factor တစ်ခုစီအဖြစ်ရေးပါ။",
+      "steps": "p_d(s)=(s+3−i)(s+3+i)(s+3)=[(s+3)²+1](s+3). Expand: (s²+6s+10)(s+3)=s³+9s²+28s+30.",
+      "verification": "Root sum=−9, constant=30."
     },
     {
       "id": 153,
@@ -2744,7 +2900,10 @@
       ],
       "correct": 2,
       "hint": "Subtract BK.",
-      "solution": "Only third row changes."
+      "solution": "WHY — ဘာကြောင့်လဲ\nB=3e₃ ကြောင့် BK ရဲ့ third row ပဲ nonzero ဖြစ်တယ်။\n\nSTEP-BY-STEP SOLUTION\nBK rows 1,2=[0,0,0], row3=[3k₁,3k₂,3k₃]. Subtract from last row [−1,2,0].\n\nVERIFICATION — ပြန်စစ်ခြင်း\nFirst two rows of A remain unchanged.",
+      "why": "B=3e₃ ကြောင့် BK ရဲ့ third row ပဲ nonzero ဖြစ်တယ်။",
+      "steps": "BK rows 1,2=[0,0,0], row3=[3k₁,3k₂,3k₃]. Subtract from last row [−1,2,0].",
+      "verification": "First two rows of A remain unchanged."
     },
     {
       "id": 154,
@@ -2758,7 +2917,10 @@
       ],
       "correct": 1,
       "hint": "1+3k₁=30,−2+3k₂=28,3k₃=9.",
-      "solution": "Solve; last row [−30,−28,−9]."
+      "solution": "WHY — ဘာကြောင့်လဲ\nPole placement ကို coefficient matching နဲ့ဖြေရှင်းတယ်။\n\nSTEP-BY-STEP SOLUTION\np_cl=s³+3k₃s²+(−2+3k₂)s+(1+3k₁). Match 9,28,30: k₃=3,k₂=10,k₁=29/3.\n\nVERIFICATION — ပြန်စစ်ခြင်း\nA_cl last row [−30,−28,−9] gives p_d exactly.",
+      "why": "Pole placement ကို coefficient matching နဲ့ဖြေရှင်းတယ်။",
+      "steps": "p_cl=s³+3k₃s²+(−2+3k₂)s+(1+3k₁). Match 9,28,30: k₃=3,k₂=10,k₁=29/3.",
+      "verification": "A_cl last row [−30,−28,−9] gives p_d exactly."
     },
     {
       "id": 155,
@@ -2772,7 +2934,10 @@
       ],
       "correct": 0,
       "hint": "Uncontrollable modes already stable.",
-      "solution": "K=0 already gives stability."
+      "solution": "WHY — ဘာကြောင့်လဲ\nControllability မပြည့်စုံလည်း open-loop stable ဖြစ်ရင် stabilizable ဖြစ်တယ်။\n\nSTEP-BY-STEP SOLUTION\nAll eigenvalues of A are strictly negative in real part. Choose K=0, so A−BK=A.\n\nVERIFICATION — ပြန်စစ်ခြင်း\nA_cl already Hurwitz; arbitrary pole placement is not guaranteed.",
+      "why": "Controllability မပြည့်စုံလည်း open-loop stable ဖြစ်ရင် stabilizable ဖြစ်တယ်။",
+      "steps": "All eigenvalues of A are strictly negative in real part. Choose K=0, so A−BK=A.",
+      "verification": "A_cl already Hurwitz; arbitrary pole placement is not guaranteed."
     },
     {
       "id": 156,
@@ -2786,7 +2951,10 @@
       ],
       "correct": 0,
       "hint": "Invert full rank ℛ.",
-      "solution": "SISO state feedback u=−Kx."
+      "solution": "WHY — ဘာကြောင့်လဲ\nAckermann formula က SISO controllable system မှာ desired characteristic polynomial ကို feedback gain အဖြစ် ပြောင်းပေးတယ်။\n\nSTEP-BY-STEP SOLUTION\nConstruct square ℛ=[B,AB,…,Aⁿ⁻¹B]; compute p_d(A); K=eₙᵀℛ⁻¹p_d(A).\n\nVERIFICATION — ပြန်စစ်ခြင်း\nRequires invertible ℛ and convention u=−Kx; verify det(sI−A+BK)=p_d(s).",
+      "why": "Ackermann formula က SISO controllable system မှာ desired characteristic polynomial ကို feedback gain အဖြစ် ပြောင်းပေးတယ်။",
+      "steps": "Construct square ℛ=[B,AB,…,Aⁿ⁻¹B]; compute p_d(A); K=eₙᵀℛ⁻¹p_d(A).",
+      "verification": "Requires invertible ℛ and convention u=−Kx; verify det(sI−A+BK)=p_d(s)."
     },
     {
       "id": 157,
@@ -2800,7 +2968,10 @@
       ],
       "correct": 3,
       "hint": "Constant times I.",
-      "solution": "Evaluate polynomial at matrix."
+      "solution": "WHY — ဘာကြောင့်လဲ\nScalar polynomial ကို matrix မှာ evaluate လုပ်ရင် constant term က identity matrix နဲ့ မြှောက်ရတယ်။\n\nSTEP-BY-STEP SOLUTION\np_d(s)=s³+9s²+28s+30. Replace s by A and 30 by 30I: p_d(A)=A³+9A²+28A+30I.\n\nVERIFICATION — ပြန်စစ်ခြင်း\nEvery summand is n×n; scalar 30 alone cannot be added to a matrix.",
+      "why": "Scalar polynomial ကို matrix မှာ evaluate လုပ်ရင် constant term က identity matrix နဲ့ မြှောက်ရတယ်။",
+      "steps": "p_d(s)=s³+9s²+28s+30. Replace s by A and 30 by 30I: p_d(A)=A³+9A²+28A+30I.",
+      "verification": "Every summand is n×n; scalar 30 alone cannot be added to a matrix."
     },
     {
       "id": 158,
@@ -2814,7 +2985,10 @@
       ],
       "correct": 2,
       "hint": "Last row selector.",
-      "solution": "Standard formula."
+      "solution": "WHY — ဘာကြောင့်လဲ\neₙᵀ က Ackermann formula မှာ last coordinate ကို select လုပ်တာပါ။\n\nSTEP-BY-STEP SOLUTION\nFor n=3, e₃=[0,0,1]ᵀ and transpose e₃ᵀ=[0,0,1].\n\nVERIFICATION — ပြန်စစ်ခြင်း\ne₃ᵀM extracts row3 of any 3-row matrix M.",
+      "why": "eₙᵀ က Ackermann formula မှာ last coordinate ကို select လုပ်တာပါ။",
+      "steps": "For n=3, e₃=[0,0,1]ᵀ and transpose e₃ᵀ=[0,0,1].",
+      "verification": "e₃ᵀM extracts row3 of any 3-row matrix M."
     },
     {
       "id": 159,
@@ -2828,7 +3002,10 @@
       ],
       "correct": 1,
       "hint": "ℛ=[[0,4,8],[0,−1,7],[1,0,−6]].",
-      "solution": "Multiply e₃ᵀℛ⁻¹p_d(A)."
+      "solution": "WHY — ဘာကြောင့်လဲ\nAckermann gain ကို formula နဲ့တွက်ပြီး closed-loop polynomial ပြန်စစ်ရတယ်။\n\nSTEP-BY-STEP SOLUTION\nℛ=[[0,4,8],[0,−1,7],[1,0,−6]], det=36. Solve e₃ᵀℛ⁻¹=[1/36,1/9,0]. Multiply by p_d(A)=A³+9A²+28A+30I to get K=[199/18,83/9,9].\n\nVERIFICATION — ပြန်စစ်ခြင်း\nSymbolic calculation gives det(sI−(A−BK))=s³+9s²+28s+30.",
+      "why": "Ackermann gain ကို formula နဲ့တွက်ပြီး closed-loop polynomial ပြန်စစ်ရတယ်။",
+      "steps": "ℛ=[[0,4,8],[0,−1,7],[1,0,−6]], det=36. Solve e₃ᵀℛ⁻¹=[1/36,1/9,0]. Multiply by p_d(A)=A³+9A²+28A+30I to get K=[199/18,83/9,9].",
+      "verification": "Symbolic calculation gives det(sI−(A−BK))=s³+9s²+28s+30."
     },
     {
       "id": 160,
@@ -2842,7 +3019,10 @@
       ],
       "correct": 0,
       "hint": "Characteristic polynomial.",
-      "solution": "Closed-loop roots match targets."
+      "solution": "WHY — ဘာကြောင့်လဲ\nFeedback gain ရဲ့ ultimate verification က desired poles တကယ်ရမရ စစ်တာပါ။\n\nSTEP-BY-STEP SOLUTION\nConstruct A_cl=A−BK. Compute det(sI−A_cl) and compare every coefficient with p_d(s).\n\nVERIFICATION — ပြန်စစ်ခြင်း\nEquality of monic characteristic polynomials guarantees same poles with multiplicities.",
+      "why": "Feedback gain ရဲ့ ultimate verification က desired poles တကယ်ရမရ စစ်တာပါ။",
+      "steps": "Construct A_cl=A−BK. Compute det(sI−A_cl) and compare every coefficient with p_d(s).",
+      "verification": "Equality of monic characteristic polynomials guarantees same poles with multiplicities."
     },
     {
       "id": 161,
@@ -2856,7 +3036,10 @@
       ],
       "correct": 0,
       "hint": "Subtract BK.",
-      "solution": "Only last row changes."
+      "solution": "WHY — ဘာကြောင့်လဲ\nDouble integrator မှာ input acceleration ထဲ တိုက်ရိုက်ဝင်တယ်။\n\nSTEP-BY-STEP SOLUTION\nB=[0,1]ᵀ, K=[k₀,k₁] ⇒ BK=[[0,0],[k₀,k₁]]. A−BK=[[0,1],[−k₀,−k₁]].\n\nVERIFICATION — ပြန်စစ်ခြင်း\nẋ₁=x₂; ẋ₂=−k₀x₁−k₁x₂.",
+      "why": "Double integrator မှာ input acceleration ထဲ တိုက်ရိုက်ဝင်တယ်။",
+      "steps": "B=[0,1]ᵀ, K=[k₀,k₁] ⇒ BK=[[0,0],[k₀,k₁]]. A−BK=[[0,1],[−k₀,−k₁]].",
+      "verification": "ẋ₁=x₂; ẋ₂=−k₀x₁−k₁x₂."
     },
     {
       "id": 162,
@@ -2870,7 +3053,10 @@
       ],
       "correct": 3,
       "hint": "2×2 determinant.",
-      "solution": "s(s+k₁)+k₀."
+      "solution": "WHY — ဘာကြောင့်လဲ\nSecond-order closed-loop polynomial က gain coefficients ကို တိုက်ရိုက်ဖော်ပြတယ်။\n\nSTEP-BY-STEP SOLUTION\nsI−A_cl=[[s,−1],[k₀,s+k₁]]. determinant=s(s+k₁)+k₀=s²+k₁s+k₀.\n\nVERIFICATION — ပြန်စစ်ခြင်း\nTrace A_cl=−k₁; determinant=k₀.",
+      "why": "Second-order closed-loop polynomial က gain coefficients ကို တိုက်ရိုက်ဖော်ပြတယ်။",
+      "steps": "sI−A_cl=[[s,−1],[k₀,s+k₁]]. determinant=s(s+k₁)+k₀=s²+k₁s+k₀.",
+      "verification": "Trace A_cl=−k₁; determinant=k₀."
     },
     {
       "id": 163,
@@ -2884,7 +3070,10 @@
       ],
       "correct": 2,
       "hint": "Product and sum magnitudes.",
-      "solution": "(s+.1)(s+.11)."
+      "solution": "WHY — ဘာကြောင့်လဲ\nSlow desired poles အတွက် product and sum ကိုသုံးပါ။\n\nSTEP-BY-STEP SOLUTION\np_d=(s+0.1)(s+0.11)=s²+0.21s+0.011. Compare with s²+k₁s+k₀: K=[0.011,0.21].\n\nVERIFICATION — ပြန်စစ်ခြင်း\nSubstituting gains gives roots −0.1 and −0.11.",
+      "why": "Slow desired poles အတွက် product and sum ကိုသုံးပါ။",
+      "steps": "p_d=(s+0.1)(s+0.11)=s²+0.21s+0.011. Compare with s²+k₁s+k₀: K=[0.011,0.21].",
+      "verification": "Substituting gains gives roots −0.1 and −0.11."
     },
     {
       "id": 164,
@@ -2898,7 +3087,10 @@
       ],
       "correct": 1,
       "hint": "Multiply factors.",
-      "solution": "s²+10.5s+27.5."
+      "solution": "WHY — ဘာကြောင့်လဲ\nFast desired poles အတွက် coefficient matching အတူတူပါ။\n\nSTEP-BY-STEP SOLUTION\np_d=(s+5)(s+5.5)=s²+10.5s+27.5. Hence k₀=27.5,k₁=10.5.\n\nVERIFICATION — ပြန်စစ်ခြင်း\nA_cl polynomial has roots −5 and −5.5.",
+      "why": "Fast desired poles အတွက် coefficient matching အတူတူပါ။",
+      "steps": "p_d=(s+5)(s+5.5)=s²+10.5s+27.5. Hence k₀=27.5,k₁=10.5.",
+      "verification": "A_cl polynomial has roots −5 and −5.5."
     },
     {
       "id": 165,
@@ -2912,7 +3104,10 @@
       ],
       "correct": 0,
       "hint": "More negative poles.",
-      "solution": "e⁻⁵ᵗ decays faster than e⁻⁰·¹ᵗ."
+      "solution": "WHY — ဘာကြောင့်လဲ\nCT stable poles ပို negative ဖြစ်လေ modal decay rate ပိုမြန်လေပါ။\n\nSTEP-BY-STEP SOLUTION\nSlow dominant pole −0.1 gives e⁻⁰·¹ᵗ; fast dominant pole −5 gives e⁻⁵ᵗ. Their time constants are 10 and 0.2 respectively.\n\nVERIFICATION — ပြန်စစ်ခြင်း\nNominal slowest modal decay rate is 50 times faster for fast gain; transient magnitude still depends on initial state.",
+      "why": "CT stable poles ပို negative ဖြစ်လေ modal decay rate ပိုမြန်လေပါ။",
+      "steps": "Slow dominant pole −0.1 gives e⁻⁰·¹ᵗ; fast dominant pole −5 gives e⁻⁵ᵗ. Their time constants are 10 and 0.2 respectively.",
+      "verification": "Nominal slowest modal decay rate is 50 times faster for fast gain; transient magnitude still depends on initial state."
     },
     {
       "id": 166,
@@ -2926,7 +3121,10 @@
       ],
       "correct": 0,
       "hint": "Substitute measurement.",
-      "solution": "u=−K(x+η)."
+      "solution": "WHY — ဘာကြောင့်လဲ\nState measurement error က controller input ကိုပါ ပြောင်းလဲစေတယ်။\n\nSTEP-BY-STEP SOLUTION\nMeasured x_m=x+η. Apply feedback u=−Kx_m=−K(x+η)=−Kx−Kη.\n\nVERIFICATION — ပြန်စစ်ခြင်း\nIf η=0, reduces to nominal u=−Kx.",
+      "why": "State measurement error က controller input ကိုပါ ပြောင်းလဲစေတယ်။",
+      "steps": "Measured x_m=x+η. Apply feedback u=−Kx_m=−K(x+η)=−Kx−Kη.",
+      "verification": "If η=0, reduces to nominal u=−Kx."
     },
     {
       "id": 167,
@@ -2940,7 +3138,10 @@
       ],
       "correct": 3,
       "hint": "Substitute u.",
-      "solution": "Noise term −BKη."
+      "solution": "WHY — ဘာကြောင့်လဲ\nNoisy feedback ကို state equation ထဲ ထည့်ပါ။\n\nSTEP-BY-STEP SOLUTION\nẋ=Ax+B(−Kx−Kη)=Ax−BKx−BKη=(A−BK)x−BKη.\n\nVERIFICATION — ပြန်စစ်ခြင်း\nSetting η=0 gives nominal closed-loop dynamics.",
+      "why": "Noisy feedback ကို state equation ထဲ ထည့်ပါ။",
+      "steps": "ẋ=Ax+B(−Kx−Kη)=Ax−BKx−BKη=(A−BK)x−BKη.",
+      "verification": "Setting η=0 gives nominal closed-loop dynamics."
     },
     {
       "id": 168,
@@ -2954,7 +3155,10 @@
       ],
       "correct": 2,
       "hint": "Look at −Kη.",
-      "solution": "Large gain causes large input fluctuations."
+      "solution": "WHY — ဘာကြောင့်လဲ\nFast poles အတွက် gain ပိုကြီးလာနိုင်တာကြောင့် noise amplification ဖြစ်နိုင်တယ်။\n\nSTEP-BY-STEP SOLUTION\nFor u=−K(x+η), noise-only contribution is −Kη. Its norm is bounded by ‖K‖‖η‖.\n\nVERIFICATION — ပြန်စစ်ခြင်း\nDouble integrator fast K=[27.5,10.5] is much larger than slow K=[.011,.21].",
+      "why": "Fast poles အတွက် gain ပိုကြီးလာနိုင်တာကြောင့် noise amplification ဖြစ်နိုင်တယ်။",
+      "steps": "For u=−K(x+η), noise-only contribution is −Kη. Its norm is bounded by ‖K‖‖η‖.",
+      "verification": "Double integrator fast K=[27.5,10.5] is much larger than slow K=[.011,.21]."
     },
     {
       "id": 169,
@@ -2968,7 +3172,10 @@
       ],
       "correct": 1,
       "hint": "ctrb builds ℛ.",
-      "solution": "rank must equal n."
+      "solution": "WHY — ဘာကြောင့်လဲ\nMATLAB မှာ ctrb က controllability matrix ကို ထုတ်ပေးတယ်။\n\nSTEP-BY-STEP SOLUTION\nR=ctrb(A,B); r=rank(R); compare r with size(A,1). If equal, system controllable.\n\nVERIFICATION — ပြန်စစ်ခြင်း\nFor double integrator A=[[0,1],[0,0]],B=e₂, R=[[0,1],[1,0]], rank2.",
+      "why": "MATLAB မှာ ctrb က controllability matrix ကို ထုတ်ပေးတယ်။",
+      "steps": "R=ctrb(A,B); r=rank(R); compare r with size(A,1). If equal, system controllable.",
+      "verification": "For double integrator A=[[0,1],[0,0]],B=e₂, R=[[0,1],[1,0]], rank2."
     },
     {
       "id": 170,
@@ -2982,7 +3189,10 @@
       ],
       "correct": 0,
       "hint": "Matrix exponential.",
-      "solution": "Solve closed-loop homogeneous ODE."
+      "solution": "WHY — ဘာကြောင့်လဲ\nClosed-loop autonomous system က constant matrix A−BK နဲ့ homogeneous ODE ဖြစ်တယ်။\n\nSTEP-BY-STEP SOLUTION\nSolve ẋ=A_cl x, x(0)=x₀ ⇒ x(t)=e^(A_cl t)x₀.\n\nVERIFICATION — ပြန်စစ်ခြင်း\nAt t=0 response x₀; derivative A_cl x(t).",
+      "why": "Closed-loop autonomous system က constant matrix A−BK နဲ့ homogeneous ODE ဖြစ်တယ်။",
+      "steps": "Solve ẋ=A_cl x, x(0)=x₀ ⇒ x(t)=e^(A_cl t)x₀.",
+      "verification": "At t=0 response x₀; derivative A_cl x(t)."
     },
     {
       "id": 171,
@@ -2996,7 +3206,10 @@
       ],
       "correct": 0,
       "hint": "det B=−1.",
-      "solution": "B invertible implies controllable."
+      "solution": "WHY — ဘာကြောင့်လဲ\nB invertible ဖြစ်ရင် state directions အားလုံးကို input တိုက်ရိုက်သက်ရောက်နိုင်တယ်။\n\nSTEP-BY-STEP SOLUTION\nB=[[0,1],[1,0]], determinant=−1≠0, rank2.\n\nVERIFICATION — ပြန်စစ်ခြင်း\nℛ contains B itself, so rankℛ≥2 and ≤2.",
+      "why": "B invertible ဖြစ်ရင် state directions အားလုံးကို input တိုက်ရိုက်သက်ရောက်နိုင်တယ်။",
+      "steps": "B=[[0,1],[1,0]], determinant=−1≠0, rank2.",
+      "verification": "ℛ contains B itself, so rankℛ≥2 and ≤2."
     },
     {
       "id": 172,
@@ -3010,7 +3223,10 @@
       ],
       "correct": 3,
       "hint": "m×n.",
-      "solution": "Two inputs, two states."
+      "solution": "WHY — ဘာကြောင့်လဲ\nK က n-state vector ကို m-input vector သို့ map လုပ်တယ်။\n\nSTEP-BY-STEP SOLUTION\nu∈ℝ², x∈ℝ², so u=−Kx requires K∈ℝ²ˣ².\n\nVERIFICATION — ပြန်စစ်ခြင်း\nBK is (2×2)(2×2)=2×2, compatible with A.",
+      "why": "K က n-state vector ကို m-input vector သို့ map လုပ်တယ်။",
+      "steps": "u∈ℝ², x∈ℝ², so u=−Kx requires K∈ℝ²ˣ².",
+      "verification": "BK is (2×2)(2×2)=2×2, compatible with A."
     },
     {
       "id": 173,
@@ -3024,7 +3240,10 @@
       ],
       "correct": 2,
       "hint": "K=B⁻¹(A−Acl).",
-      "solution": "B⁻¹=B; multiply [[1,1],[0,2]]."
+      "solution": "WHY — ဘာကြောင့်လဲ\nB square and invertible ဖြစ်ရင် desired full A_cl ကိုတိုက်ရိုက်သတ်မှတ်နိုင်တယ်။\n\nSTEP-BY-STEP SOLUTION\nA−BK=A_cl ⇒ K=B⁻¹(A−A_cl). B⁻¹=B; A−A_cl=[[1,1],[0,2]]. Multiply to obtain [[0,2],[1,1]].\n\nVERIFICATION — ပြန်စစ်ခြင်း\nBK=[[1,1],[0,2]], so A−BK=diag(−1,−2).",
+      "why": "B square and invertible ဖြစ်ရင် desired full A_cl ကိုတိုက်ရိုက်သတ်မှတ်နိုင်တယ်။",
+      "steps": "A−BK=A_cl ⇒ K=B⁻¹(A−A_cl). B⁻¹=B; A−A_cl=[[1,1],[0,2]]. Multiply to obtain [[0,2],[1,1]].",
+      "verification": "BK=[[1,1],[0,2]], so A−BK=diag(−1,−2)."
     },
     {
       "id": 174,
@@ -3038,7 +3257,10 @@
       ],
       "correct": 1,
       "hint": "Compute BK.",
-      "solution": "Subtract [[1,1],[0,2]]."
+      "solution": "WHY — ဘာကြောင့်လဲ\nComputed gain ကို matrix multiplication နဲ့ပြန်စစ်ပါ။\n\nSTEP-BY-STEP SOLUTION\nB K=[[0,1],[1,0]][[0,2],[1,1]]=[[1,1],[0,2]]. A−BK=[[−1,0],[0,−2]].\n\nVERIFICATION — ပြန်စစ်ခြင်း\nDesired eigenvalues are −1,−2 exactly.",
+      "why": "Computed gain ကို matrix multiplication နဲ့ပြန်စစ်ပါ။",
+      "steps": "B K=[[0,1],[1,0]][[0,2],[1,1]]=[[1,1],[0,2]]. A−BK=[[−1,0],[0,−2]].",
+      "verification": "Desired eigenvalues are −1,−2 exactly."
     },
     {
       "id": 175,
@@ -3052,7 +3274,10 @@
       ],
       "correct": 0,
       "hint": "Pole set not full matrix.",
-      "solution": "Different desired Acl give different gains."
+      "solution": "WHY — ဘာကြောင့်လဲ\nPole locations တူပေမဲ့ closed-loop matrix များစွာ ဖြစ်နိုင်တယ်။\n\nSTEP-BY-STEP SOLUTION\nChoose A_cl=diag(−1,−2) or [[−1,1],[0,−2]]. Both have same poles but different matrices. Since B invertible, each yields its own K.\n\nVERIFICATION — ပြန်စစ်ခြင်း\nFor the second target, A−A_cl=[[1,0],[0,2]], K=[[0,2],[1,0]], distinct from Q173.",
+      "why": "Pole locations တူပေမဲ့ closed-loop matrix များစွာ ဖြစ်နိုင်တယ်။",
+      "steps": "Choose A_cl=diag(−1,−2) or [[−1,1],[0,−2]]. Both have same poles but different matrices. Since B invertible, each yields its own K.",
+      "verification": "For the second target, A−A_cl=[[1,0],[0,2]], K=[[0,2],[1,0]], distinct from Q173."
     },
     {
       "id": 176,
@@ -3066,7 +3291,10 @@
       ],
       "correct": 0,
       "hint": "Stack rows.",
-      "solution": "Rows measure state combinations."
+      "solution": "WHY — ဘာကြောင့်လဲ\nObservability matrix က output history မှ state information ဘယ်လောက်ရနိုင်သလဲ စစ်တာပါ။\n\nSTEP-BY-STEP SOLUTION\nStack C,CA,CA²,…,CAⁿ⁻¹ vertically. For p outputs it has np rows and n columns.\n\nVERIFICATION — ပြန်စစ်ခြင်း\nFor zero-input CT y derivatives at t=0 are Cx₀, CAx₀,…; each row adds information.",
+      "why": "Observability matrix က output history မှ state information ဘယ်လောက်ရနိုင်သလဲ စစ်တာပါ။",
+      "steps": "Stack C,CA,CA²,…,CAⁿ⁻¹ vertically. For p outputs it has np rows and n columns.",
+      "verification": "For zero-input CT y derivatives at t=0 are Cx₀, CAx₀,…; each row adds information."
     },
     {
       "id": 177,
@@ -3080,7 +3308,10 @@
       ],
       "correct": 3,
       "hint": "Full column rank.",
-      "solution": "State uniquely distinguishable."
+      "solution": "WHY — ဘာကြောင့်လဲ\nState ကို unique reconstruct လုပ်နိုင်ဖို့ independent measurement directions n ခုလိုတယ်။\n\nSTEP-BY-STEP SOLUTION\nCompute rank𝒪. rank=n means ker𝒪={0}; no nonzero hidden initial state exists.\n\nVERIFICATION — ပြန်စစ်ခြင်း\nIf rank<n, choose nonzero v in kernel; it produces indistinguishable zero-input output.",
+      "why": "State ကို unique reconstruct လုပ်နိုင်ဖို့ independent measurement directions n ခုလိုတယ်။",
+      "steps": "Compute rank𝒪. rank=n means ker𝒪={0}; no nonzero hidden initial state exists.",
+      "verification": "If rank<n, choose nonzero v in kernel; it produces indistinguishable zero-input output."
     },
     {
       "id": 178,
@@ -3094,7 +3325,10 @@
       ],
       "correct": 2,
       "hint": "Select third row.",
-      "solution": "Multiply C by A."
+      "solution": "WHY — ဘာကြောင့်လဲ\nC=e₃ᵀ ဆိုတာ A ရဲ့ third row ကို select လုပ်တာပါ။\n\nSTEP-BY-STEP SOLUTION\nCA=[0,0,1]A=[−1,2,0].\n\nVERIFICATION — ပြန်စစ်ခြင်း\nDot each column with C; entries −1,2,0.",
+      "why": "C=e₃ᵀ ဆိုတာ A ရဲ့ third row ကို select လုပ်တာပါ။",
+      "steps": "CA=[0,0,1]A=[−1,2,0].",
+      "verification": "Dot each column with C; entries −1,2,0."
     },
     {
       "id": 179,
@@ -3108,7 +3342,10 @@
       ],
       "correct": 1,
       "hint": "Multiply CA by A.",
-      "solution": "[3+2,−4−6,−4−2]."
+      "solution": "WHY — ဘာကြောင့်လဲ\nCA² ကို (CA)A အဖြစ်တွက်တာ ပိုလွယ်တယ်။\n\nSTEP-BY-STEP SOLUTION\n[−1,2,0]·A=[(−1)(−3)+2·1,(−1)4+2(−3),(−1)4+2(−1)]=[5,−10,−6].\n\nVERIFICATION — ပြန်စစ်ခြင်း\nEach output coefficient computed from column dot product.",
+      "why": "CA² ကို (CA)A အဖြစ်တွက်တာ ပိုလွယ်တယ်။",
+      "steps": "[−1,2,0]·A=[(−1)(−3)+2·1,(−1)4+2(−3),(−1)4+2(−1)]=[5,−10,−6].",
+      "verification": "Each output coefficient computed from column dot product."
     },
     {
       "id": 180,
@@ -3122,7 +3359,10 @@
       ],
       "correct": 0,
       "hint": "Third row proportional combination.",
-      "solution": "CA²=−5CA−6C."
+      "solution": "WHY — ဘာကြောင့်လဲ\nObservability rows dependent ဖြစ်ရင် rank မပြည့်ဘူး။\n\nSTEP-BY-STEP SOLUTION\n𝒪 rows [0,0,1], [−1,2,0], [5,−10,−6]. Row3=−5·row2−6·row1. First two independent.\n\nVERIFICATION — ပြန်စစ်ခြင်း\nrank=2<3; e.g. hidden vector [2,1,0]ᵀ satisfies 𝒪v=0.",
+      "why": "Observability rows dependent ဖြစ်ရင် rank မပြည့်ဘူး။",
+      "steps": "𝒪 rows [0,0,1], [−1,2,0], [5,−10,−6]. Row3=−5·row2−6·row1. First two independent.",
+      "verification": "rank=2<3; e.g. hidden vector [2,1,0]ᵀ satisfies 𝒪v=0."
     },
     {
       "id": 181,
@@ -3136,7 +3376,10 @@
       ],
       "correct": 0,
       "hint": "Rows 1,3.",
-      "solution": "Multiply C A."
+      "solution": "WHY — ဘာကြောင့်လဲ\nMulti-output C မှာ row တစ်ခုချင်းစီက selected state ကို ကိုယ်စားပြုတယ်။\n\nSTEP-BY-STEP SOLUTION\nC rows e₁ᵀ,e₃ᵀ. Therefore CA consists of row1 and row3 of A: [[−1,5,0],[1,0,−3]].\n\nVERIFICATION — ပြန်စစ်ခြင်း\nTwo outputs ⇒ CA size2×3.",
+      "why": "Multi-output C မှာ row တစ်ခုချင်းစီက selected state ကို ကိုယ်စားပြုတယ်။",
+      "steps": "C rows e₁ᵀ,e₃ᵀ. Therefore CA consists of row1 and row3 of A: [[−1,5,0],[1,0,−3]].",
+      "verification": "Two outputs ⇒ CA size2×3."
     },
     {
       "id": 182,
@@ -3150,7 +3393,10 @@
       ],
       "correct": 3,
       "hint": "e₁,e₃,[−1,5,0].",
-      "solution": "Obtain e₂ from third row."
+      "solution": "WHY — ဘာကြောင့်လဲ\nC ထဲ မပါတဲ့ state x₂ အကြောင်း CA က information ပေးတယ်။\n\nSTEP-BY-STEP SOLUTION\nStack rows e₁ᵀ,e₃ᵀ,[−1,5,0],[1,0,−3]. Add e₁ᵀ to third row to get [0,5,0].\n\nVERIFICATION — ပြန်စစ်ခြင်း\nThree independent coordinate directions e₁,e₂,e₃ ⇒ rank3.",
+      "why": "C ထဲ မပါတဲ့ state x₂ အကြောင်း CA က information ပေးတယ်။",
+      "steps": "Stack rows e₁ᵀ,e₃ᵀ,[−1,5,0],[1,0,−3]. Add e₁ᵀ to third row to get [0,5,0].",
+      "verification": "Three independent coordinate directions e₁,e₂,e₃ ⇒ rank3."
     },
     {
       "id": 183,
@@ -3164,7 +3410,10 @@
       ],
       "correct": 2,
       "hint": "C is part of 𝒪.",
-      "solution": "rank 𝒪≥rank C=n."
+      "solution": "WHY — ဘာကြောင့်လဲ\nC တစ်ခုတည်းနဲ့ state အားလုံး distinguish လုပ်နိုင်ရင် observability သေချာတယ်။\n\nSTEP-BY-STEP SOLUTION\nC is the first block of 𝒪. If rank C=n then rank𝒪≥n, and 𝒪 has only n columns.\n\nVERIFICATION — ပြန်စစ်ခြင်း\nThus rank𝒪=n regardless of A.",
+      "why": "C တစ်ခုတည်းနဲ့ state အားလုံး distinguish လုပ်နိုင်ရင် observability သေချာတယ်။",
+      "steps": "C is the first block of 𝒪. If rank C=n then rank𝒪≥n, and 𝒪 has only n columns.",
+      "verification": "Thus rank𝒪=n regardless of A."
     },
     {
       "id": 184,
@@ -3178,7 +3427,10 @@
       ],
       "correct": 1,
       "hint": "Double integrator C=[1,0].",
-      "solution": "C rank 1 but 𝒪=I rank2."
+      "solution": "WHY — ဘာကြောင့်လဲ\nC rank နည်းပေမဲ့ dynamics က hidden information ကို output ထဲ ရောက်စေနိုင်တယ်။\n\nSTEP-BY-STEP SOLUTION\nExample A=[[0,1],[0,0]], C=[1,0]. rank C=1, CA=[0,1]. Thus 𝒪=I₂.\n\nVERIFICATION — ပြန်စစ်ခြင်း\nrank𝒪=2=n, proving rank C=n is sufficient but not necessary.",
+      "why": "C rank နည်းပေမဲ့ dynamics က hidden information ကို output ထဲ ရောက်စေနိုင်တယ်။",
+      "steps": "Example A=[[0,1],[0,0]], C=[1,0]. rank C=1, CA=[0,1]. Thus 𝒪=I₂.",
+      "verification": "rank𝒪=2=n, proving rank C=n is sufficient but not necessary."
     },
     {
       "id": 185,
@@ -3192,7 +3444,10 @@
       ],
       "correct": 0,
       "hint": "Vertical stack.",
-      "solution": "Dual to controllability."
+      "solution": "WHY — ဘာကြောင့်လဲ\nObservability PBH test က uncontrollable-mode test ရဲ့ dual ဖြစ်တယ်။\n\nSTEP-BY-STEP SOLUTION\nFor every eigenvalue λ, stack λI−A and C vertically. Require full column rank n.\n\nVERIFICATION — ပြန်စစ်ခြင်း\nIf rank deficient, there exists nonzero v with Av=λv and Cv=0: an invisible eigenmode.",
+      "why": "Observability PBH test က uncontrollable-mode test ရဲ့ dual ဖြစ်တယ်။",
+      "steps": "For every eigenvalue λ, stack λI−A and C vertically. Require full column rank n.",
+      "verification": "If rank deficient, there exists nonzero v with Av=λv and Cv=0: an invisible eigenmode."
     },
     {
       "id": 186,
@@ -3206,7 +3461,10 @@
       ],
       "correct": 0,
       "hint": "Predict + innovation.",
-      "solution": "Correction uses measurement residual."
+      "solution": "WHY — ဘာကြောင့်လဲ\nObserver က model prediction နဲ့ measurement correction နှစ်ခုကို ပေါင်းတယ်။\n\nSTEP-BY-STEP SOLUTION\nPredict x̂̇=Ax̂+Bu; predicted output ŷ=Cx̂. Add L(y−ŷ) so estimate corrects using residual.\n\nVERIFICATION — ပြန်စစ်ခြင်း\nWhen x̂=x and noise=0, innovation zero and estimate follows exact plant.",
+      "why": "Observer က model prediction နဲ့ measurement correction နှစ်ခုကို ပေါင်းတယ်။",
+      "steps": "Predict x̂̇=Ax̂+Bu; predicted output ŷ=Cx̂. Add L(y−ŷ) so estimate corrects using residual.",
+      "verification": "When x̂=x and noise=0, innovation zero and estimate follows exact plant."
     },
     {
       "id": 187,
@@ -3220,7 +3478,10 @@
       ],
       "correct": 3,
       "hint": "True minus estimate.",
-      "solution": "e=0 means exact estimate."
+      "solution": "WHY — ဘာကြောင့်လဲ\nEstimation error က true state နဲ့ estimated state ရဲ့ ကွာခြားချက်ပါ။\n\nSTEP-BY-STEP SOLUTION\nDefine e=x−x̂. Then x̂=x−e and ė=ẋ−x̂̇.\n\nVERIFICATION — ပြန်စစ်ခြင်း\ne=0 iff estimate equals true state.",
+      "why": "Estimation error က true state နဲ့ estimated state ရဲ့ ကွာခြားချက်ပါ။",
+      "steps": "Define e=x−x̂. Then x̂=x−e and ė=ẋ−x̂̇.",
+      "verification": "e=0 iff estimate equals true state."
     },
     {
       "id": 188,
@@ -3234,7 +3495,10 @@
       ],
       "correct": 2,
       "hint": "Subtract equations.",
-      "solution": "Ax−Ax̂+Bu−Bu−L(Ce+η)."
+      "solution": "WHY — ဘာကြောင့်လဲ\nObserver error dynamics ကို plant minus observer ဖြင့် derive လုပ်ပါ။\n\nSTEP-BY-STEP SOLUTION\ny=Cx+η. ė=Ax+Bu−[Ax̂+Bu+L(Cx+η−Cx̂)]=Ae−LCe−Lη.\n\nVERIFICATION — ပြန်စစ်ခြင်း\nFor η=0, ė=(A−LC)e; known input cancels exactly.",
+      "why": "Observer error dynamics ကို plant minus observer ဖြင့် derive လုပ်ပါ။",
+      "steps": "y=Cx+η. ė=Ax+Bu−[Ax̂+Bu+L(Cx+η−Cx̂)]=Ae−LCe−Lη.",
+      "verification": "For η=0, ė=(A−LC)e; known input cancels exactly."
     },
     {
       "id": 189,
@@ -3248,7 +3512,10 @@
       ],
       "correct": 1,
       "hint": "Subtract.",
-      "solution": "Bu−Bu=0 under exact model."
+      "solution": "WHY — ဘာကြောင့်လဲ\nPlant နဲ့ observer တူညီတဲ့ input/model သုံးရင် Bu term က subtraction မှာ ပျောက်သွားတယ်။\n\nSTEP-BY-STEP SOLUTION\nė=ẋ−x̂̇ contains +Bu−Bu=0. Only state and output innovation terms remain.\n\nVERIFICATION — ပြန်စစ်ခြင်း\nIf observer uses incorrect input, cancellation would not generally hold.",
+      "why": "Plant နဲ့ observer တူညီတဲ့ input/model သုံးရင် Bu term က subtraction မှာ ပျောက်သွားတယ်။",
+      "steps": "ė=ẋ−x̂̇ contains +Bu−Bu=0. Only state and output innovation terms remain.",
+      "verification": "If observer uses incorrect input, cancellation would not generally hold."
     },
     {
       "id": 190,
@@ -3262,7 +3529,10 @@
       ],
       "correct": 0,
       "hint": "Error autonomous.",
-      "solution": "Negative real parts."
+      "solution": "WHY — ဘာကြောင့်လဲ\nNoise-free error ကို zero သို့ exponentially converge လုပ်ဖို့ error matrix Hurwitz ဖြစ်ရတယ်။\n\nSTEP-BY-STEP SOLUTION\ne(t)=e^((A−LC)t)e(0). If all eigenvalues of A−LC have strictly negative real part, exponential decays.\n\nVERIFICATION — ပြန်စစ်ခြင်း\nIf a positive real-part mode exists, some errors grow instead.",
+      "why": "Noise-free error ကို zero သို့ exponentially converge လုပ်ဖို့ error matrix Hurwitz ဖြစ်ရတယ်။",
+      "steps": "e(t)=e^((A−LC)t)e(0). If all eigenvalues of A−LC have strictly negative real part, exponential decays.",
+      "verification": "If a positive real-part mode exists, some errors grow instead."
     },
     {
       "id": 191,
@@ -3276,7 +3546,10 @@
       ],
       "correct": 0,
       "hint": "LC changes first column.",
-      "solution": "Subtract LC."
+      "solution": "WHY — ဘာကြောင့်လဲ\nObserver gain က L C product နဲ့ A ကို ပြောင်းတယ်။\n\nSTEP-BY-STEP SOLUTION\nL=[l₁,l₂]ᵀ, C=[1,0]. LC=[[l₁,0],[l₂,0]]. Subtract from A=[[0,1],[0,0]].\n\nVERIFICATION — ပြန်စစ်ခြင်း\nResult [[−l₁,1],[−l₂,0]]; only first column changed.",
+      "why": "Observer gain က L C product နဲ့ A ကို ပြောင်းတယ်။",
+      "steps": "L=[l₁,l₂]ᵀ, C=[1,0]. LC=[[l₁,0],[l₂,0]]. Subtract from A=[[0,1],[0,0]].",
+      "verification": "Result [[−l₁,1],[−l₂,0]]; only first column changed."
     },
     {
       "id": 192,
@@ -3290,7 +3563,10 @@
       ],
       "correct": 3,
       "hint": "Determinant.",
-      "solution": "s(s+l₁)+l₂."
+      "solution": "WHY — ဘာကြောင့်လဲ\nObserver pole placement ကို error characteristic polynomial နဲ့တွက်တယ်။\n\nSTEP-BY-STEP SOLUTION\nsI−(A−LC)=[[s+l₁,−1],[l₂,s]]. det=s(s+l₁)+l₂=s²+l₁s+l₂.\n\nVERIFICATION — ပြန်စစ်ခြင်း\nTrace=−l₁; determinant=l₂.",
+      "why": "Observer pole placement ကို error characteristic polynomial နဲ့တွက်တယ်။",
+      "steps": "sI−(A−LC)=[[s+l₁,−1],[l₂,s]]. det=s(s+l₁)+l₂=s²+l₁s+l₂.",
+      "verification": "Trace=−l₁; determinant=l₂."
     },
     {
       "id": 193,
@@ -3304,7 +3580,10 @@
       ],
       "correct": 2,
       "hint": "Sum/product.",
-      "solution": "p=s²+.21s+.011."
+      "solution": "WHY — ဘာကြောင့်လဲ\nDesired slow observer poles ကို polynomial အဖြစ်ပြောင်းပါ။\n\nSTEP-BY-STEP SOLUTION\n(s+0.1)(s+0.11)=s²+0.21s+0.011. Match l₁=0.21,l₂=0.011.\n\nVERIFICATION — ပြန်စစ်ခြင်း\nError roots are −0.1 and −0.11, both stable.",
+      "why": "Desired slow observer poles ကို polynomial အဖြစ်ပြောင်းပါ။",
+      "steps": "(s+0.1)(s+0.11)=s²+0.21s+0.011. Match l₁=0.21,l₂=0.011.",
+      "verification": "Error roots are −0.1 and −0.11, both stable."
     },
     {
       "id": 194,
@@ -3318,7 +3597,10 @@
       ],
       "correct": 1,
       "hint": "Compare coefficients.",
-      "solution": "p=s²+2.1s+1.1."
+      "solution": "WHY — ဘာကြောင့်လဲ\nDesired poles −1 and −1.1 အတွက် sum/product သုံးပါ။\n\nSTEP-BY-STEP SOLUTION\n(s+1)(s+1.1)=s²+2.1s+1.1 ⇒ L=[2.1,1.1]ᵀ.\n\nVERIFICATION — ပြန်စစ်ခြင်း\nError trace=−2.1 and det=1.1; target roots recovered.",
+      "why": "Desired poles −1 and −1.1 အတွက် sum/product သုံးပါ။",
+      "steps": "(s+1)(s+1.1)=s²+2.1s+1.1 ⇒ L=[2.1,1.1]ᵀ.",
+      "verification": "Error trace=−2.1 and det=1.1; target roots recovered."
     },
     {
       "id": 195,
@@ -3332,7 +3614,10 @@
       ],
       "correct": 0,
       "hint": "Compare coefficients.",
-      "solution": "p=s²+21s+110."
+      "solution": "WHY — ဘာကြောင့်လဲ\nVery fast observer gain ကိုလည်း coefficient matching ဖြင့်တွက်နိုင်တယ်။\n\nSTEP-BY-STEP SOLUTION\n(s+10)(s+11)=s²+21s+110 ⇒ L=[21,110]ᵀ.\n\nVERIFICATION — ပြန်စစ်ခြင်း\nError polynomial factors exactly; roots −10,−11.",
+      "why": "Very fast observer gain ကိုလည်း coefficient matching ဖြင့်တွက်နိုင်တယ်။",
+      "steps": "(s+10)(s+11)=s²+21s+110 ⇒ L=[21,110]ᵀ.",
+      "verification": "Error polynomial factors exactly; roots −10,−11."
     },
     {
       "id": 196,
@@ -3346,7 +3631,10 @@
       ],
       "correct": 0,
       "hint": "−Lη.",
-      "solution": "Larger gain multiplies measurement errors."
+      "solution": "WHY — ဘာကြောင့်လဲ\nObserver ပိုမြန်အောင် gain တိုးတာ measurement noise ကိုပါ ကြီးစေနိုင်တယ်။\n\nSTEP-BY-STEP SOLUTION\nė=(A−LC)e−Lη. Larger L multiplies the disturbance term; fast poles improve nominal error decay but may increase noise sensitivity.\n\nVERIFICATION — ပြန်စစ်ခြင်း\nCompare L=[.21,.011]ᵀ versus [21,110]ᵀ; the same η produces much larger instantaneous correction.",
+      "why": "Observer ပိုမြန်အောင် gain တိုးတာ measurement noise ကိုပါ ကြီးစေနိုင်တယ်။",
+      "steps": "ė=(A−LC)e−Lη. Larger L multiplies the disturbance term; fast poles improve nominal error decay but may increase noise sensitivity.",
+      "verification": "Compare L=[.21,.011]ᵀ versus [21,110]ᵀ; the same η produces much larger instantaneous correction."
     },
     {
       "id": 197,
@@ -3360,7 +3648,10 @@
       ],
       "correct": 3,
       "hint": "Unobserved errors must decay.",
-      "solution": "PBH only nonstable eigenvalues."
+      "solution": "WHY — ဘာကြောင့်လဲ\nDetectability က unobservable modes တွေ stable ဖြစ်ရင် လုံလောက်တယ်။\n\nSTEP-BY-STEP SOLUTION\nCT PBH observability required for Re λ≥0 only. Hidden modes with negative real parts naturally decay.\n\nVERIFICATION — ပြန်စစ်ခြင်း\nA=diag(−1,−2), C=[1,0] is unobservable but detectable because hidden λ=−2 stable.",
+      "why": "Detectability က unobservable modes တွေ stable ဖြစ်ရင် လုံလောက်တယ်။",
+      "steps": "CT PBH observability required for Re λ≥0 only. Hidden modes with negative real parts naturally decay.",
+      "verification": "A=diag(−1,−2), C=[1,0] is unobservable but detectable because hidden λ=−2 stable."
     },
     {
       "id": 198,
@@ -3374,7 +3665,10 @@
       ],
       "correct": 2,
       "hint": "x̂=x−e.",
-      "solution": "Substitute −Kx+Ke."
+      "solution": "WHY — ဘာကြောင့်လဲ\nEstimated state ကို feedback လုပ်တဲ့အခါ estimation error က plant ထဲ coupling ဖြစ်တယ်။\n\nSTEP-BY-STEP SOLUTION\nx̂=x−e ⇒ u=−K(x−e)=−Kx+Ke. Substitute: ẋ=(A−BK)x+BKe.\n\nVERIFICATION — ပြန်စစ်ခြင်း\nFor e=0, nominal state feedback recovered.",
+      "why": "Estimated state ကို feedback လုပ်တဲ့အခါ estimation error က plant ထဲ coupling ဖြစ်တယ်။",
+      "steps": "x̂=x−e ⇒ u=−K(x−e)=−Kx+Ke. Substitute: ẋ=(A−BK)x+BKe.",
+      "verification": "For e=0, nominal state feedback recovered."
     },
     {
       "id": 199,
@@ -3388,7 +3682,10 @@
       ],
       "correct": 1,
       "hint": "Error independent of x.",
-      "solution": "Block upper triangular."
+      "solution": "WHY — ဘာကြောင့်လဲ\nPlant state and observer error ကို augmented state တစ်ခုအဖြစ်စုနိုင်တယ်။\n\nSTEP-BY-STEP SOLUTION\nẋ=(A−BK)x+BKe; ė=(A−LC)e. Stack [x;e] with block matrix [[A−BK,BK],[0,A−LC]].\n\nVERIFICATION — ပြန်စစ်ခြင်း\nLower-left zero follows because noise-free error dynamics is independent of true x.",
+      "why": "Plant state and observer error ကို augmented state တစ်ခုအဖြစ်စုနိုင်တယ်။",
+      "steps": "ẋ=(A−BK)x+BKe; ė=(A−LC)e. Stack [x;e] with block matrix [[A−BK,BK],[0,A−LC]].",
+      "verification": "Lower-left zero follows because noise-free error dynamics is independent of true x."
     },
     {
       "id": 200,
@@ -3402,7 +3699,10 @@
       ],
       "correct": 0,
       "hint": "Block determinant.",
-      "solution": "Controller and observer independently designed."
+      "solution": "WHY — ဘာကြောင့်လဲ\nSeparation principle က triangular block structure ကြောင့် ဖြစ်တယ်။\n\nSTEP-BY-STEP SOLUTION\ndet(sI−A_aug)=det(sI−(A−BK))·det(sI−(A−LC)). Roots are the union of both block spectra.\n\nVERIFICATION — ပြန်စစ်ခြင်း\nIf both blocks Hurwitz, full augmented system Hurwitz; independent pole design is valid.",
+      "why": "Separation principle က triangular block structure ကြောင့် ဖြစ်တယ်။",
+      "steps": "det(sI−A_aug)=det(sI−(A−BK))·det(sI−(A−LC)). Roots are the union of both block spectra.",
+      "verification": "If both blocks Hurwitz, full augmented system Hurwitz; independent pole design is valid."
     },
     {
       "id": 201,
