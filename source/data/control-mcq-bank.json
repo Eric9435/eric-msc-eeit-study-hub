@@ -3716,7 +3716,10 @@
       ],
       "correct": 0,
       "hint": "Unit circle.",
-      "solution": "ρ(A)<1."
+      "solution": "WHY — ဘာကြောင့်လဲ\nDiscrete-time stability ကို CT လို real part နဲ့ မစစ်ဘဲ unit circle နဲ့စစ်တယ်။\n\nSTEP-BY-STEP SOLUTION\nx(k)=Aᵏx₀; each Jordan mode is a polynomial in k times λᵏ. All eigenvalue magnitudes strictly below 1 ensure exponential decay.\n\nVERIFICATION — ပြန်စစ်ခြင်း\nρ(A)<1 iff A is Schur; boundary modes require separate semisimplicity test.",
+      "why": "Discrete-time stability ကို CT လို real part နဲ့ မစစ်ဘဲ unit circle နဲ့စစ်တယ်။",
+      "steps": "x(k)=Aᵏx₀; each Jordan mode is a polynomial in k times λᵏ. All eigenvalue magnitudes strictly below 1 ensure exponential decay.",
+      "verification": "ρ(A)<1 iff A is Schur; boundary modes require separate semisimplicity test."
     },
     {
       "id": 202,
@@ -3730,7 +3733,10 @@
       ],
       "correct": 3,
       "hint": "Magnitude i=1.",
-      "solution": "max(1,.5,1,1)=1."
+      "solution": "WHY — ဘာကြောင့်လဲ\nSpectral radius ရှာဖို့ complex eigenvalue magnitude တွေတွက်ပါ။\n\nSTEP-BY-STEP SOLUTION\nA1 is triangular with roots 1,−0.5,i,−i. Their magnitudes are 1,0.5,1,1. Take maximum 1.\n\nVERIFICATION — ပြန်စစ်ခြင်း\ni·conjugate(i)=1; the three boundary roots have unit magnitude.",
+      "why": "Spectral radius ရှာဖို့ complex eigenvalue magnitude တွေတွက်ပါ။",
+      "steps": "A1 is triangular with roots 1,−0.5,i,−i. Their magnitudes are 1,0.5,1,1. Take maximum 1.",
+      "verification": "i·conjugate(i)=1; the three boundary roots have unit magnitude."
     },
     {
       "id": 203,
@@ -3744,7 +3750,10 @@
       ],
       "correct": 2,
       "hint": "Simple boundary roots.",
-      "solution": "Bounded, not all decay."
+      "solution": "WHY — ဘာကြောင့်လဲ\nDiscrete marginal stability မှာ boundary roots semisimple ဖြစ်ဖို့လိုတယ်။\n\nSTEP-BY-STEP SOLUTION\nA1 roots are distinct: 1,−0.5,i,−i. All magnitudes≤1; each unit-circle root has AM=GM=1.\n\nVERIFICATION — ပြန်စစ်ခြင်း\nλ=1 yields a constant mode; imaginary unit roots yield bounded oscillations; no polynomial growth.",
+      "why": "Discrete marginal stability မှာ boundary roots semisimple ဖြစ်ဖို့လိုတယ်။",
+      "steps": "A1 roots are distinct: 1,−0.5,i,−i. All magnitudes≤1; each unit-circle root has AM=GM=1.",
+      "verification": "λ=1 yields a constant mode; imaginary unit roots yield bounded oscillations; no polynomial growth."
     },
     {
       "id": 204,
@@ -3758,7 +3767,10 @@
       ],
       "correct": 1,
       "hint": "√(.6²+.8²).",
-      "solution": "√1=1."
+      "solution": "WHY — ဘာကြောင့်လဲ\nComplex number magnitude က real and imaginary components ရဲ့ Euclidean norm ပါ။\n\nSTEP-BY-STEP SOLUTION\nλ=0.6±0.8i ⇒ magnitude=√(0.6²+0.8²)=√(0.36+0.64)=1.\n\nVERIFICATION — ပြန်စစ်ခြင်း\nλ times its conjugate is 1.",
+      "why": "Complex number magnitude က real and imaginary components ရဲ့ Euclidean norm ပါ။",
+      "steps": "λ=0.6±0.8i ⇒ magnitude=√(0.6²+0.8²)=√(0.36+0.64)=1.",
+      "verification": "λ times its conjugate is 1."
     },
     {
       "id": 205,
@@ -3772,7 +3784,10 @@
       ],
       "correct": 0,
       "hint": "Defective unit-circle roots.",
-      "solution": "Jordan powers contain kλ^(k−1)."
+      "solution": "WHY — ဘာကြောင့်လဲ\nUnit-circle magnitude 1 ဖြစ်ရုံနဲ့ marginal stable မဟုတ်ဘူး။ Jordan block size ကိုပါစစ်ရတယ်။\n\nSTEP-BY-STEP SOLUTION\nJ₂(λ)=λI+N with N²=0. J₂ᵏ=λᵏI+kλ^(k−1)N. For x₀=[0,1]ᵀ, first component has magnitude k.\n\nVERIFICATION — ပြန်စစ်ခြင်း\nEach repeated boundary eigenvalue has AM2,GM1. Unbounded k term proves instability.",
+      "why": "Unit-circle magnitude 1 ဖြစ်ရုံနဲ့ marginal stable မဟုတ်ဘူး။ Jordan block size ကိုပါစစ်ရတယ်။",
+      "steps": "J₂(λ)=λI+N with N²=0. J₂ᵏ=λᵏI+kλ^(k−1)N. For x₀=[0,1]ᵀ, first component has magnitude k.",
+      "verification": "Each repeated boundary eigenvalue has AM2,GM1. Unbounded k term proves instability."
     },
     {
       "id": 206,
@@ -3786,7 +3801,10 @@
       ],
       "correct": 0,
       "hint": "Multiply ones vector.",
-      "solution": "A3·1=1."
+      "solution": "WHY — ဘာကြောင့်လဲ\nRow sum 1 ရှိတဲ့ matrix မှာ all-ones vector က eigenvector ဖြစ်တယ်။\n\nSTEP-BY-STEP SOLUTION\nLet e=[1,1,1,1]ᵀ. Each component of A3e is its row sum, which is 1. Therefore A3e=e.\n\nVERIFICATION — ပြန်စစ်ခြင်း\ne≠0; eigenvalue 1 is guaranteed without computing determinant.",
+      "why": "Row sum 1 ရှိတဲ့ matrix မှာ all-ones vector က eigenvector ဖြစ်တယ်။",
+      "steps": "Let e=[1,1,1,1]ᵀ. Each component of A3e is its row sum, which is 1. Therefore A3e=e.",
+      "verification": "e≠0; eigenvalue 1 is guaranteed without computing determinant."
     },
     {
       "id": 207,
@@ -3800,7 +3818,10 @@
       ],
       "correct": 3,
       "hint": "Maximum absolute row sum.",
-      "solution": "Every row sums 1."
+      "solution": "WHY — ဘာကြောင့်လဲ\nInduced infinity norm က absolute row sum အကြီးဆုံးဖြစ်တယ်။\n\nSTEP-BY-STEP SOLUTION\nA3 entries are nonnegative and every row sums to 1. Thus maxᵢ∑ⱼabs(aᵢⱼ)=1.\n\nVERIFICATION — ပြန်စစ်ခြင်း\nNo cancellation of signs occurs because all entries are nonnegative.",
+      "why": "Induced infinity norm က absolute row sum အကြီးဆုံးဖြစ်တယ်။",
+      "steps": "A3 entries are nonnegative and every row sums to 1. Thus maxᵢ∑ⱼabs(aᵢⱼ)=1.",
+      "verification": "No cancellation of signs occurs because all entries are nonnegative."
     },
     {
       "id": 208,
@@ -3814,7 +3835,10 @@
       ],
       "correct": 2,
       "hint": "Submultiplicativity.",
-      "solution": "‖Aᵏ‖∞≤‖A‖∞ᵏ."
+      "solution": "WHY — ဘာကြောင့်လဲ\nMatrix norm submultiplicativity က powers bounded ဖြစ်ကြောင်း ပြနိုင်တယ်။\n\nSTEP-BY-STEP SOLUTION\nFor every integer k≥0, ‖A3ᵏ‖∞≤‖A3‖∞ᵏ=1. Hence ‖A3ᵏx₀‖∞≤‖x₀‖∞.\n\nVERIFICATION — ပြန်စစ်ခြင်း\nThis bound holds for every initial state, so no unstable Jordan growth.",
+      "why": "Matrix norm submultiplicativity က powers bounded ဖြစ်ကြောင်း ပြနိုင်တယ်။",
+      "steps": "For every integer k≥0, ‖A3ᵏ‖∞≤‖A3‖∞ᵏ=1. Hence ‖A3ᵏx₀‖∞≤‖x₀‖∞.",
+      "verification": "This bound holds for every initial state, so no unstable Jordan growth."
     },
     {
       "id": 209,
@@ -3828,7 +3852,10 @@
       ],
       "correct": 1,
       "hint": "Eigenvalue 1 and bounded powers.",
-      "solution": "Constant eigenmode does not decay."
+      "solution": "WHY — ဘာကြောင့်လဲ\nBounded trajectories ဖြစ်ပေမဲ့ eigenvalue1 ကြောင့် state အားလုံး zero သို့ မရောက်ဘူး။\n\nSTEP-BY-STEP SOLUTION\nQ208 shows bounded powers; Q206 gives A3ᵏe=e for all k. Therefore stable but not asymptotically stable.\n\nVERIFICATION — ပြန်စစ်ခြင်း\nBoth conditions together establish marginal stability, independent of exact other roots.",
+      "why": "Bounded trajectories ဖြစ်ပေမဲ့ eigenvalue1 ကြောင့် state အားလုံး zero သို့ မရောက်ဘူး။",
+      "steps": "Q208 shows bounded powers; Q206 gives A3ᵏe=e for all k. Therefore stable but not asymptotically stable.",
+      "verification": "Both conditions together establish marginal stability, independent of exact other roots."
     },
     {
       "id": 210,
@@ -3842,7 +3869,10 @@
       ],
       "correct": 0,
       "hint": "p=z⁴+z³−2z².",
-      "solution": "z²(z+2)(z−1); magnitude 2>1."
+      "solution": "WHY — ဘာကြောင့်လဲ\nCompanion matrix ရဲ့ last row က characteristic polynomial coefficients ကိုဆုံးဖြတ်တယ်။\n\nSTEP-BY-STEP SOLUTION\nLast row [0,0,2,−1] ⇒ p(z)=z⁴+z³−2z²=z²(z²+z−2)=z²(z+2)(z−1).\n\nVERIFICATION — ပြန်စစ်ခြင်း\nRoots 0,0,−2,1. Since magnitude of −2 is 2>1, unstable.",
+      "why": "Companion matrix ရဲ့ last row က characteristic polynomial coefficients ကိုဆုံးဖြတ်တယ်။",
+      "steps": "Last row [0,0,2,−1] ⇒ p(z)=z⁴+z³−2z²=z²(z²+z−2)=z²(z+2)(z−1).",
+      "verification": "Roots 0,0,−2,1. Since magnitude of −2 is 2>1, unstable."
     },
     {
       "id": 211,
@@ -3856,7 +3886,10 @@
       ],
       "correct": 0,
       "hint": "Matrix multiply.",
-      "solution": "−4α+2(1−α);2α−4(1−α)."
+      "solution": "WHY — ဘာကြောင့်လဲ\nControllability matrix second column ရှာဖို့ AB ကို row dot product နဲ့တွက်ပါ။\n\nSTEP-BY-STEP SOLUTION\nA=[[-4,2],[2,−4]], B=[α,1−α]ᵀ. First entry −4α+2(1−α)=2−6α; second 2α−4(1−α)=6α−4.\n\nVERIFICATION — ပြန်စစ်ခြင်း\nAt α=1/2, AB=[−1,−1]ᵀ=−2B.",
+      "why": "Controllability matrix second column ရှာဖို့ AB ကို row dot product နဲ့တွက်ပါ။",
+      "steps": "A=[[-4,2],[2,−4]], B=[α,1−α]ᵀ. First entry −4α+2(1−α)=2−6α; second 2α−4(1−α)=6α−4.",
+      "verification": "At α=1/2, AB=[−1,−1]ᵀ=−2B."
     },
     {
       "id": 212,
@@ -3870,7 +3903,10 @@
       ],
       "correct": 3,
       "hint": "α(6α−4)−(1−α)(2−6α).",
-      "solution": "Expand and cancel squares."
+      "solution": "WHY — ဘာကြောင့်လဲ\n2-state single-input system မှာ ℛ=[B,AB] square ဖြစ်တယ်။\n\nSTEP-BY-STEP SOLUTION\ndet[[α,2−6α],[1−α,6α−4]]=α(6α−4)−(1−α)(2−6α)=6α²−4α−2+8α−6α²=4α−2.\n\nVERIFICATION — ပြန်စစ်ခြင်း\nAt α=0 det=−2; at α=1 det=2; at α=0.5 det=0.",
+      "why": "2-state single-input system မှာ ℛ=[B,AB] square ဖြစ်တယ်။",
+      "steps": "det[[α,2−6α],[1−α,6α−4]]=α(6α−4)−(1−α)(2−6α)=6α²−4α−2+8α−6α²=4α−2.",
+      "verification": "At α=0 det=−2; at α=1 det=2; at α=0.5 det=0."
     },
     {
       "id": 213,
@@ -3884,7 +3920,10 @@
       ],
       "correct": 2,
       "hint": "det=0.",
-      "solution": "4α−2=0."
+      "solution": "WHY — ဘာကြောင့်လဲ\nUncontrollable ဖြစ်တဲ့ parameter ကို determinant သုညထားပြီး ရှာမယ်။\n\nSTEP-BY-STEP SOLUTION\n4α−2=0 ⇒ 4α=2 ⇒ α=1/2.\n\nVERIFICATION — ပြန်စစ်ခြင်း\nSubstitute B=[.5,.5]ᵀ and AB=[−1,−1]ᵀ; columns dependent.",
+      "why": "Uncontrollable ဖြစ်တဲ့ parameter ကို determinant သုညထားပြီး ရှာမယ်။",
+      "steps": "4α−2=0 ⇒ 4α=2 ⇒ α=1/2.",
+      "verification": "Substitute B=[.5,.5]ᵀ and AB=[−1,−1]ᵀ; columns dependent."
     },
     {
       "id": 214,
@@ -3898,7 +3937,10 @@
       ],
       "correct": 1,
       "hint": "Nonzero determinant.",
-      "solution": "Rank 2 exactly when α≠1/2."
+      "solution": "WHY — ဘာကြောင့်လဲ\nDeterminant nonzero ဖြစ်ရင် two columns independent ဖြစ်တယ်။\n\nSTEP-BY-STEP SOLUTION\ndetℛ=4α−2. Require 4α−2≠0 ⇒ α≠1/2 for real α.\n\nVERIFICATION — ပြန်စစ်ခြင်း\nEvery other α yields rank2=n, so controllable.",
+      "why": "Determinant nonzero ဖြစ်ရင် two columns independent ဖြစ်တယ်။",
+      "steps": "detℛ=4α−2. Require 4α−2≠0 ⇒ α≠1/2 for real α.",
+      "verification": "Every other α yields rank2=n, so controllable."
     },
     {
       "id": 215,
@@ -3912,7 +3954,10 @@
       ],
       "correct": 0,
       "hint": "AB=−2B.",
-      "solution": "Both columns parallel; hidden eigenvalue −6."
+      "solution": "WHY — ဘာကြောင့်လဲ\nReachable subspace က controllability matrix column span ပါ။\n\nSTEP-BY-STEP SOLUTION\nAt α=.5, ℛ=[[.5,−1],[.5,−1]]. Second column=−2 first. Thus rangeℛ=span{[1,1]ᵀ}.\n\nVERIFICATION — ပြန်စစ်ခြင်း\nA[1,1]ᵀ=−2[1,1]ᵀ; this direction invariant. Orthogonal [1,−1]ᵀ is unreachable.",
+      "why": "Reachable subspace က controllability matrix column span ပါ။",
+      "steps": "At α=.5, ℛ=[[.5,−1],[.5,−1]]. Second column=−2 first. Thus rangeℛ=span{[1,1]ᵀ}.",
+      "verification": "A[1,1]ᵀ=−2[1,1]ᵀ; this direction invariant. Orthogonal [1,−1]ᵀ is unreachable."
     },
     {
       "id": 216,
@@ -3926,7 +3971,10 @@
       ],
       "correct": 0,
       "hint": "Diagonal.",
-      "solution": "Both .15."
+      "solution": "WHY — ဘာကြောင့်လဲ\nGershgorin disk center ကို A ရဲ့ diagonal element ကနေ ယူတယ်။\n\nSTEP-BY-STEP SOLUTION\nA=[[.15,−.65],[−.65,.15]]. Both diagonal entries a₁₁=a₂₂=.15; both disks centered at .15.\n\nVERIFICATION — ပြန်စစ်ခြင်း\nDisks are centered on real axis, not at off-diagonal −.65.",
+      "why": "Gershgorin disk center ကို A ရဲ့ diagonal element ကနေ ယူတယ်။",
+      "steps": "A=[[.15,−.65],[−.65,.15]]. Both diagonal entries a₁₁=a₂₂=.15; both disks centered at .15.",
+      "verification": "Disks are centered on real axis, not at off-diagonal −.65."
     },
     {
       "id": 217,
@@ -3940,7 +3988,10 @@
       ],
       "correct": 3,
       "hint": "Off-diagonal absolute row sum.",
-      "solution": "One off-diagonal .65."
+      "solution": "WHY — ဘာကြောင့်လဲ\nDisk radius က row တစ်ခုထဲ diagonal မပါသော absolute entries ပေါင်းခြင်းပါ။\n\nSTEP-BY-STEP SOLUTION\nR₁=abs(a₁₂)=.65; R₂=abs(a₂₁)=.65.\n\nVERIFICATION — ပြန်စစ်ခြင်း\nBoth Gershgorin disks are identical with radius .65.",
+      "why": "Disk radius က row တစ်ခုထဲ diagonal မပါသော absolute entries ပေါင်းခြင်းပါ။",
+      "steps": "R₁=abs(a₁₂)=.65; R₂=abs(a₂₁)=.65.",
+      "verification": "Both Gershgorin disks are identical with radius .65."
     },
     {
       "id": 218,
@@ -3954,7 +4005,10 @@
       ],
       "correct": 2,
       "hint": "Center magnitude+radius.",
-      "solution": ".15+.65=.8<1."
+      "solution": "WHY — ဘာကြောင့်လဲ\nGershgorin disks အားလုံး unit circle အတွင်းရှိရင် exponential stability ကို certify လုပ်နိုင်တယ်။\n\nSTEP-BY-STEP SOLUTION\nFor z in disk, magnitude(z)≤magnitude(center)+radius=.15+.65=.8. Therefore every eigenvalue magnitude≤.8<1.\n\nVERIFICATION — ပြန်စစ်ခြင်း\nBoth disks lie entirely inside unit circle; no exact roots needed for this sufficient test.",
+      "why": "Gershgorin disks အားလုံး unit circle အတွင်းရှိရင် exponential stability ကို certify လုပ်နိုင်တယ်။",
+      "steps": "For z in disk, magnitude(z)≤magnitude(center)+radius=.15+.65=.8. Therefore every eigenvalue magnitude≤.8<1.",
+      "verification": "Both disks lie entirely inside unit circle; no exact roots needed for this sufficient test."
     },
     {
       "id": 219,
@@ -3968,7 +4022,10 @@
       ],
       "correct": 1,
       "hint": "Row sum.",
-      "solution": ".15−.65=−.5."
+      "solution": "WHY — ဘာကြောင့်လဲ\nSymmetric matrix မှာ common-mode vector [1,1]ᵀ ကို စမ်းကြည့်ပါ။\n\nSTEP-BY-STEP SOLUTION\nA[1,1]ᵀ=[.15−.65,−.65+.15]ᵀ=[−.5,−.5]ᵀ=−.5v₁.\n\nVERIFICATION — ပြန်စစ်ခြင်း\nThus λ₁=−.5 and magnitude .5<1.",
+      "why": "Symmetric matrix မှာ common-mode vector [1,1]ᵀ ကို စမ်းကြည့်ပါ။",
+      "steps": "A[1,1]ᵀ=[.15−.65,−.65+.15]ᵀ=[−.5,−.5]ᵀ=−.5v₁.",
+      "verification": "Thus λ₁=−.5 and magnitude .5<1."
     },
     {
       "id": 220,
@@ -3982,7 +4039,10 @@
       ],
       "correct": 0,
       "hint": "Difference.",
-      "solution": ".15+.65=.8; both stable."
+      "solution": "WHY — ဘာကြောင့်လဲ\nDifference-mode vector [1,−1]ᵀ က ဒုတိယ eigenvector ပါ။\n\nSTEP-BY-STEP SOLUTION\nA[1,−1]ᵀ=[.15+.65,−.65−.15]ᵀ=[.8,−.8]ᵀ=.8v₂.\n\nVERIFICATION — ပြန်စစ်ခြင်း\nλ₂=.8; λ₁+λ₂=.3=trace(A), product=−.4=det(A).",
+      "why": "Difference-mode vector [1,−1]ᵀ က ဒုတိယ eigenvector ပါ။",
+      "steps": "A[1,−1]ᵀ=[.15+.65,−.65−.15]ᵀ=[.8,−.8]ᵀ=.8v₂.",
+      "verification": "λ₂=.8; λ₁+λ₂=.3=trace(A), product=−.4=det(A)."
     },
     {
       "id": 221,
@@ -3996,7 +4056,10 @@
       ],
       "correct": 0,
       "hint": "Eigenmode powers.",
-      "solution": "Aᵏvᵢ=λᵢᵏvᵢ."
+      "solution": "WHY — ဘာကြောင့်လဲ\nDiscrete modal decomposition မှာ e^(λt) မဟုတ်ဘဲ λᵏ သုံးတယ်။\n\nSTEP-BY-STEP SOLUTION\nx₀=v₁+v₂ ⇒ x(k)=Aᵏv₁+Aᵏv₂=(−.5)ᵏ[1,1]ᵀ+.8ᵏ[1,−1]ᵀ.\n\nVERIFICATION — ပြန်စစ်ခြင်း\nAt k=0, x=[2,0]ᵀ. At k=1, x=[.3,−1.3]ᵀ=A[2,0]ᵀ.",
+      "why": "Discrete modal decomposition မှာ e^(λt) မဟုတ်ဘဲ λᵏ သုံးတယ်။",
+      "steps": "x₀=v₁+v₂ ⇒ x(k)=Aᵏv₁+Aᵏv₂=(−.5)ᵏ[1,1]ᵀ+.8ᵏ[1,−1]ᵀ.",
+      "verification": "At k=0, x=[2,0]ᵀ. At k=1, x=[.3,−1.3]ᵀ=A[2,0]ᵀ."
     },
     {
       "id": 222,
@@ -4010,7 +4073,10 @@
       ],
       "correct": 3,
       "hint": "Cv₁=2,Cv₂=0.",
-      "solution": "Only alternating mode visible."
+      "solution": "WHY — ဘာကြောင့်လဲ\nOutput matrix က visible mode ကို ရွေးပေးတယ်။\n\nSTEP-BY-STEP SOLUTION\nC=[1,1] ⇒ Cv₁=2 and Cv₂=0. Multiply modal state response: y(k)=2(−.5)ᵏ+0·.8ᵏ.\n\nVERIFICATION — ပြန်စစ်ခြင်း\ny(0)=2 and y(1)=−1; output sign alternates and decays.",
+      "why": "Output matrix က visible mode ကို ရွေးပေးတယ်။",
+      "steps": "C=[1,1] ⇒ Cv₁=2 and Cv₂=0. Multiply modal state response: y(k)=2(−.5)ᵏ+0·.8ᵏ.",
+      "verification": "y(0)=2 and y(1)=−1; output sign alternates and decays."
     },
     {
       "id": 223,
@@ -4024,7 +4090,10 @@
       ],
       "correct": 2,
       "hint": "Sum rows.",
-      "solution": "Both −.5."
+      "solution": "WHY — ဘာကြောင့်လဲ\nCA က C rows နဲ့ A columns ရဲ့ dot products ပါ။\n\nSTEP-BY-STEP SOLUTION\n[1,1][[.15,−.65],[−.65,.15]]=[.15−.65,−.65+.15]=[−.5,−.5].\n\nVERIFICATION — ပြန်စစ်ခြင်း\nCA=−.5C; output derivative/next-output rows are dependent.",
+      "why": "CA က C rows နဲ့ A columns ရဲ့ dot products ပါ။",
+      "steps": "[1,1][[.15,−.65],[−.65,.15]]=[.15−.65,−.65+.15]=[−.5,−.5].",
+      "verification": "CA=−.5C; output derivative/next-output rows are dependent."
     },
     {
       "id": 224,
@@ -4038,7 +4107,10 @@
       ],
       "correct": 1,
       "hint": "CA=−.5C.",
-      "solution": "Proportional rows."
+      "solution": "WHY — ဘာကြောင့်လဲ\nObservability matrix မှာ independent rows ဘယ်နှခုရှိလဲ စစ်ပါ။\n\nSTEP-BY-STEP SOLUTION\n𝒪=[C;CA]=[[1,1],[−.5,−.5]]. Row2=−.5 row1; first row nonzero ⇒ rank1.\n\nVERIFICATION — ပြန်စစ်ခြင်း\ndet𝒪=−.5+.5=0. v₂=[1,−1]ᵀ lies in ker𝒪.",
+      "why": "Observability matrix မှာ independent rows ဘယ်နှခုရှိလဲ စစ်ပါ။",
+      "steps": "𝒪=[C;CA]=[[1,1],[−.5,−.5]]. Row2=−.5 row1; first row nonzero ⇒ rank1.",
+      "verification": "det𝒪=−.5+.5=0. v₂=[1,−1]ᵀ lies in ker𝒪."
     },
     {
       "id": 225,
@@ -4052,7 +4124,10 @@
       ],
       "correct": 0,
       "hint": "Visible pole −.5.",
-      "solution": "Every nonzero y changes sign."
+      "solution": "WHY — ဘာကြောင့်လဲ\nUnobservable .8 mode က output မှာ မပေါ်ဘူး။ Visible mode က −.5 တစ်ခုပဲ။\n\nSTEP-BY-STEP SOLUTION\nFor arbitrary x₀=c₁v₁+c₂v₂, y(k)=2c₁(−.5)ᵏ. If c₁≠0, each successive output multiplies by −.5.\n\nVERIFICATION — ပြန်စစ်ခြင်း\nNonzero output alternates sign. c₁=0 gives identically zero output, not a nonzero nonoscillating one.",
+      "why": "Unobservable .8 mode က output မှာ မပေါ်ဘူး။ Visible mode က −.5 တစ်ခုပဲ။",
+      "steps": "For arbitrary x₀=c₁v₁+c₂v₂, y(k)=2c₁(−.5)ᵏ. If c₁≠0, each successive output multiplies by −.5.",
+      "verification": "Nonzero output alternates sign. c₁=0 gives identically zero output, not a nonzero nonoscillating one."
     },
     {
       "id": 226,
@@ -4066,7 +4141,10 @@
       ],
       "correct": 0,
       "hint": "det(zI−A).",
-      "solution": "z(z−1.8)+.8."
+      "solution": "WHY — ဘာကြောင့်လဲ\nDiscrete characteristic polynomial မှာ variable z ကို သုံးတယ်။\n\nSTEP-BY-STEP SOLUTION\nA=[[0,1],[−.8,1.8]], zI−A=[[z,−1],[.8,z−1.8]]. determinant=z(z−1.8)+.8.\n\nVERIFICATION — ပြန်စစ်ခြင်း\nTrace=1.8 and determinant=.8, matching polynomial.",
+      "why": "Discrete characteristic polynomial မှာ variable z ကို သုံးတယ်။",
+      "steps": "A=[[0,1],[−.8,1.8]], zI−A=[[z,−1],[.8,z−1.8]]. determinant=z(z−1.8)+.8.",
+      "verification": "Trace=1.8 and determinant=.8, matching polynomial."
     },
     {
       "id": 227,
@@ -4080,7 +4158,10 @@
       ],
       "correct": 3,
       "hint": "Factor.",
-      "solution": "(z−1)(z−.8)."
+      "solution": "WHY — ဘာကြောင့်လဲ\nQuadratic polynomial ကို factor လုပ်ပြီး discrete poles ရှာပါ။\n\nSTEP-BY-STEP SOLUTION\nz²−1.8z+.8=(z−1)(z−.8). Hence roots1 and .8.\n\nVERIFICATION — ပြန်စစ်ခြင်း\nSum1.8 and product.8 verify coefficients.",
+      "why": "Quadratic polynomial ကို factor လုပ်ပြီး discrete poles ရှာပါ။",
+      "steps": "z²−1.8z+.8=(z−1)(z−.8). Hence roots1 and .8.",
+      "verification": "Sum1.8 and product.8 verify coefficients."
     },
     {
       "id": 228,
@@ -4094,7 +4175,10 @@
       ],
       "correct": 2,
       "hint": "Simple root 1.",
-      "solution": "Other root .8 inside."
+      "solution": "WHY — ဘာကြောင့်လဲ\nDiscrete root 1 က boundary မှာရှိတယ်; root .8 က အတွင်းမှာရှိတယ်။\n\nSTEP-BY-STEP SOLUTION\nEigenvalues distinct; unit-circle root1 has AM=GM=1. Aᵏ bounded but some modes constant.\n\nVERIFICATION — ပြန်စစ်ခြင်း\nNot exponential because λ=1; not unstable because no defective or outside-disk root.",
+      "why": "Discrete root 1 က boundary မှာရှိတယ်; root .8 က အတွင်းမှာရှိတယ်။",
+      "steps": "Eigenvalues distinct; unit-circle root1 has AM=GM=1. Aᵏ bounded but some modes constant.",
+      "verification": "Not exponential because λ=1; not unstable because no defective or outside-disk root."
     },
     {
       "id": 229,
@@ -4108,7 +4192,10 @@
       ],
       "correct": 1,
       "hint": "AB second column.",
-      "solution": "det=−1."
+      "solution": "WHY — ဘာကြောင့်လဲ\nB=e₂ ဖြစ်လို့ AB က second column ပါ။\n\nSTEP-BY-STEP SOLUTION\nB=[0,1]ᵀ, AB=[1,1.8]ᵀ. ℛ=[[0,1],[1,1.8]].\n\nVERIFICATION — ပြန်စစ်ခြင်း\ndetℛ=0·1.8−1·1=−1≠0 ⇒ controllable.",
+      "why": "B=e₂ ဖြစ်လို့ AB က second column ပါ။",
+      "steps": "B=[0,1]ᵀ, AB=[1,1.8]ᵀ. ℛ=[[0,1],[1,1.8]].",
+      "verification": "detℛ=0·1.8−1·1=−1≠0 ⇒ controllable."
     },
     {
       "id": 230,
@@ -4122,7 +4209,10 @@
       ],
       "correct": 0,
       "hint": "CA first row.",
-      "solution": "Rank 2."
+      "solution": "WHY — ဘာကြောင့်လဲ\nC=[1,0] က first row of A ကို CA အဖြစ်ရွေးတယ်။\n\nSTEP-BY-STEP SOLUTION\nCA=[0,1]. Stack C and CA to get 𝒪=[[1,0],[0,1]].\n\nVERIFICATION — ပြန်စစ်ခြင်း\ndet𝒪=1 ⇒ rank2 and observable.",
+      "why": "C=[1,0] က first row of A ကို CA အဖြစ်ရွေးတယ်။",
+      "steps": "CA=[0,1]. Stack C and CA to get 𝒪=[[1,0],[0,1]].",
+      "verification": "det𝒪=1 ⇒ rank2 and observable."
     },
     {
       "id": 231,
@@ -4136,7 +4226,10 @@
       ],
       "correct": 0,
       "hint": "Sum=1; product=.5.",
-      "solution": "Conjugate product .25+.25."
+      "solution": "WHY — ဘာကြောင့်လဲ\nConjugate desired discrete poles မှ real coefficient polynomial ရတယ်။\n\nSTEP-BY-STEP SOLUTION\np_d(z)=(z−(.5+.5i))(z−(.5−.5i))=(z−.5)²+.25=z²−z+.5.\n\nVERIFICATION — ပြန်စစ်ခြင်း\nRoot sum1; product=.5²+.5²=.5.",
+      "why": "Conjugate desired discrete poles မှ real coefficient polynomial ရတယ်။",
+      "steps": "p_d(z)=(z−(.5+.5i))(z−(.5−.5i))=(z−.5)²+.25=z²−z+.5.",
+      "verification": "Root sum1; product=.5²+.5²=.5."
     },
     {
       "id": 232,
@@ -4150,7 +4243,10 @@
       ],
       "correct": 3,
       "hint": "Subtract BK.",
-      "solution": "Only last row."
+      "solution": "WHY — ဘာကြောင့်လဲ\nNegative feedback K သည် B=e₂ ကြောင့် A last row ကိုပဲ ပြောင်းတယ်။\n\nSTEP-BY-STEP SOLUTION\nBK=[[0,0],[k₁,k₂]]. Subtract from A; last row becomes [−.8−k₁,1.8−k₂].\n\nVERIFICATION — ပြန်စစ်ခြင်း\nFirst row [0,1] unchanged, consistent with x₁⁺=x₂.",
+      "why": "Negative feedback K သည် B=e₂ ကြောင့် A last row ကိုပဲ ပြောင်းတယ်။",
+      "steps": "BK=[[0,0],[k₁,k₂]]. Subtract from A; last row becomes [−.8−k₁,1.8−k₂].",
+      "verification": "First row [0,1] unchanged, consistent with x₁⁺=x₂."
     },
     {
       "id": 233,
@@ -4164,7 +4260,10 @@
       ],
       "correct": 2,
       "hint": "Trace/determinant.",
-      "solution": "Trace=1.8−k₂; det=.8+k₁."
+      "solution": "WHY — ဘာကြောင့်လဲ\nClosed-loop polynomial ကို trace/determinant သို့မဟုတ် direct determinant ဖြင့်တွက်ပါ။\n\nSTEP-BY-STEP SOLUTION\nzI−A_cl=[[z,−1],[.8+k₁,z−1.8+k₂]]. determinant=z²+(k₂−1.8)z+(.8+k₁).\n\nVERIFICATION — ပြန်စစ်ခြင်း\nCoefficient of z is negative trace; constant equals determinant.",
+      "why": "Closed-loop polynomial ကို trace/determinant သို့မဟုတ် direct determinant ဖြင့်တွက်ပါ။",
+      "steps": "zI−A_cl=[[z,−1],[.8+k₁,z−1.8+k₂]]. determinant=z²+(k₂−1.8)z+(.8+k₁).",
+      "verification": "Coefficient of z is negative trace; constant equals determinant."
     },
     {
       "id": 234,
@@ -4178,7 +4277,10 @@
       ],
       "correct": 1,
       "hint": ".8+k₁=.5, k₂−1.8=−1.",
-      "solution": "k₁=−.3,k₂=.8."
+      "solution": "WHY — ဘာကြောင့်လဲ\nDesired polynomial နဲ့ actual polynomial တူအောင် K coefficients ရွေးပါ။\n\nSTEP-BY-STEP SOLUTION\nMatch k₂−1.8=−1 ⇒ k₂=.8. Match .8+k₁=.5 ⇒ k₁=−.3.\n\nVERIFICATION — ပြန်စစ်ခြင်း\nA_cl=[[0,1],[−.5,1]], p=z²−z+.5 with roots .5±.5i.",
+      "why": "Desired polynomial နဲ့ actual polynomial တူအောင် K coefficients ရွေးပါ။",
+      "steps": "Match k₂−1.8=−1 ⇒ k₂=.8. Match .8+k₁=.5 ⇒ k₁=−.3.",
+      "verification": "A_cl=[[0,1],[−.5,1]], p=z²−z+.5 with roots .5±.5i."
     },
     {
       "id": 235,
@@ -4192,7 +4294,10 @@
       ],
       "correct": 0,
       "hint": "Square real and imaginary.",
-      "solution": "√(.25+.25)<1."
+      "solution": "WHY — ဘာကြောင့်လဲ\nComplex pole magnitudes ကို unit circle နဲ့ နှိုင်းယှဉ်ပါ။\n\nSTEP-BY-STEP SOLUTION\n√(.5²+.5²)=√.5≈.7071. Both conjugate poles have same magnitude.\n\nVERIFICATION — ပြန်စစ်ခြင်း\n.7071<1, so feedback system exponentially stable.",
+      "why": "Complex pole magnitudes ကို unit circle နဲ့ နှိုင်းယှဉ်ပါ။",
+      "steps": "√(.5²+.5²)=√.5≈.7071. Both conjugate poles have same magnitude.",
+      "verification": ".7071<1, so feedback system exponentially stable."
     },
     {
       "id": 236,
@@ -4206,7 +4311,10 @@
       ],
       "correct": 0,
       "hint": "Sum=.4, product=.08.",
-      "solution": "Conjugate product .04+.04."
+      "solution": "WHY — ဘာကြောင့်လဲ\nObserver target polynomial က desired error eigenvalues မှလာတယ်။\n\nSTEP-BY-STEP SOLUTION\n(z−(.2+.2i))(z−(.2−.2i))=(z−.2)²+.04=z²−.4z+.08.\n\nVERIFICATION — ပြန်စစ်ခြင်း\nSum=.4, product=.08.",
+      "why": "Observer target polynomial က desired error eigenvalues မှလာတယ်။",
+      "steps": "(z−(.2+.2i))(z−(.2−.2i))=(z−.2)²+.04=z²−.4z+.08.",
+      "verification": "Sum=.4, product=.08."
     },
     {
       "id": 237,
@@ -4220,7 +4328,10 @@
       ],
       "correct": 3,
       "hint": "First column changes.",
-      "solution": "Subtract LC."
+      "solution": "WHY — ဘာကြောင့်လဲ\nObserver correction LC က first column ကိုပဲ ပြောင်းတယ်။\n\nSTEP-BY-STEP SOLUTION\nL=[l₁,l₂]ᵀ; C=[1,0]. LC=[[l₁,0],[l₂,0]]. Subtract from A: [[−l₁,1],[−.8−l₂,1.8]].\n\nVERIFICATION — ပြန်စစ်ခြင်း\nSecond column remains [1,1.8]ᵀ.",
+      "why": "Observer correction LC က first column ကိုပဲ ပြောင်းတယ်။",
+      "steps": "L=[l₁,l₂]ᵀ; C=[1,0]. LC=[[l₁,0],[l₂,0]]. Subtract from A: [[−l₁,1],[−.8−l₂,1.8]].",
+      "verification": "Second column remains [1,1.8]ᵀ."
     },
     {
       "id": 238,
@@ -4234,7 +4345,10 @@
       ],
       "correct": 2,
       "hint": "1.8−l₁=.4.",
-      "solution": "l₁=1.4."
+      "solution": "WHY — ဘာကြောင့်လဲ\nDesired observer root sum နဲ့ A−LC trace ကိုညှိပါ။\n\nSTEP-BY-STEP SOLUTION\ntrace(A−LC)=1.8−l₁. Desired roots sum .2+.2=.4 ⇒ 1.8−l₁=.4 ⇒ l₁=1.4.\n\nVERIFICATION — ပြန်စစ်ခြင်း\nTrace after substitution is .4; coefficient of z is −.4.",
+      "why": "Desired observer root sum နဲ့ A−LC trace ကိုညှိပါ။",
+      "steps": "trace(A−LC)=1.8−l₁. Desired roots sum .2+.2=.4 ⇒ 1.8−l₁=.4 ⇒ l₁=1.4.",
+      "verification": "Trace after substitution is .4; coefficient of z is −.4."
     },
     {
       "id": 239,
@@ -4248,7 +4362,10 @@
       ],
       "correct": 1,
       "hint": "−1.8l₁+.8+l₂=.08.",
-      "solution": "−2.52+.8+l₂=.08."
+      "solution": "WHY — ဘာကြောင့်လဲ\nObserver gain ဒုတိယ component ကို determinant matching ဖြင့်ရှာတယ်။\n\nSTEP-BY-STEP SOLUTION\ndet(A−LC)=−1.8l₁+.8+l₂. Substitute l₁=1.4: −2.52+.8+l₂=.08 ⇒ l₂=1.8.\n\nVERIFICATION — ပြန်စစ်ခြင်း\nA−LC=[[-1.4,1],[-2.6,1.8]]; trace .4, det .08 ⇒ p=z²−.4z+.08.",
+      "why": "Observer gain ဒုတိယ component ကို determinant matching ဖြင့်ရှာတယ်။",
+      "steps": "det(A−LC)=−1.8l₁+.8+l₂. Substitute l₁=1.4: −2.52+.8+l₂=.08 ⇒ l₂=1.8.",
+      "verification": "A−LC=[[-1.4,1],[-2.6,1.8]]; trace .4, det .08 ⇒ p=z²−.4z+.08."
     },
     {
       "id": 240,
@@ -4262,7 +4379,10 @@
       ],
       "correct": 0,
       "hint": "Magnitude formula.",
-      "solution": "√(.04+.04)<1."
+      "solution": "WHY — ဘာကြောင့်လဲ\nObserver poles အတွင်းပိုရောက်လေ nominal modal decay မြန်လေပါ။\n\nSTEP-BY-STEP SOLUTION\nMagnitude √(.2²+.2²)=√.08≈.2828. Compare controller magnitude √.5≈.7071.\n\nVERIFICATION — ပြန်စစ်ခြင်း\nBoth observer roots inside unit disk; nominal asymptotic decay is faster than controller.",
+      "why": "Observer poles အတွင်းပိုရောက်လေ nominal modal decay မြန်လေပါ။",
+      "steps": "Magnitude √(.2²+.2²)=√.08≈.2828. Compare controller magnitude √.5≈.7071.",
+      "verification": "Both observer roots inside unit disk; nominal asymptotic decay is faster than controller."
     },
     {
       "id": 241,
@@ -4276,7 +4396,10 @@
       ],
       "correct": 0,
       "hint": "x̂=x−e.",
-      "solution": "x⁺=(A−BK)x+BKe; e⁺=(A−LC)e."
+      "solution": "WHY — ဘာကြောင့်လဲ\nDiscrete augmented system ကို plant state နဲ့ estimation error ဖြင့်ဖန်တီးတယ်။\n\nSTEP-BY-STEP SOLUTION\nx̂=x−e ⇒ u=−Kx+Ke. Thus x⁺=(A−BK)x+BKe. Observer error e⁺=(A−LC)e. Stack blocks.\n\nVERIFICATION — ပြန်စစ်ခြင်း\nLower-left block zero; characteristic polynomial factors into two diagonal blocks.",
+      "why": "Discrete augmented system ကို plant state နဲ့ estimation error ဖြင့်ဖန်တီးတယ်။",
+      "steps": "x̂=x−e ⇒ u=−Kx+Ke. Thus x⁺=(A−BK)x+BKe. Observer error e⁺=(A−LC)e. Stack blocks.",
+      "verification": "Lower-left block zero; characteristic polynomial factors into two diagonal blocks."
     },
     {
       "id": 242,
@@ -4290,7 +4413,10 @@
       ],
       "correct": 3,
       "hint": "Subtract innovation.",
-      "solution": "Input cancels; η remains."
+      "solution": "WHY — ဘာကြောင့်လဲ\nMeasurement noise ကို innovation မှာ ထည့်ပြီး observer update ကို နုတ်ပါ။\n\nSTEP-BY-STEP SOLUTION\ny_m=Cx+η. e⁺=Ax+Bu−[Ax̂+Bu+L(Cx+η−Cx̂)]=(A−LC)e−Lη.\n\nVERIFICATION — ပြန်စစ်ခြင်း\nAt η=0, noise-free error recurrence recovered.",
+      "why": "Measurement noise ကို innovation မှာ ထည့်ပြီး observer update ကို နုတ်ပါ။",
+      "steps": "y_m=Cx+η. e⁺=Ax+Bu−[Ax̂+Bu+L(Cx+η−Cx̂)]=(A−LC)e−Lη.",
+      "verification": "At η=0, noise-free error recurrence recovered."
     },
     {
       "id": 243,
@@ -4304,7 +4430,10 @@
       ],
       "correct": 2,
       "hint": "Block triangular.",
-      "solution": "Union of diagonal block spectra."
+      "solution": "WHY — ဘာကြောင့်လဲ\nBlock triangular matrix eigenvalues က diagonal-block spectra union ပါ။\n\nSTEP-BY-STEP SOLUTION\nA_cl poles .5±.5i; error poles .2±.2i. Product characteristic polynomial (z²−z+.5)(z²−.4z+.08).\n\nVERIFICATION — ပြန်စစ်ခြင်း\nThe four roots are precisely the two target pairs, counting multiplicity.",
+      "why": "Block triangular matrix eigenvalues က diagonal-block spectra union ပါ။",
+      "steps": "A_cl poles .5±.5i; error poles .2±.2i. Product characteristic polynomial (z²−z+.5)(z²−.4z+.08).",
+      "verification": "The four roots are precisely the two target pairs, counting multiplicity."
     },
     {
       "id": 244,
@@ -4318,7 +4447,10 @@
       ],
       "correct": 1,
       "hint": "All magnitudes <1.",
-      "solution": "Schur both blocks."
+      "solution": "WHY — ဘာကြောင့်လဲ\nAugmented exponential stability ရဖို့ diagonal blocks နှစ်ခုစလုံး Schur ဖြစ်ရမယ်။\n\nSTEP-BY-STEP SOLUTION\nController pole magnitudes √.5<1; observer pole magnitudes √.08<1. Hence augmented spectral radius √.5<1.\n\nVERIFICATION — ပြန်စစ်ခြင်း\nBlock coupling BK may affect transients, but does not change eigenvalues.",
+      "why": "Augmented exponential stability ရဖို့ diagonal blocks နှစ်ခုစလုံး Schur ဖြစ်ရမယ်။",
+      "steps": "Controller pole magnitudes √.5<1; observer pole magnitudes √.08<1. Hence augmented spectral radius √.5<1.",
+      "verification": "Block coupling BK may affect transients, but does not change eigenvalues."
     },
     {
       "id": 245,
@@ -4332,7 +4464,10 @@
       ],
       "correct": 0,
       "hint": "Stable forced response.",
-      "solution": "Convolution of bounded input with decaying powers is bounded."
+      "solution": "WHY — ဘာကြောင့်လဲ\nStable observer သည် bounded noise ကြောင့် bounded error ရနိုင်ပေမဲ့ zero error အမြဲမဟုတ်ဘူး။\n\nSTEP-BY-STEP SOLUTION\ne(k)=Fᵏe₀−∑ⱼ₌₀ᵏ⁻¹Fᵏ⁻¹⁻ʲLη(j), F=A−LC Schur. Its powers decay, so bounded η gives bounded convolution.\n\nVERIFICATION — ပြန်စစ်ခြင်း\nConstant η generally yields steady error −(I−F)⁻¹Lη, which need not vanish.",
+      "why": "Stable observer သည် bounded noise ကြောင့် bounded error ရနိုင်ပေမဲ့ zero error အမြဲမဟုတ်ဘူး။",
+      "steps": "e(k)=Fᵏe₀−∑ⱼ₌₀ᵏ⁻¹Fᵏ⁻¹⁻ʲLη(j), F=A−LC Schur. Its powers decay, so bounded η gives bounded convolution.",
+      "verification": "Constant η generally yields steady error −(I−F)⁻¹Lη, which need not vanish."
     },
     {
       "id": 246,
@@ -4346,7 +4481,10 @@
       ],
       "correct": 0,
       "hint": "Homogeneous response over h.",
-      "solution": "Matrix exponential."
+      "solution": "WHY — ဘာကြောင့်လဲ\nExact sampling မှာ CT autonomous solution ကို sampling interval h အတွင်း evaluate လုပ်တယ်။\n\nSTEP-BY-STEP SOLUTION\nx(t+h)=e^(Ah)x(t) when u=0. Setting x(k)=x(kh) gives A_d=e^(Ah).\n\nVERIFICATION — ပြန်စစ်ခြင်း\nA_d=I+Ah+…; I+Ah alone is generally an approximation.",
+      "why": "Exact sampling မှာ CT autonomous solution ကို sampling interval h အတွင်း evaluate လုပ်တယ်။",
+      "steps": "x(t+h)=e^(Ah)x(t) when u=0. Setting x(k)=x(kh) gives A_d=e^(Ah).",
+      "verification": "A_d=I+Ah+…; I+Ah alone is generally an approximation."
     },
     {
       "id": 247,
@@ -4360,7 +4498,10 @@
       ],
       "correct": 3,
       "hint": "Input constant.",
-      "solution": "Integrate forced response."
+      "solution": "WHY — ဘာကြောင့်လဲ\nZero-order hold ဆိုတာ sample interval တစ်ခုလုံး input constant ထားတာပါ။\n\nSTEP-BY-STEP SOLUTION\nx((k+1)h)=e^(Ah)x(kh)+∫₀ʰe^(A(h−τ))B u(k)dτ. Substitute r=h−τ to obtain B_d=∫₀ʰe^(Ar)Bdr.\n\nVERIFICATION — ပြန်စစ်ခြင်း\nIf A=0, B_d=hB, as expected from ẋ=Bu.",
+      "why": "Zero-order hold ဆိုတာ sample interval တစ်ခုလုံး input constant ထားတာပါ။",
+      "steps": "x((k+1)h)=e^(Ah)x(kh)+∫₀ʰe^(A(h−τ))B u(k)dτ. Substitute r=h−τ to obtain B_d=∫₀ʰe^(Ar)Bdr.",
+      "verification": "If A=0, B_d=hB, as expected from ẋ=Bu."
     },
     {
       "id": 248,
@@ -4374,7 +4515,10 @@
       ],
       "correct": 2,
       "hint": "Integrate exponential.",
-      "solution": "Derivative e^(Aτ)=Ae^(Aτ)."
+      "solution": "WHY — ဘာကြောင့်လဲ\nA invertible ဖြစ်ရင် matrix exponential integral ကို closed form ရေးလို့ရတယ်။\n\nSTEP-BY-STEP SOLUTION\nd(e^(Aτ))/dτ=Ae^(Aτ). Integrate: A∫₀ʰe^(Aτ)dτ=e^(Ah)−I. Multiply A⁻¹ then B.\n\nVERIFICATION — ပြန်စစ်ခြင်း\nDifferentiate B_d with respect to h: e^(Ah)B, and B_d(0)=0.",
+      "why": "A invertible ဖြစ်ရင် matrix exponential integral ကို closed form ရေးလို့ရတယ်။",
+      "steps": "d(e^(Aτ))/dτ=Ae^(Aτ). Integrate: A∫₀ʰe^(Aτ)dτ=e^(Ah)−I. Multiply A⁻¹ then B.",
+      "verification": "Differentiate B_d with respect to h: e^(Ah)B, and B_d(0)=0."
     },
     {
       "id": 249,
@@ -4388,7 +4532,10 @@
       ],
       "correct": 1,
       "hint": "Eigenvalues of exponential.",
-      "solution": "Magnitude e^(Reλ h)."
+      "solution": "WHY — ဘာကြောင့်လဲ\nCT eigenvalue mapping က exact exponential sampling ကနေ လာတယ်။\n\nSTEP-BY-STEP SOLUTION\nAv=λv ⇒ Aᵏv=λᵏv. Therefore e^(Ah)v=e^(λh)v. Discrete pole z=e^(λh).\n\nVERIFICATION — ပြန်စစ်ခြင်း\nFor h>0, Re λ<0 ⇒ magnitude z=e^(Re λ·h)<1.",
+      "why": "CT eigenvalue mapping က exact exponential sampling ကနေ လာတယ်။",
+      "steps": "Av=λv ⇒ Aᵏv=λᵏv. Therefore e^(Ah)v=e^(λh)v. Discrete pole z=e^(λh).",
+      "verification": "For h>0, Re λ<0 ⇒ magnitude z=e^(Re λ·h)<1."
     },
     {
       "id": 250,
@@ -4402,7 +4549,10 @@
       ],
       "correct": 0,
       "hint": "Iterate recurrence.",
-      "solution": "Check k=1 gives Ax₀+Bu(0)."
+      "solution": "WHY — ဘာကြောင့်လဲ\nDiscrete state transition ကို recurrence ထပ်ခါထပ်ခါ အစားထိုးပြီး ရှာတယ်။\n\nSTEP-BY-STEP SOLUTION\nx(1)=Ax₀+Bu(0); x(2)=A²x₀+ABu(0)+Bu(1). Continuing gives Aᵏx₀+∑ⱼ₌₀ᵏ⁻¹Aᵏ⁻¹⁻ʲBu(j).\n\nVERIFICATION — ပြန်စစ်ခြင်း\nk=0 gives x₀ with empty sum; k=1 gives original recurrence.",
+      "why": "Discrete state transition ကို recurrence ထပ်ခါထပ်ခါ အစားထိုးပြီး ရှာတယ်။",
+      "steps": "x(1)=Ax₀+Bu(0); x(2)=A²x₀+ABu(0)+Bu(1). Continuing gives Aᵏx₀+∑ⱼ₌₀ᵏ⁻¹Aᵏ⁻¹⁻ʲBu(j).",
+      "verification": "k=0 gives x₀ with empty sum; k=1 gives original recurrence."
     },
     {
       "id": 251,
@@ -4416,7 +4566,10 @@
       ],
       "correct": 0,
       "hint": "ε–δ.",
-      "solution": "For each ε>0 choose δ so ‖x₀‖<δ ⇒ ‖x(t)‖<ε for all t≥0."
+      "solution": "WHY — ဘာကြောင့်လဲ\nLyapunov stability က equilibrium နားကနေ စရင် trajectory နားမှာပဲ ဆက်ရှိနေမယ်ဆိုတာပါ။\n\nSTEP-BY-STEP SOLUTION\nFor any ε>0 choose δ>0 so initial distance from equilibrium <δ implies distance <ε for all future t≥0.\n\nVERIFICATION — ပြန်စစ်ခြင်း\nExample ẋ=0: nearby states stay where they started, stable without convergence.",
+      "why": "Lyapunov stability က equilibrium နားကနေ စရင် trajectory နားမှာပဲ ဆက်ရှိနေမယ်ဆိုတာပါ။",
+      "steps": "For any ε>0 choose δ>0 so initial distance from equilibrium <δ implies distance <ε for all future t≥0.",
+      "verification": "Example ẋ=0: nearby states stay where they started, stable without convergence."
     },
     {
       "id": 252,
@@ -4430,7 +4583,10 @@
       ],
       "correct": 3,
       "hint": "Stability + attractivity.",
-      "solution": "Nearby trajectories approach equilibrium."
+      "solution": "WHY — ဘာကြောင့်လဲ\nAsymptotic stability က bounded nearness နဲ့ convergence နှစ်ခုလုံးလိုတယ်။\n\nSTEP-BY-STEP SOLUTION\nRequire Lyapunov stability and attraction: for all sufficiently close x₀, x(t)→x* as t→∞.\n\nVERIFICATION — ပြန်စစ်ခြင်း\nẋ=−x gives x=e⁻ᵗx₀, satisfying both; ẋ=0 only stable.",
+      "why": "Asymptotic stability က bounded nearness နဲ့ convergence နှစ်ခုလုံးလိုတယ်။",
+      "steps": "Require Lyapunov stability and attraction: for all sufficiently close x₀, x(t)→x* as t→∞.",
+      "verification": "ẋ=−x gives x=e⁻ᵗx₀, satisfying both; ẋ=0 only stable."
     },
     {
       "id": 253,
@@ -4444,7 +4600,10 @@
       ],
       "correct": 2,
       "hint": "Energy-like.",
-      "solution": "Strictly positive outside equilibrium."
+      "solution": "WHY — ဘာကြောင့်လဲ\nLyapunov function ကို energy-like scalar အဖြစ် သတ်မှတ်တယ်။\n\nSTEP-BY-STEP SOLUTION\nAround origin, require V(0)=0 and V(x)>0 for every nonzero x in considered domain.\n\nVERIFICATION — ပြန်စစ်ခြင်း\nV=x₁²+x₂² is positive definite; V=x₁² alone in ℝ² is only semidefinite.",
+      "why": "Lyapunov function ကို energy-like scalar အဖြစ် သတ်မှတ်တယ်။",
+      "steps": "Around origin, require V(0)=0 and V(x)>0 for every nonzero x in considered domain.",
+      "verification": "V=x₁²+x₂² is positive definite; V=x₁² alone in ℝ² is only semidefinite."
     },
     {
       "id": 254,
@@ -4458,7 +4617,10 @@
       ],
       "correct": 1,
       "hint": "Chain rule.",
-      "solution": "Sum ∂V/∂xᵢ fᵢ."
+      "solution": "WHY — ဘာကြောင့်လဲ\nTrajectory တစ်လျှောက် V ဘယ်လိုပြောင်းလဲသလဲ chain rule နဲ့တွက်တယ်။\n\nSTEP-BY-STEP SOLUTION\nV̇=∑ᵢ(∂V/∂xᵢ)ẋᵢ=∇Vᵀf(x).\n\nVERIFICATION — ပြန်စစ်ခြင်း\nFor V=x²/2 and ẋ=−x, V̇=x(−x)=−x².",
+      "why": "Trajectory တစ်လျှောက် V ဘယ်လိုပြောင်းလဲသလဲ chain rule နဲ့တွက်တယ်။",
+      "steps": "V̇=∑ᵢ(∂V/∂xᵢ)ẋᵢ=∇Vᵀf(x).",
+      "verification": "For V=x²/2 and ẋ=−x, V̇=x(−x)=−x²."
     },
     {
       "id": 255,
@@ -4472,7 +4634,10 @@
       ],
       "correct": 0,
       "hint": "Lyapunov sufficient theorem.",
-      "solution": "Strict decay certifies local convergence and stability."
+      "solution": "WHY — ဘာကြောင့်လဲ\nV positive definite နဲ့ V̇ negative definite ဖြစ်ရင် energy အမြဲလျော့တယ်။\n\nSTEP-BY-STEP SOLUTION\nUnder standard smoothness and equilibrium assumptions, local positive definite V and strict negative V̇ imply local asymptotic stability.\n\nVERIFICATION — ပြန်စစ်ခြင်း\nA local certificate does not automatically imply global stability; need global conditions.",
+      "why": "V positive definite နဲ့ V̇ negative definite ဖြစ်ရင် energy အမြဲလျော့တယ်။",
+      "steps": "Under standard smoothness and equilibrium assumptions, local positive definite V and strict negative V̇ imply local asymptotic stability.",
+      "verification": "A local certificate does not automatically imply global stability; need global conditions."
     },
     {
       "id": 256,
@@ -4486,7 +4651,10 @@
       ],
       "correct": 0,
       "hint": "Product rule.",
-      "solution": "ẋᵀPx+xᵀPẋ."
+      "solution": "WHY — ဘာကြောင့်လဲ\nQuadratic V ရဲ့ time derivative ကို product rule နဲ့နှစ်ပိုင်းခွဲတယ်။\n\nSTEP-BY-STEP SOLUTION\nV̇=ẋᵀPx+xᵀPẋ. Substitute ẋ=Ax: (Ax)ᵀPx+xᵀPAx=xᵀ(AᵀP+PA)x.\n\nVERIFICATION — ပြန်စစ်ခြင်း\nFor scalar A=a,P=p, reduces to V̇=2apx².",
+      "why": "Quadratic V ရဲ့ time derivative ကို product rule နဲ့နှစ်ပိုင်းခွဲတယ်။",
+      "steps": "V̇=ẋᵀPx+xᵀPẋ. Substitute ẋ=Ax: (Ax)ᵀPx+xᵀPAx=xᵀ(AᵀP+PA)x.",
+      "verification": "For scalar A=a,P=p, reduces to V̇=2apx²."
     },
     {
       "id": 257,
@@ -4500,7 +4668,10 @@
       ],
       "correct": 3,
       "hint": "Set V̇=−xᵀQx.",
-      "solution": "P,Q positive definite certify Hurwitz."
+      "solution": "WHY — ဘာကြောင့်လဲ\nContinuous Lyapunov equation က V̇ ကို negative definite quadratic form အဖြစ် သတ်မှတ်တာပါ။\n\nSTEP-BY-STEP SOLUTION\nChoose Q=Qᵀ≻0 and solve AᵀP+PA=−Q. If P=Pᵀ≻0, then V=xᵀPx>0 and V̇=−xᵀQx<0 for x≠0.\n\nVERIFICATION — ပြန်စစ်ခြင်း\nFor finite-dimensional LTI, existence of such P,Q is equivalent to A Hurwitz.",
+      "why": "Continuous Lyapunov equation က V̇ ကို negative definite quadratic form အဖြစ် သတ်မှတ်တာပါ။",
+      "steps": "Choose Q=Qᵀ≻0 and solve AᵀP+PA=−Q. If P=Pᵀ≻0, then V=xᵀPx>0 and V̇=−xᵀQx<0 for x≠0.",
+      "verification": "For finite-dimensional LTI, existence of such P,Q is equivalent to A Hurwitz."
     },
     {
       "id": 258,
@@ -4514,7 +4685,10 @@
       ],
       "correct": 2,
       "hint": "2AP=−Q.",
-      "solution": "−4P=−4."
+      "solution": "WHY — ဘာကြောင့်လဲ\nScalar Lyapunov equation က simple algebra ဖြစ်တယ်။\n\nSTEP-BY-STEP SOLUTION\nA=−2,Q=4 ⇒ (−2)P+P(−2)=−4 ⇒ −4P=−4 ⇒ P=1.\n\nVERIFICATION — ပြန်စစ်ခြင်း\nP>0; V=x² and V̇=2x(−2x)=−4x²=−Qx².",
+      "why": "Scalar Lyapunov equation က simple algebra ဖြစ်တယ်။",
+      "steps": "A=−2,Q=4 ⇒ (−2)P+P(−2)=−4 ⇒ −4P=−4 ⇒ P=1.",
+      "verification": "P>0; V=x² and V̇=2x(−2x)=−4x²=−Qx²."
     },
     {
       "id": 259,
@@ -4528,7 +4702,10 @@
       ],
       "correct": 1,
       "hint": "2aᵢpᵢ=−1.",
-      "solution": "−2p₁=−1;−4p₂=−1."
+      "solution": "WHY — ဘာကြောင့်လဲ\nDiagonal A ဖြစ်ရင် P diagonal solution ဖြင့် coefficient matching လုပ်နိုင်တယ်။\n\nSTEP-BY-STEP SOLUTION\nLet P=diag(p₁,p₂). AᵀP+PA=diag(−2p₁,−4p₂)=−I. Hence p₁=1/2,p₂=1/4; off-diagonal zero.\n\nVERIFICATION — ပြန်စစ်ခြင်း\nSubstitute: diag(−1,−1)=−I; both P eigenvalues positive.",
+      "why": "Diagonal A ဖြစ်ရင် P diagonal solution ဖြင့် coefficient matching လုပ်နိုင်တယ်။",
+      "steps": "Let P=diag(p₁,p₂). AᵀP+PA=diag(−2p₁,−4p₂)=−I. Hence p₁=1/2,p₂=1/4; off-diagonal zero.",
+      "verification": "Substitute: diag(−1,−1)=−I; both P eigenvalues positive."
     },
     {
       "id": 260,
@@ -4542,7 +4719,10 @@
       ],
       "correct": 0,
       "hint": "Sylvester criterion.",
-      "solution": "2>0,det=3>0."
+      "solution": "WHY — ဘာကြောင့်လဲ\nSymmetric matrix positive definite ဖြစ်မဖြစ် Sylvester criterion ဖြင့်စစ်နိုင်တယ်။\n\nSTEP-BY-STEP SOLUTION\nP=[[2,1],[1,2]], first leading minor2>0; det=4−1=3>0.\n\nVERIFICATION — ပြန်စစ်ခြင်း\nEigenvalues 3 and1 are both positive; criterion agrees.",
+      "why": "Symmetric matrix positive definite ဖြစ်မဖြစ် Sylvester criterion ဖြင့်စစ်နိုင်တယ်။",
+      "steps": "P=[[2,1],[1,2]], first leading minor2>0; det=4−1=3>0.",
+      "verification": "Eigenvalues 3 and1 are both positive; criterion agrees."
     },
     {
       "id": 261,
@@ -4556,7 +4736,10 @@
       ],
       "correct": 0,
       "hint": "V′=x.",
-      "solution": "x(−x³)=−x⁴."
+      "solution": "WHY — ဘာကြောင့်လဲ\nNonlinear system အတွက် V̇ ကို gradient နဲ့ f(x) မြှောက်ပါ။\n\nSTEP-BY-STEP SOLUTION\nV=x²/2 ⇒ dV/dx=x. With ẋ=−x³, V̇=x(−x³)=−x⁴.\n\nVERIFICATION — ပြန်စစ်ခြင်း\nFor x≠0, −x⁴<0 and at x=0, V̇=0.",
+      "why": "Nonlinear system အတွက် V̇ ကို gradient နဲ့ f(x) မြှောက်ပါ။",
+      "steps": "V=x²/2 ⇒ dV/dx=x. With ẋ=−x³, V̇=x(−x³)=−x⁴.",
+      "verification": "For x≠0, −x⁴<0 and at x=0, V̇=0."
     },
     {
       "id": 262,
@@ -4570,7 +4753,10 @@
       ],
       "correct": 3,
       "hint": "V radially unbounded, V̇ negative definite.",
-      "solution": "Global sufficient theorem applies."
+      "solution": "WHY — ဘာကြောင့်လဲ\nGlobal Lyapunov theorem အတွက် positive definite, radially unbounded V နဲ့ globally negative definite derivative လိုတယ်။\n\nSTEP-BY-STEP SOLUTION\nV=x²/2 grows without bound as magnitude x→∞; V̇=−x⁴<0 outside0. Hence global asymptotic stability.\n\nVERIFICATION — ပြန်စစ်ခြင်း\nExplicit solution x=x₀/√(1+2x₀²t) exists for t≥0 and tends to0.",
+      "why": "Global Lyapunov theorem အတွက် positive definite, radially unbounded V နဲ့ globally negative definite derivative လိုတယ်။",
+      "steps": "V=x²/2 grows without bound as magnitude x→∞; V̇=−x⁴<0 outside0. Hence global asymptotic stability.",
+      "verification": "Explicit solution x=x₀/√(1+2x₀²t) exists for t≥0 and tends to0."
     },
     {
       "id": 263,
@@ -4584,7 +4770,10 @@
       ],
       "correct": 2,
       "hint": "m ẋ₂=−kx₁−cx₂.",
-      "solution": "kx₁x₂+x₂(−kx₁−cx₂)."
+      "solution": "WHY — ဘာကြောင့်လဲ\nMechanical energy ရဲ့ derivative က damper မှာ dissipated power ဖြစ်တယ်။\n\nSTEP-BY-STEP SOLUTION\nẋ₁=x₂, m ẋ₂=−kx₁−cx₂. V̇=kx₁ẋ₁+mx₂ẋ₂=kx₁x₂−kx₁x₂−cx₂²=−cx₂².\n\nVERIFICATION — ပြန်စစ်ခြင်း\nFor c≥0, V nonincreasing; spring terms cancel because potential and kinetic energies exchange.",
+      "why": "Mechanical energy ရဲ့ derivative က damper မှာ dissipated power ဖြစ်တယ်။",
+      "steps": "ẋ₁=x₂, m ẋ₂=−kx₁−cx₂. V̇=kx₁ẋ₁+mx₂ẋ₂=kx₁x₂−kx₁x₂−cx₂²=−cx₂².",
+      "verification": "For c≥0, V nonincreasing; spring terms cancel because potential and kinetic energies exchange."
     },
     {
       "id": 264,
@@ -4598,7 +4787,10 @@
       ],
       "correct": 1,
       "hint": "−cx₂²=0.",
-      "solution": "Zero-velocity line."
+      "solution": "WHY — ဘာကြောင့်လဲ\nV̇=0 set ဆိုတာ energy ချက်ချင်း မလျော့တဲ့ state set ပါ။\n\nSTEP-BY-STEP SOLUTION\nFor c>0, −cx₂²=0 iff x₂=0. x₁ can initially be any real value.\n\nVERIFICATION — ပြန်စစ်ခြင်း\nV̇=0 at [1,0]ᵀ but acceleration may be nonzero; not every such point invariant.",
+      "why": "V̇=0 set ဆိုတာ energy ချက်ချင်း မလျော့တဲ့ state set ပါ။",
+      "steps": "For c>0, −cx₂²=0 iff x₂=0. x₁ can initially be any real value.",
+      "verification": "V̇=0 at [1,0]ᵀ but acceleration may be nonzero; not every such point invariant."
     },
     {
       "id": 265,
@@ -4612,7 +4804,10 @@
       ],
       "correct": 0,
       "hint": "Require ẋ₂=0 too.",
-      "solution": "x₂=0, ẋ₂=−kx₁/m ⇒ x₁=0; LaSalle."
+      "solution": "WHY — ဘာကြောင့်လဲ\nLaSalle မှာ V̇=0 set ထဲ အမြဲနေနိုင်တဲ့ trajectory ကို ရှာရတယ်။\n\nSTEP-BY-STEP SOLUTION\nIf x₂=0 for all t, then ẋ₂=0. Dynamics gives ẋ₂=−kx₁/m, so k,m>0 require x₁=0.\n\nVERIFICATION — ပြန်စစ်ခြင်း\nOnly origin invariant in E; energy sublevel sets compact, so with c>0 LaSalle yields global asymptotic stability.",
+      "why": "LaSalle မှာ V̇=0 set ထဲ အမြဲနေနိုင်တဲ့ trajectory ကို ရှာရတယ်။",
+      "steps": "If x₂=0 for all t, then ẋ₂=0. Dynamics gives ẋ₂=−kx₁/m, so k,m>0 require x₁=0.",
+      "verification": "Only origin invariant in E; energy sublevel sets compact, so with c>0 LaSalle yields global asymptotic stability."
     },
     {
       "id": 266,
@@ -4626,7 +4821,10 @@
       ],
       "correct": 0,
       "hint": "Successive steps.",
-      "solution": "Negative difference means decrease."
+      "solution": "WHY — ဘာကြောင့်လဲ\nDiscrete-time system မှာ continuous derivative အစား successive sample difference သုံးတယ်။\n\nSTEP-BY-STEP SOLUTION\nDefine ΔV(x(k))=V(x(k+1))−V(x(k)). If negative outside equilibrium, V strictly decreases per step.\n\nVERIFICATION — ပြန်စစ်ခြင်း\nFor x⁺=.5x,V=x², difference=.25x²−x²=−.75x².",
+      "why": "Discrete-time system မှာ continuous derivative အစား successive sample difference သုံးတယ်။",
+      "steps": "Define ΔV(x(k))=V(x(k+1))−V(x(k)). If negative outside equilibrium, V strictly decreases per step.",
+      "verification": "For x⁺=.5x,V=x², difference=.25x²−x²=−.75x²."
     },
     {
       "id": 267,
@@ -4640,7 +4838,10 @@
       ],
       "correct": 3,
       "hint": "Insert Ax.",
-      "solution": "(Ax)ᵀP(Ax)−xᵀPx."
+      "solution": "WHY — ဘာကြောင့်လဲ\nQuadratic V ထဲ next state Ax ကို အစားထိုးပါ။\n\nSTEP-BY-STEP SOLUTION\nV(x⁺)=(Ax)ᵀP(Ax)=xᵀAᵀPAx. Subtract V(x)=xᵀPx ⇒ ΔV=xᵀ(AᵀPA−P)x.\n\nVERIFICATION — ပြန်စစ်ခြင်း\nFor scalar A=a, ΔV=(a²−1)Px².",
+      "why": "Quadratic V ထဲ next state Ax ကို အစားထိုးပါ။",
+      "steps": "V(x⁺)=(Ax)ᵀP(Ax)=xᵀAᵀPAx. Subtract V(x)=xᵀPx ⇒ ΔV=xᵀ(AᵀPA−P)x.",
+      "verification": "For scalar A=a, ΔV=(a²−1)Px²."
     },
     {
       "id": 268,
@@ -4654,7 +4855,10 @@
       ],
       "correct": 2,
       "hint": "Set difference negative definite.",
-      "solution": "P,Q≻0 certify Schur."
+      "solution": "WHY — ဘာကြောင့်လဲ\nDiscrete Lyapunov equation က one-step energy loss ကို Q ဖြင့်သတ်မှတ်တယ်။\n\nSTEP-BY-STEP SOLUTION\nChoose Q≻0 and solve AᵀPA−P=−Q. With P≻0, ΔV=−xᵀQx<0 outside origin.\n\nVERIFICATION — ပြန်စစ်ခြင်း\nFor LTI, such P exists for every Q≻0 iff A Schur.",
+      "why": "Discrete Lyapunov equation က one-step energy loss ကို Q ဖြင့်သတ်မှတ်တယ်။",
+      "steps": "Choose Q≻0 and solve AᵀPA−P=−Q. With P≻0, ΔV=−xᵀQx<0 outside origin.",
+      "verification": "For LTI, such P exists for every Q≻0 iff A Schur."
     },
     {
       "id": 269,
@@ -4668,7 +4872,10 @@
       ],
       "correct": 1,
       "hint": "(.25−1)P=−3.",
-      "solution": "−.75P=−3."
+      "solution": "WHY — ဘာကြောင့်လဲ\nScalar discrete Lyapunov equation မှာ A နှစ်ကြိမ်မြှောက်ရတယ်။\n\nSTEP-BY-STEP SOLUTION\nA=.5,Q=3 ⇒ .5P·.5−P=−3 ⇒ (.25−1)P=−3 ⇒ P=4.\n\nVERIFICATION — ပြန်စစ်ခြင်း\nSubstitute .25·4−4=1−4=−3; P positive.",
+      "why": "Scalar discrete Lyapunov equation မှာ A နှစ်ကြိမ်မြှောက်ရတယ်။",
+      "steps": "A=.5,Q=3 ⇒ .5P·.5−P=−3 ⇒ (.25−1)P=−3 ⇒ P=4.",
+      "verification": "Substitute .25·4−4=1−4=−3; P positive."
     },
     {
       "id": 270,
@@ -4682,7 +4889,10 @@
       ],
       "correct": 0,
       "hint": "Square −x.",
-      "solution": "Magnitude unchanged."
+      "solution": "WHY — ဘာကြောင့်လဲ\nDiscrete pole −1 က sign ပြောင်းပေမဲ့ magnitude မပြောင်းဘူး။\n\nSTEP-BY-STEP SOLUTION\nV(x⁺)=(−x)²=x² ⇒ ΔV=0. x(k)=(−1)ᵏx₀.\n\nVERIFICATION — ပြန်စစ်ခြင်း\nAll trajectories bounded; nonzero initial states do not converge. Simple unit-circle root ⇒ marginal.",
+      "why": "Discrete pole −1 က sign ပြောင်းပေမဲ့ magnitude မပြောင်းဘူး။",
+      "steps": "V(x⁺)=(−x)²=x² ⇒ ΔV=0. x(k)=(−1)ᵏx₀.",
+      "verification": "All trajectories bounded; nonzero initial states do not converge. Simple unit-circle root ⇒ marginal."
     },
     {
       "id": 271,
@@ -4696,7 +4906,10 @@
       ],
       "correct": 0,
       "hint": "Energy bounds norm.",
-      "solution": "Continuous radially unbounded V has compact sublevel sets."
+      "solution": "WHY — ဘာကြောင့်လဲ\nRadially unbounded function က state အဝေးသို့သွားလေ V ကြီးလေ ဖြစ်တယ်။\n\nSTEP-BY-STEP SOLUTION\nDefinition: V(x)→∞ as ‖x‖→∞. For continuous V, each finite sublevel {x:V(x)≤c} is closed and bounded.\n\nVERIFICATION — ပြန်စစ်ခြင်း\nV=‖x‖² satisfies; V=1−e^(−‖x‖²) is bounded and does not.",
+      "why": "Radially unbounded function က state အဝေးသို့သွားလေ V ကြီးလေ ဖြစ်တယ်။",
+      "steps": "Definition: V(x)→∞ as ‖x‖→∞. For continuous V, each finite sublevel {x:V(x)≤c} is closed and bounded.",
+      "verification": "V=‖x‖² satisfies; V=1−e^(−‖x‖²) is bounded and does not."
     },
     {
       "id": 272,
@@ -4710,7 +4923,10 @@
       ],
       "correct": 3,
       "hint": "Undamped oscillator example.",
-      "solution": "Need extra invariance argument."
+      "solution": "WHY — ဘာကြောင့်လဲ\nV̇≤0 ဆိုတာ nonincreasing energy သာ အာမခံပြီး strict convergence မဟုတ်ဘူး။\n\nSTEP-BY-STEP SOLUTION\nWith positive definite V and standard Lyapunov assumptions, derivative nonpositive establishes stability. Need negative definite derivative or invariance argument for attractivity.\n\nVERIFICATION — ပြန်စစ်ခြင်း\nUndamped oscillator V=x₁²+x₂², V̇=0; nonzero trajectories persist.",
+      "why": "V̇≤0 ဆိုတာ nonincreasing energy သာ အာမခံပြီး strict convergence မဟုတ်ဘူး။",
+      "steps": "With positive definite V and standard Lyapunov assumptions, derivative nonpositive establishes stability. Need negative definite derivative or invariance argument for attractivity.",
+      "verification": "Undamped oscillator V=x₁²+x₂², V̇=0; nonzero trajectories persist."
     },
     {
       "id": 273,
@@ -4724,7 +4940,10 @@
       ],
       "correct": 2,
       "hint": "Compact positively invariant set.",
-      "solution": "Invariant subset may be smaller than E."
+      "solution": "WHY — ဘာကြောင့်လဲ\nLaSalle principle က energy decrease ရပ်သွားတဲ့ set တစ်ခုလုံးကို မဟုတ်ဘဲ invariant subset ကို အသုံးပြုတယ်။\n\nSTEP-BY-STEP SOLUTION\nOn compact positively invariant Ω with V̇≤0, define E={x∈Ω:V̇(x)=0}; trajectories approach the largest invariant subset M of E.\n\nVERIFICATION — ပြန်စစ်ခြင်း\nDamped oscillator E is x₂=0, but only origin remains there forever.",
+      "why": "LaSalle principle က energy decrease ရပ်သွားတဲ့ set တစ်ခုလုံးကို မဟုတ်ဘဲ invariant subset ကို အသုံးပြုတယ်။",
+      "steps": "On compact positively invariant Ω with V̇≤0, define E={x∈Ω:V̇(x)=0}; trajectories approach the largest invariant subset M of E.",
+      "verification": "Damped oscillator E is x₂=0, but only origin remains there forever."
     },
     {
       "id": 274,
@@ -4738,7 +4957,10 @@
       ],
       "correct": 1,
       "hint": "Integral of e^(Aᵀt)Qe^(At).",
-      "solution": "Converges and solves CT equation."
+      "solution": "WHY — ဘာကြောင့်လဲ\nHurwitz A ရှိရင် Lyapunov equation positive definite solution ကို integral ဖြင့်တည်ဆောက်နိုင်တယ်။\n\nSTEP-BY-STEP SOLUTION\nP=∫₀∞e^(Aᵀt)Qe^(At)dt. Exponential decay ensures convergence; differentiating integrand and integrating gives AᵀP+PA=−Q.\n\nVERIFICATION — ပြန်စစ်ခြင်း\nFor any nonzero x, xᵀPx>0 since Q≻0 and integrand positive near t=0. Solution unique because A Hurwitz.",
+      "why": "Hurwitz A ရှိရင် Lyapunov equation positive definite solution ကို integral ဖြင့်တည်ဆောက်နိုင်တယ်။",
+      "steps": "P=∫₀∞e^(Aᵀt)Qe^(At)dt. Exponential decay ensures convergence; differentiating integrand and integrating gives AᵀP+PA=−Q.",
+      "verification": "For any nonzero x, xᵀPx>0 since Q≻0 and integrand positive near t=0. Solution unique because A Hurwitz."
     },
     {
       "id": 275,
@@ -4752,7 +4974,10 @@
       ],
       "correct": 0,
       "hint": "Discrete sum.",
-      "solution": "Telescopes to AᵀPA−P=−Q."
+      "solution": "WHY — ဘာကြောင့်လဲ\nDiscrete-time Lyapunov solution က continuous integral ရဲ့ sum version ပါ။\n\nSTEP-BY-STEP SOLUTION\nP=∑ⱼ₌₀∞(Aᵀ)ʲQAʲ. Since A Schur, series converges. AᵀPA shifts sum by one index ⇒ AᵀPA−P=−Q.\n\nVERIFICATION — ပြန်စစ်ခြင်း\nj=0 term Q≻0 ensures P≻0; scalar A=.5,Q=3 yields 3/(1−.25)=4.",
+      "why": "Discrete-time Lyapunov solution က continuous integral ရဲ့ sum version ပါ။",
+      "steps": "P=∑ⱼ₌₀∞(Aᵀ)ʲQAʲ. Since A Schur, series converges. AᵀPA shifts sum by one index ⇒ AᵀPA−P=−Q.",
+      "verification": "j=0 term Q≻0 ensures P≻0; scalar A=.5,Q=3 yields 3/(1−.25)=4."
     },
     {
       "id": 276,
@@ -4766,7 +4991,10 @@
       ],
       "correct": 0,
       "hint": "Subtract every entry.",
-      "solution": "0−(−3)=3;0−4=−4."
+      "solution": "WHY — ဘာကြောင့်လဲ\nMatrix subtraction မှာ negative entry ကို နုတ်ရင် plus ဖြစ်တယ်။\n\nSTEP-BY-STEP SOLUTION\nλI−M=[[λ,0],[0,λ]]−[[2,−3],[4,1]]=[[λ−2,3],[−4,λ−1]].\n\nVERIFICATION — ပြန်စစ်ခြင်း\nAdd M back: λI; off-diagonal both cancel.",
+      "why": "Matrix subtraction မှာ negative entry ကို နုတ်ရင် plus ဖြစ်တယ်။",
+      "steps": "λI−M=[[λ,0],[0,λ]]−[[2,−3],[4,1]]=[[λ−2,3],[−4,λ−1]].",
+      "verification": "Add M back: λI; off-diagonal both cancel."
     },
     {
       "id": 277,
@@ -4780,7 +5008,10 @@
       ],
       "correct": 3,
       "hint": "(M−2I)v=0.",
-      "solution": "v₂=0, choose v₁=1."
+      "solution": "WHY — ဘာကြောင့်လဲ\nEigenvector for λ=2 ကို homogeneous equation ဖြင့်ရှာပါ။\n\nSTEP-BY-STEP SOLUTION\nM−2I=[[0,1],[0,1]]. Thus v₂=0; choose v₁=1.\n\nVERIFICATION — ပြန်စစ်ခြင်း\nM[1,0]ᵀ=[2,0]ᵀ=2v.",
+      "why": "Eigenvector for λ=2 ကို homogeneous equation ဖြင့်ရှာပါ။",
+      "steps": "M−2I=[[0,1],[0,1]]. Thus v₂=0; choose v₁=1.",
+      "verification": "M[1,0]ᵀ=[2,0]ᵀ=2v."
     },
     {
       "id": 278,
@@ -4794,7 +5025,10 @@
       ],
       "correct": 2,
       "hint": "Orders 0 to 3.",
-      "solution": "Do not include highest derivative."
+      "solution": "WHY — ဘာကြောင့်လဲ\nFourth-order ODE မှာ independent initial derivatives orders 0 to3 လိုတယ်။\n\nSTEP-BY-STEP SOLUTION\nState x=[z,ż,z̈,z⁽³⁾]ᵀ; highest derivative z⁽⁴⁾ is computed from ODE.\n\nVERIFICATION — ပြန်စစ်ခြင်း\nFour first-order equations recover fourth-order equation; n=4.",
+      "why": "Fourth-order ODE မှာ independent initial derivatives orders 0 to3 လိုတယ်။",
+      "steps": "State x=[z,ż,z̈,z⁽³⁾]ᵀ; highest derivative z⁽⁴⁾ is computed from ODE.",
+      "verification": "Four first-order equations recover fourth-order equation; n=4."
     },
     {
       "id": 279,
@@ -4808,7 +5042,10 @@
       ],
       "correct": 1,
       "hint": "Add orders.",
-      "solution": "3+2=5."
+      "solution": "WHY — ဘာကြောင့်လဲ\nIndependent ODE orders ကိုပေါင်းရင် total derivative-chain dimension ရတယ်။\n\nSTEP-BY-STEP SOLUTION\nThird-order variable contributes 3 initial values; second-order variable contributes2. n=3+2=5.\n\nVERIFICATION — ပြန်စစ်ခြင်း\nState vector can be [v,v̇,v̈,w,ẇ]ᵀ; highest derivatives are not independent.",
+      "why": "Independent ODE orders ကိုပေါင်းရင် total derivative-chain dimension ရတယ်။",
+      "steps": "Third-order variable contributes 3 initial values; second-order variable contributes2. n=3+2=5.",
+      "verification": "State vector can be [v,v̇,v̈,w,ẇ]ᵀ; highest derivatives are not independent."
     },
     {
       "id": 280,
@@ -4822,7 +5059,10 @@
       ],
       "correct": 0,
       "hint": "Only moved terms change sign.",
-      "solution": "Subtract 2q̇ and add 3q."
+      "solution": "WHY — ဘာကြောင့်လဲ\nEquation rearrangement မှာ side ပြောင်းတဲ့ term ရဲ့ sign သာ ပြောင်းရတယ်။\n\nSTEP-BY-STEP SOLUTION\nq̈+2q̇−3q=4r+u. Subtract 2q̇ and add 3q to both sides: q̈=−2q̇+3q+4r+u.\n\nVERIFICATION — ပြန်စစ်ခြင်း\nAdding 2q̇−3q to both sides returns original equation.",
+      "why": "Equation rearrangement မှာ side ပြောင်းတဲ့ term ရဲ့ sign သာ ပြောင်းရတယ်။",
+      "steps": "q̈+2q̇−3q=4r+u. Subtract 2q̇ and add 3q to both sides: q̈=−2q̇+3q+4r+u.",
+      "verification": "Adding 2q̇−3q to both sides returns original equation."
     },
     {
       "id": 281,
@@ -4836,7 +5076,10 @@
       ],
       "correct": 0,
       "hint": "B maps inputs to state derivative.",
-      "solution": "n×m."
+      "solution": "WHY — ဘာကြောင့်လဲ\nB က input vector မှ state derivative သို့ mapping ဖြစ်တယ်။\n\nSTEP-BY-STEP SOLUTION\nn=3,m=2 ⇒ B∈ℝ³ˣ². It has one row per state and one column per input.\n\nVERIFICATION — ပြန်စစ်ခြင်း\n(3×2)(2×1)=3×1, matching ẋ.",
+      "why": "B က input vector မှ state derivative သို့ mapping ဖြစ်တယ်။",
+      "steps": "n=3,m=2 ⇒ B∈ℝ³ˣ². It has one row per state and one column per input.",
+      "verification": "(3×2)(2×1)=3×1, matching ẋ."
     },
     {
       "id": 282,
@@ -4850,7 +5093,10 @@
       ],
       "correct": 3,
       "hint": "Outputs determine rows.",
-      "solution": "p×n,p×m."
+      "solution": "WHY — ဘာကြောင့်လဲ\nC က state မှ output သို့၊ D က input မှ output သို့ map လုပ်တယ်။\n\nSTEP-BY-STEP SOLUTION\nn=3,m=2,p=1 ⇒ C size p×n=1×3; D size p×m=1×2.\n\nVERIFICATION — ပြန်စစ်ခြင်း\nCx and Du both scalar, compatible with y∈ℝ.",
+      "why": "C က state မှ output သို့၊ D က input မှ output သို့ map လုပ်တယ်။",
+      "steps": "n=3,m=2,p=1 ⇒ C size p×n=1×3; D size p×m=1×2.",
+      "verification": "Cx and Du both scalar, compatible with y∈ℝ."
     },
     {
       "id": 283,
@@ -4864,7 +5110,10 @@
       ],
       "correct": 2,
       "hint": "Input coefficients.",
-      "solution": "Bu=[2u,3u]ᵀ."
+      "solution": "WHY — ဘာကြောင့်လဲ\nInput coefficient တစ်ကြောင်းစီ ကောက်ပြီး B column ရေးပါ။\n\nSTEP-BY-STEP SOLUTION\nẋ₁=x₂+2u ⇒ B₁=2; ẋ₂=−x₁+3u ⇒ B₂=3. Thus B=[2,3]ᵀ.\n\nVERIFICATION — ပြန်စစ်ခြင်း\nAx=[x₂,−x₁]ᵀ and Bu=[2u,3u]ᵀ; sum reproduces both equations.",
+      "why": "Input coefficient တစ်ကြောင်းစီ ကောက်ပြီး B column ရေးပါ။",
+      "steps": "ẋ₁=x₂+2u ⇒ B₁=2; ẋ₂=−x₁+3u ⇒ B₂=3. Thus B=[2,3]ᵀ.",
+      "verification": "Ax=[x₂,−x₁]ᵀ and Bu=[2u,3u]ᵀ; sum reproduces both equations."
     },
     {
       "id": 284,
@@ -4878,7 +5127,10 @@
       ],
       "correct": 1,
       "hint": "Output uses x₃.",
-      "solution": "y=2x₃−3u."
+      "solution": "WHY — ဘာကြောင့်လဲ\nOutput မှာ z̈ ဆိုတာ third state ဖြစ်တယ်; −3u ကို D ထဲ ထည့်ပါ။\n\nSTEP-BY-STEP SOLUTION\nWith x₁=z,x₂=ż,x₃=z̈, y=0x₁+0x₂+2x₃−3u. Therefore C=[0,0,2],D=−3.\n\nVERIFICATION — ပြန်စစ်ခြင်း\nCx+Du=2z̈−3u.",
+      "why": "Output မှာ z̈ ဆိုတာ third state ဖြစ်တယ်; −3u ကို D ထဲ ထည့်ပါ။",
+      "steps": "With x₁=z,x₂=ż,x₃=z̈, y=0x₁+0x₂+2x₃−3u. Therefore C=[0,0,2],D=−3.",
+      "verification": "Cx+Du=2z̈−3u."
     },
     {
       "id": 285,
@@ -4892,7 +5144,10 @@
       ],
       "correct": 0,
       "hint": "Time domain, input range.",
-      "solution": "Continuous bounded functions."
+      "solution": "WHY — ဘာကြောင့်လဲ\nAdmissible input function set မှာ domain, range, continuity သုံးခုလုံး သတ်မှတ်ပါ။\n\nSTEP-BY-STEP SOLUTION\nT=[0,∞), U=[−2,2], 𝒰={continuous u:T→U}. Bound must hold at every time.\n\nVERIFICATION — ပြန်စစ်ခြင်း\nu=2sin t admissible; u=3 or discontinuous step not admissible under stated continuity.",
+      "why": "Admissible input function set မှာ domain, range, continuity သုံးခုလုံး သတ်မှတ်ပါ။",
+      "steps": "T=[0,∞), U=[−2,2], 𝒰={continuous u:T→U}. Bound must hold at every time.",
+      "verification": "u=2sin t admissible; u=3 or discontinuous step not admissible under stated continuity."
     },
     {
       "id": 286,
@@ -4906,7 +5161,10 @@
       ],
       "correct": 0,
       "hint": "Real parts negative.",
-      "solution": "Both modes decay."
+      "solution": "WHY — ဘာကြောင့်လဲ\nContinuous-time exponential stability အတွက် real parts strictly negative ဖြစ်ရမယ်။\n\nSTEP-BY-STEP SOLUTION\nDiagonal A roots −2,−3. x(t)=[e⁻²ᵗx₁₀,e⁻³ᵗx₂₀]ᵀ.\n\nVERIFICATION — ပြန်စစ်ခြင်း\n‖x(t)‖≤e⁻²ᵗ‖x₀‖ in Euclidean norm.",
+      "why": "Continuous-time exponential stability အတွက် real parts strictly negative ဖြစ်ရမယ်။",
+      "steps": "Diagonal A roots −2,−3. x(t)=[e⁻²ᵗx₁₀,e⁻³ᵗx₂₀]ᵀ.",
+      "verification": "‖x(t)‖≤e⁻²ᵗ‖x₀‖ in Euclidean norm."
     },
     {
       "id": 287,
@@ -4920,7 +5178,10 @@
       ],
       "correct": 3,
       "hint": "Defective boundary.",
-      "solution": "t e^(iωt) grows."
+      "solution": "WHY — ဘာကြောင့်လဲ\nImaginary-axis eigenvalue မှာ defective Jordan chain ရှိရင် oscillation amplitude ကြီးလာတယ်။\n\nSTEP-BY-STEP SOLUTION\nJ₂(iω)=iωI+N. e^(Jt)=e^(iωt)(I+tN). Initial e₂ gives first component t e^(iωt).\n\nVERIFICATION — ပြန်စစ်ခြင်း\nMagnitude=t→∞; despite Re λ=0, unstable.",
+      "why": "Imaginary-axis eigenvalue မှာ defective Jordan chain ရှိရင် oscillation amplitude ကြီးလာတယ်။",
+      "steps": "J₂(iω)=iωI+N. e^(Jt)=e^(iωt)(I+tN). Initial e₂ gives first component t e^(iωt).",
+      "verification": "Magnitude=t→∞; despite Re λ=0, unstable."
     },
     {
       "id": 288,
@@ -4934,7 +5195,10 @@
       ],
       "correct": 2,
       "hint": "C(sI−A)⁻¹B+D.",
-      "solution": "4·3/(s+2)+1."
+      "solution": "WHY — ဘာကြောင့်လဲ\nScalar state-space transfer function ကို C(sI−A)⁻¹B+D နဲ့တွက်ပါ။\n\nSTEP-BY-STEP SOLUTION\nA=−2,B=3,C=4,D=1. G(s)=4·(s+2)⁻¹·3+1=12/(s+2)+1.\n\nVERIFICATION — ပြန်စစ်ခြင်း\nAt s→∞, G→D=1; at s=0, G=7.",
+      "why": "Scalar state-space transfer function ကို C(sI−A)⁻¹B+D နဲ့တွက်ပါ။",
+      "steps": "A=−2,B=3,C=4,D=1. G(s)=4·(s+2)⁻¹·3+1=12/(s+2)+1.",
+      "verification": "At s→∞, G→D=1; at s=0, G=7."
     },
     {
       "id": 289,
@@ -4948,7 +5212,10 @@
       ],
       "correct": 1,
       "hint": "2·3>7?",
-      "solution": "6<7, Δ₂<0."
+      "solution": "WHY — ဘာကြောင့်လဲ\nCubic Hurwitz test မှာ coefficients positive ရှိရုံနဲ့ မလုံလောက်ဘူး။\n\nSTEP-BY-STEP SOLUTION\na₂=2,a₁=3,a₀=7. Δ₁=2>0; Δ₂=2·3−7=−1<0; Δ₃=7·(−1)=−7.\n\nVERIFICATION — ပြန်စစ်ခြင်း\nStrict Hurwitz criterion fails; polynomial is not Hurwitz.",
+      "why": "Cubic Hurwitz test မှာ coefficients positive ရှိရုံနဲ့ မလုံလောက်ဘူး။",
+      "steps": "a₂=2,a₁=3,a₀=7. Δ₁=2>0; Δ₂=2·3−7=−1<0; Δ₃=7·(−1)=−7.",
+      "verification": "Strict Hurwitz criterion fails; polynomial is not Hurwitz."
     },
     {
       "id": 290,
@@ -4962,7 +5229,10 @@
       ],
       "correct": 0,
       "hint": "2x ẋ.",
-      "solution": "2x(−3x)=−6x²."
+      "solution": "WHY — ဘာကြောင့်လဲ\nV=x² ရဲ့ derivative က 2x ẋ ပါ။\n\nSTEP-BY-STEP SOLUTION\nẋ=−3x ⇒ V̇=2x(−3x)=−6x².\n\nVERIFICATION — ပြန်စစ်ခြင်း\nV̇<0 for all x≠0 and V>0; solution x=e⁻³ᵗx₀.",
+      "why": "V=x² ရဲ့ derivative က 2x ẋ ပါ။",
+      "steps": "ẋ=−3x ⇒ V̇=2x(−3x)=−6x².",
+      "verification": "V̇<0 for all x≠0 and V>0; solution x=e⁻³ᵗx₀."
     },
     {
       "id": 291,
@@ -4976,7 +5246,10 @@
       ],
       "correct": 0,
       "hint": "Nonstable modes must be controllable.",
-      "solution": "λ=1 actuated; λ=−2 stable."
+      "solution": "WHY — ဘာကြောင့်လဲ\nStabilizability အတွက် unstable mode ကို actuate လုပ်နိုင်ဖို့လိုတယ်။\n\nSTEP-BY-STEP SOLUTION\nA=diag(1,−2), B=[1,0]ᵀ. Controllability rank1; inaccessible second mode λ=−2 stable. Choose K=[2,0].\n\nVERIFICATION — ပြန်စစ်ခြင်း\nA−BK=diag(−1,−2) Hurwitz; explicit stabilizing gain verifies.",
+      "why": "Stabilizability အတွက် unstable mode ကို actuate လုပ်နိုင်ဖို့လိုတယ်။",
+      "steps": "A=diag(1,−2), B=[1,0]ᵀ. Controllability rank1; inaccessible second mode λ=−2 stable. Choose K=[2,0].",
+      "verification": "A−BK=diag(−1,−2) Hurwitz; explicit stabilizing gain verifies."
     },
     {
       "id": 292,
@@ -4990,7 +5263,10 @@
       ],
       "correct": 3,
       "hint": "Check hidden mode.",
-      "solution": "First state invisible and grows."
+      "solution": "WHY — ဘာကြောင့်လဲ\nDetectability အတွက် unobservable mode အားလုံး stable ဖြစ်ဖို့လိုတယ်။\n\nSTEP-BY-STEP SOLUTION\nC=[0,1]; hidden v=[1,0]ᵀ satisfies Cv=0 and Av=v (λ=1). This mode grows and cannot be measured.\n\nVERIFICATION — ပြန်စစ်ခြင်း\nFor any L, (A−LC)v=Av=v, so observer error retains unstable pole1.",
+      "why": "Detectability အတွက် unobservable mode အားလုံး stable ဖြစ်ဖို့လိုတယ်။",
+      "steps": "C=[0,1]; hidden v=[1,0]ᵀ satisfies Cv=0 and Av=v (λ=1). This mode grows and cannot be measured.",
+      "verification": "For any L, (A−LC)v=Av=v, so observer error retains unstable pole1."
     },
     {
       "id": 293,
@@ -5004,7 +5280,10 @@
       ],
       "correct": 2,
       "hint": "Magnitude 1.1.",
-      "solution": "Outside circle."
+      "solution": "WHY — ဘာကြောင့်လဲ\nDiscrete pole negative ဖြစ်တာနဲ့ stable မဆိုလိုဘူး; magnitude ကြည့်ပါ။\n\nSTEP-BY-STEP SOLUTION\nλ=−1.1 has magnitude1.1>1. Mode evolves as (−1.1)ᵏx₀.\n\nVERIFICATION — ပြန်စစ်ခြင်း\nMagnitude grows as 1.1ᵏ for nonzero x₀; sign alternates.",
+      "why": "Discrete pole negative ဖြစ်တာနဲ့ stable မဆိုလိုဘူး; magnitude ကြည့်ပါ။",
+      "steps": "λ=−1.1 has magnitude1.1>1. Mode evolves as (−1.1)ᵏx₀.",
+      "verification": "Magnitude grows as 1.1ᵏ for nonzero x₀; sign alternates."
     },
     {
       "id": 294,
@@ -5018,7 +5297,10 @@
       ],
       "correct": 1,
       "hint": "Iterate twice.",
-      "solution": "x₁=2,x₂=3."
+      "solution": "WHY — ဘာကြောင့်လဲ\nDiscrete recurrence ကို initial value မှ step-by-step တွက်ပါ။\n\nSTEP-BY-STEP SOLUTION\nx(0)=0. x(1)=.5·0+2=2. x(2)=.5·2+2=3.\n\nVERIFICATION — ပြန်စစ်ခြင်း\nConstant-input steady value4; x(k)=4(1−.5ᵏ) gives x(2)=3.",
+      "why": "Discrete recurrence ကို initial value မှ step-by-step တွက်ပါ။",
+      "steps": "x(0)=0. x(1)=.5·0+2=2. x(2)=.5·2+2=3.",
+      "verification": "Constant-input steady value4; x(k)=4(1−.5ᵏ) gives x(2)=3."
     },
     {
       "id": 295,
@@ -5032,7 +5314,10 @@
       ],
       "correct": 0,
       "hint": "(.25−1)P.",
-      "solution": "−.75·2=−1.5."
+      "solution": "WHY — ဘာကြောင့်လဲ\nDiscrete quadratic Lyapunov difference ကို A²P−P scalar formula နဲ့တွက်ပါ။\n\nSTEP-BY-STEP SOLUTION\nA=.5,P=2 ⇒ ΔV=(.25·2−2)x²=(.5−2)x²=−1.5x².\n\nVERIFICATION — ပြန်စစ်ခြင်း\nV(x⁺)=.5x² and V(x)=2x²; subtract to get −1.5x².",
+      "why": "Discrete quadratic Lyapunov difference ကို A²P−P scalar formula နဲ့တွက်ပါ။",
+      "steps": "A=.5,P=2 ⇒ ΔV=(.25·2−2)x²=(.5−2)x²=−1.5x².",
+      "verification": "V(x⁺)=.5x² and V(x)=2x²; subtract to get −1.5x²."
     },
     {
       "id": 296,
@@ -5046,7 +5331,10 @@
       ],
       "correct": 0,
       "hint": "Set vs scalar.",
-      "solution": "σ={λ},ρ=max magnitude."
+      "solution": "WHY — ဘာကြောင့်လဲ\nSpectrum နှင့် spectral radius မတူဘူး။ Spectrum က set, radius က nonnegative scalar ပါ။\n\nSTEP-BY-STEP SOLUTION\nσ(A)={λ:det(λI−A)=0}; ρ(A)=max of eigenvalue magnitudes.\n\nVERIFICATION — ပြန်စစ်ခြင်း\nExample σ={−2,1,i}, ρ=2 (not −2 or maximum real part1).",
+      "why": "Spectrum နှင့် spectral radius မတူဘူး။ Spectrum က set, radius က nonnegative scalar ပါ။",
+      "steps": "σ(A)={λ:det(λI−A)=0}; ρ(A)=max of eigenvalue magnitudes.",
+      "verification": "Example σ={−2,1,i}, ρ=2 (not −2 or maximum real part1)."
     },
     {
       "id": 297,
@@ -5060,7 +5348,10 @@
       ],
       "correct": 3,
       "hint": "z=e^(λh).",
-      "solution": "e^(−1) inside unit disk."
+      "solution": "WHY — ဘာကြောင့်လဲ\nContinuous pole ကို discrete sampling လုပ်ရင် exponent ထဲ λh ဝင်တယ်။\n\nSTEP-BY-STEP SOLUTION\nλ=−2, h=.5 ⇒ z=e^(λh)=e⁻¹≈.3679.\n\nVERIFICATION — ပြန်စစ်ခြင်း\nMagnitude<1; stable CT pole maps inside unit circle.",
+      "why": "Continuous pole ကို discrete sampling လုပ်ရင် exponent ထဲ λh ဝင်တယ်။",
+      "steps": "λ=−2, h=.5 ⇒ z=e^(λh)=e⁻¹≈.3679.",
+      "verification": "Magnitude<1; stable CT pole maps inside unit circle."
     },
     {
       "id": 298,
@@ -5074,7 +5365,10 @@
       ],
       "correct": 2,
       "hint": "(s+2)(s+4).",
-      "solution": "s²+6s+8."
+      "solution": "WHY — ဘာကြောင့်လဲ\nDouble integrator gain ကို desired second-order polynomial နဲ့တိုက်ပါ။\n\nSTEP-BY-STEP SOLUTION\nDesired p=(s+2)(s+4)=s²+6s+8. Closed-loop p=s²+k₁s+k₀, so k₀=8,k₁=6.\n\nVERIFICATION — ပြန်စစ်ခြင်း\nA−BK=[[0,1],[−8,−6]], roots −2,−4.",
+      "why": "Double integrator gain ကို desired second-order polynomial နဲ့တိုက်ပါ။",
+      "steps": "Desired p=(s+2)(s+4)=s²+6s+8. Closed-loop p=s²+k₁s+k₀, so k₀=8,k₁=6.",
+      "verification": "A−BK=[[0,1],[−8,−6]], roots −2,−4."
     },
     {
       "id": 299,
@@ -5088,7 +5382,10 @@
       ],
       "correct": 1,
       "hint": "1.2−2k=.3.",
-      "solution": "2k=.9⇒k=.45."
+      "solution": "WHY — ဘာကြောင့်လဲ\nScalar discrete feedback မှာ closed-loop pole ကို တိုက်ရိုက် သတ်မှတ်လို့ရတယ်။\n\nSTEP-BY-STEP SOLUTION\nx⁺=1.2x+2(−kx)=(1.2−2k)x. Set 1.2−2k=.3 ⇒ 2k=.9 ⇒ k=.45.\n\nVERIFICATION — ပြန်စစ်ခြင်း\n1.2−2·.45=.3; magnitude .3<1.",
+      "why": "Scalar discrete feedback မှာ closed-loop pole ကို တိုက်ရိုက် သတ်မှတ်လို့ရတယ်။",
+      "steps": "x⁺=1.2x+2(−kx)=(1.2−2k)x. Set 1.2−2k=.3 ⇒ 2k=.9 ⇒ k=.45.",
+      "verification": "1.2−2·.45=.3; magnitude .3<1."
     },
     {
       "id": 300,
@@ -5102,7 +5399,10 @@
       ],
       "correct": 0,
       "hint": "Block triangular.",
-      "solution": "Union of stable spectra."
+      "solution": "WHY — ဘာကြောင့်လဲ\nSeparation principle က feedback နဲ့ observer design ကို သီးခြားလုပ်နိုင်စေတယ်။\n\nSTEP-BY-STEP SOLUTION\nExact model and noise-free error yield block matrix [[A−BK,BK],[0,A−LC]]. Eigenvalues are union of diagonal blocks.\n\nVERIFICATION — ပြန်စစ်ခြင်း\nIf both blocks Hurwitz (CT) or Schur (DT), every augmented mode exponentially decays. Persistent noise would require separate forced-response analysis.",
+      "why": "Separation principle က feedback နဲ့ observer design ကို သီးခြားလုပ်နိုင်စေတယ်။",
+      "steps": "Exact model and noise-free error yield block matrix [[A−BK,BK],[0,A−LC]]. Eigenvalues are union of diagonal blocks.",
+      "verification": "If both blocks Hurwitz (CT) or Schur (DT), every augmented mode exponentially decays. Persistent noise would require separate forced-response analysis."
     }
   ]
 }
