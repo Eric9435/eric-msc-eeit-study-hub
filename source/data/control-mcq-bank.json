@@ -1,0 +1,4508 @@
+{
+  "version": 1,
+  "description": "Independent practice questions mapped to Control Systems Sheets 1–6 and introductory Lyapunov scope. Not official exam MCQs.",
+  "batches": [
+    {
+      "number": 1,
+      "topic": "I.1 • Eigenvalues",
+      "context": "A = [[4,1],[2,3]]"
+    },
+    {
+      "number": 2,
+      "topic": "I.1 • Triangular matrix",
+      "context": "L=[[1,0,0,0,0],[2,−5,0,0,0],[4,5,2,0,0],[7,8,9,3,0],[9,8,2,3,2]]"
+    },
+    {
+      "number": 3,
+      "topic": "I.2 • System 1 states",
+      "context": "v̈+a₁v̇+a₂v=a₁ẇ+a₂w+bu\nẅ+a₃ẇ+a₄w=a₅v̇+a₆v\ny₁=v, y₂=w−v"
+    },
+    {
+      "number": 4,
+      "topic": "I.2 • System 1 ABCD",
+      "context": "v̈+a₁v̇+a₂v=a₁ẇ+a₂w+bu\nẅ+a₃ẇ+a₄w=a₅v̇+a₆v\ny₁=v, y₂=w−v\nx=[v,w,v̇,ẇ]ᵀ"
+    },
+    {
+      "number": 5,
+      "topic": "I.2 • System 2",
+      "context": "z⁽³⁾+a₂z̈+a₁ż+a₀z=bu; y=z+du"
+    },
+    {
+      "number": 6,
+      "topic": "I.2 • System tuple 1",
+      "context": "t≥0; piecewise continuous u; |u(t)|≤1; x∈ℝ⁴; outputs v,w−v."
+    },
+    {
+      "number": 7,
+      "topic": "I.2 • System tuple 2",
+      "context": "z⁽³⁾+a₂z̈+a₁ż+a₀z=bu; y=z+du\nt∈ℝ; continuous nonnegative input."
+    },
+    {
+      "number": 8,
+      "topic": "I.3 • Homogeneity",
+      "context": "LTI state response"
+    },
+    {
+      "number": 9,
+      "topic": "I.3 • Additivity",
+      "context": "Independent practice"
+    },
+    {
+      "number": 10,
+      "topic": "I.4 • Transfer to ODE",
+      "context": "P(s)=s³+a₂s²+a₁s+a₀; G=b₀/P"
+    },
+    {
+      "number": 11,
+      "topic": "I.4 • Numerator with derivative",
+      "context": "G=(b₁s+b₀)/P(s)"
+    },
+    {
+      "number": 12,
+      "topic": "I.4 • State-space to transfer function",
+      "context": "A companion last row [−2,−3,−4], B=e₃, C=[3,1,0], D=0"
+    },
+    {
+      "number": 13,
+      "topic": "I.4 • Equivalent realizations",
+      "context": "G=(s+3)/(s³+4s²+3s+2)"
+    },
+    {
+      "number": 14,
+      "topic": "I.5 • Pendulum modeling",
+      "context": "mℓ²θ̈+mgℓ sinθ=τ"
+    },
+    {
+      "number": 15,
+      "topic": "I.5 • Equilibrium and Jacobian",
+      "context": "Pendulum, τ=0"
+    },
+    {
+      "number": 16,
+      "topic": "I.5 • Pendulum stability",
+      "context": "m,ℓ,g>0, no damping"
+    },
+    {
+      "number": 17,
+      "topic": "I.6 • Jordan form",
+      "context": "AM and GM"
+    },
+    {
+      "number": 18,
+      "topic": "I.6 • Jordan multiplicities",
+      "context": "Blocks J₃(2), [2], J₃(−1), [0], [0], [0]"
+    },
+    {
+      "number": 19,
+      "topic": "I.6 • Jordan exponentials",
+      "context": "J=λI+N"
+    },
+    {
+      "number": 20,
+      "topic": "I.8 • Stable modal response",
+      "context": "A=[[0,1],[−2,−3]], x₀=[1,1]ᵀ"
+    },
+    {
+      "number": 21,
+      "topic": "I.8 • Oscillatory modal response",
+      "context": "A=[[0,1],[−1,0]], x₀=[1,1]ᵀ"
+    },
+    {
+      "number": 22,
+      "topic": "I.8 • Unstable modes",
+      "context": "A=diag(1,−2)"
+    },
+    {
+      "number": 23,
+      "topic": "I.9 • Marginal stability",
+      "context": "A=[[0,1],[0,−1]]"
+    },
+    {
+      "number": 24,
+      "topic": "I.9 • Defective zero mode",
+      "context": "A=[[0,1],[0,0]]"
+    },
+    {
+      "number": 25,
+      "topic": "I.10 • Quartic Hurwitz",
+      "context": "A=[[0,1,0,0],[-1,-1,1,1],[0,0,0,1],[1,1,-2,-1]]"
+    },
+    {
+      "number": 26,
+      "topic": "I.10 • Cubic Hurwitz",
+      "context": "p=s³+a₂s²+a₁s+a₀"
+    },
+    {
+      "number": 27,
+      "topic": "I.10 • Fifth-order Hurwitz",
+      "context": "p=s⁵+a₄s⁴+a₃s³+a₂s²+a₁s+a₀"
+    },
+    {
+      "number": 28,
+      "topic": "S4 II.1 • Controllability",
+      "context": "Continuous LTI"
+    },
+    {
+      "number": 29,
+      "topic": "S4 II.1 • Hautus example",
+      "context": "A=[[2,1,0],[0,−1,1],[0,0,−3]], B=[0,1,0]ᵀ"
+    },
+    {
+      "number": 30,
+      "topic": "S4 II.2 • Three controllability tests",
+      "context": "Practice using exercise matrices"
+    },
+    {
+      "number": 31,
+      "topic": "S4 II.2 • Coefficient matching",
+      "context": "u=−Kx; desired poles −3±i,−3"
+    },
+    {
+      "number": 32,
+      "topic": "S4 II.2 • Ackermann",
+      "context": "A₁ and B=e₃ from earlier batch"
+    },
+    {
+      "number": 33,
+      "topic": "S4 II.3 • Double integrator gains",
+      "context": "A=[[0,1],[0,0]], B=e₂"
+    },
+    {
+      "number": 34,
+      "topic": "S4 II.3 • Noise and MATLAB",
+      "context": "State feedback with noisy measurement x+η"
+    },
+    {
+      "number": 35,
+      "topic": "S5 II.1 • Multiple inputs",
+      "context": "A=[[0,1],[0,0]], B=[[0,1],[1,0]]"
+    },
+    {
+      "number": 36,
+      "topic": "S5 II.2 • Observability",
+      "context": "A=[[-3,4,4],[1,−3,−1],[−1,2,0]], C=[0,0,1]"
+    },
+    {
+      "number": 37,
+      "topic": "S5 II.2 • Second observability test",
+      "context": "A=[[-1,5,0],[0,−2,0],[1,0,−3]], C=[[1,0,0],[0,0,1]]"
+    },
+    {
+      "number": 38,
+      "topic": "S5 II.2 • Luenberger",
+      "context": "y=Cx+η"
+    },
+    {
+      "number": 39,
+      "topic": "S5 II.2 • Observer gains",
+      "context": "A=[[0,1],[0,0]], C=[1,0]"
+    },
+    {
+      "number": 40,
+      "topic": "S5 II.2 • Noise and separation",
+      "context": "Observer-based controller"
+    },
+    {
+      "number": 41,
+      "topic": "III.1 • Unit circle A1 and A2",
+      "context": "Discrete x(k+1)=Ax(k)"
+    },
+    {
+      "number": 42,
+      "topic": "III.1 • A3 and A4",
+      "context": "A3 nonnegative, row sums 1; A4 companion last row [0,0,2,−1]"
+    },
+    {
+      "number": 43,
+      "topic": "III.2 • Reachable subspace",
+      "context": "A=[[-4,2],[2,-4]], B=[α,1−α]ᵀ"
+    },
+    {
+      "number": 44,
+      "topic": "III.3 • Gershgorin",
+      "context": "A=[[.15,−.65],[−.65,.15]]"
+    },
+    {
+      "number": 45,
+      "topic": "III.3 • Response and observability",
+      "context": "A same; C=[1,1], x₀=v₁+v₂, u=0"
+    },
+    {
+      "number": 46,
+      "topic": "III.4 • Plant stability and ranks",
+      "context": "A=[[0,1],[−.8,1.8]], B=e₂, C=[1,0]"
+    },
+    {
+      "number": 47,
+      "topic": "III.4 • Feedback gain",
+      "context": "Target poles .5±.5i"
+    },
+    {
+      "number": 48,
+      "topic": "III.4 • Observer gain",
+      "context": "Target poles .2±.2i"
+    },
+    {
+      "number": 49,
+      "topic": "III.4 • Separation and noise",
+      "context": "Observer-based discrete controller"
+    },
+    {
+      "number": 50,
+      "topic": "III • Sampling and discrete solution",
+      "context": "Sampling h, ZOH"
+    },
+    {
+      "number": 51,
+      "topic": "IV.1–32 • Stability foundations",
+      "context": "Introductory Lyapunov"
+    },
+    {
+      "number": 52,
+      "topic": "IV • Continuous Lyapunov equation",
+      "context": "V=xᵀPx, P=Pᵀ"
+    },
+    {
+      "number": 53,
+      "topic": "IV • Nonlinear Lyapunov and invariance",
+      "context": "Independent practice"
+    },
+    {
+      "number": 54,
+      "topic": "IV • Discrete Lyapunov",
+      "context": "Corresponding discrete-time concepts"
+    },
+    {
+      "number": 55,
+      "topic": "IV • Lyapunov theorem checks",
+      "context": "Stability, LaSalle, LTI"
+    },
+    {
+      "number": 56,
+      "topic": "Revision • Matrix algebra and order",
+      "context": "New examples on recorded weak topics"
+    },
+    {
+      "number": 57,
+      "topic": "Revision • ABCD and tuple",
+      "context": "New examples"
+    },
+    {
+      "number": 58,
+      "topic": "Mock • Continuous stability",
+      "context": "Independent revision"
+    },
+    {
+      "number": 59,
+      "topic": "Mock • Control and discrete",
+      "context": "Independent revision"
+    },
+    {
+      "number": 60,
+      "topic": "Mock • Integrated review",
+      "context": "Independent revision"
+    }
+  ],
+  "questions": [
+    {
+      "id": 1,
+      "batch": 1,
+      "prompt": "λI − A?",
+      "options": [
+        "[[λ+4,1],[2,λ+3]]",
+        "[[λ−4,−1],[−2,λ−3]]",
+        "[[λ−4,1],[2,λ−3]]",
+        "[[4,λ−1],[λ−2,3]]"
+      ],
+      "correct": 1,
+      "hint": "λI မှ A တစ်ခုလုံး နုတ်ပါ။",
+      "solution": "λI−A = [[λ−4,0−1],[0−2,λ−3]]. Off-diagonal signs ပြောင်းရသည်။"
+    },
+    {
+      "id": 2,
+      "batch": 1,
+      "prompt": "det(λI−A)?",
+      "options": [
+        "λ²−7λ+14",
+        "λ²+7λ+10",
+        "λ²−7λ+10",
+        "λ²−7λ−10"
+      ],
+      "correct": 2,
+      "hint": "ad−bc",
+      "solution": "(λ−4)(λ−3)−2=λ²−7λ+10. Check trace=7, det=10."
+    },
+    {
+      "id": 3,
+      "batch": 1,
+      "prompt": "Eigenvalues?",
+      "options": [
+        "4,3",
+        "−5,−2",
+        "10,7",
+        "5,2"
+      ],
+      "correct": 3,
+      "hint": "Factor λ²−7λ+10.",
+      "solution": "(λ−5)(λ−2)=0. Sum 7, product 10."
+    },
+    {
+      "id": 4,
+      "batch": 1,
+      "prompt": "Eigenvector at λ=5?",
+      "options": [
+        "[1,1]ᵀ",
+        "[1,−1]ᵀ",
+        "[1,2]ᵀ",
+        "[0,1]ᵀ"
+      ],
+      "correct": 0,
+      "hint": "(A−5I)v=0",
+      "solution": "−v₁+v₂=0; choose v₁=1. Av=[5,5]ᵀ=5v."
+    },
+    {
+      "id": 5,
+      "batch": 1,
+      "prompt": "Eigenvector at λ=2?",
+      "options": [
+        "[1,2]ᵀ",
+        "[2,1]ᵀ",
+        "[1,−2]ᵀ",
+        "[1,1]ᵀ"
+      ],
+      "correct": 2,
+      "hint": "(A−2I)v=0",
+      "solution": "2v₁+v₂=0; choose v₁=1. Av=[2,−4]ᵀ=2v."
+    },
+    {
+      "id": 6,
+      "batch": 2,
+      "prompt": "Matrix type?",
+      "options": [
+        "Upper triangular",
+        "Diagonal",
+        "Lower triangular",
+        "Identity"
+      ],
+      "correct": 2,
+      "hint": "Diagonal အပေါ်ဘက်ကြည့်ပါ။",
+      "solution": "All entries above diagonal are zero."
+    },
+    {
+      "id": 7,
+      "batch": 2,
+      "prompt": "Eigenvalues with multiplicity?",
+      "options": [
+        "1,−5,2,3,2",
+        "1,5,2,3,2",
+        "1,2,4,7,9",
+        "0,0,0,0,0"
+      ],
+      "correct": 0,
+      "hint": "Diagonal entries.",
+      "solution": "Read diagonal; sum 3=trace."
+    },
+    {
+      "id": 8,
+      "batch": 2,
+      "prompt": "Spectrum?",
+      "options": [
+        "{1,5,2,3}",
+        "{1,−5,2,3,9}",
+        "{1,2,3}",
+        "{−5,1,2,3}"
+      ],
+      "correct": 3,
+      "hint": "Set ထဲ repeated value တစ်ကြိမ်ပဲရေးပါ။",
+      "solution": "Distinct eigenvalues are −5,1,2,3."
+    },
+    {
+      "id": 9,
+      "batch": 2,
+      "prompt": "Spectral radius?",
+      "options": [
+        "3",
+        "5",
+        "−5",
+        "9"
+      ],
+      "correct": 1,
+      "hint": "ρ=max magnitude.",
+      "solution": "max(1,5,2,3,2)=5."
+    },
+    {
+      "id": 10,
+      "batch": 2,
+      "prompt": "Characteristic polynomial?",
+      "options": [
+        "(λ−1)(λ+5)(λ−2)²(λ−3)",
+        "(λ−1)(λ−5)(λ−2)²(λ−3)",
+        "(λ−1)(λ+5)(λ−2)(λ−3)",
+        "(λ+1)(λ−5)(λ+2)²(λ+3)"
+      ],
+      "correct": 0,
+      "hint": "Triangular determinant=product of diagonal.",
+      "solution": "Multiply five factors λ−Lᵢᵢ; degree 5."
+    },
+    {
+      "id": 11,
+      "batch": 3,
+      "prompt": "State count?",
+      "options": [
+        "2",
+        "3",
+        "4",
+        "6"
+      ],
+      "correct": 2,
+      "hint": "Independent second-order equations 2 ခု။",
+      "solution": "2+2=4 initial values: v,w,v̇,ẇ."
+    },
+    {
+      "id": 12,
+      "batch": 3,
+      "prompt": "State vector?",
+      "options": [
+        "[v,w,v̇,ẇ]ᵀ",
+        "[v,w,v̈,ẅ]ᵀ",
+        "[v̇,ẇ,v̈,ẅ]ᵀ",
+        "[v,w,u,b]ᵀ"
+      ],
+      "correct": 0,
+      "hint": "Highest derivative မတိုင်ခင်အထိ။",
+      "solution": "x₁=v,x₂=w,x₃=v̇,x₄=ẇ."
+    },
+    {
+      "id": 13,
+      "batch": 3,
+      "prompt": "First two state equations?",
+      "options": [
+        "ẋ₁=x₂, ẋ₂=x₃",
+        "ẋ₁=x₄, ẋ₂=x₃",
+        "ẋ₁=x₁, ẋ₂=x₂",
+        "ẋ₁=x₃, ẋ₂=x₄"
+      ],
+      "correct": 3,
+      "hint": "Differentiate x₁=v, x₂=w.",
+      "solution": "v̇=x₃; ẇ=x₄."
+    },
+    {
+      "id": 14,
+      "batch": 3,
+      "prompt": "ẋ₃?",
+      "options": [
+        "a₂x₁+a₂x₂+a₁x₃+a₁x₄+bu",
+        "−a₂x₁+a₂x₂−a₁x₃+a₁x₄+bu",
+        "−a₂x₁−a₂x₂−a₁x₃−a₁x₄+bu",
+        "a₆x₁−a₄x₂+a₅x₃−a₃x₄"
+      ],
+      "correct": 1,
+      "hint": "Isolate v̈.",
+      "solution": "Move a₁v̇ and a₂v to right; substitute states."
+    },
+    {
+      "id": 15,
+      "batch": 3,
+      "prompt": "ẋ₄?",
+      "options": [
+        "a₆x₁+a₄x₂+a₅x₃+a₃x₄",
+        "−a₆x₁−a₄x₂−a₅x₃−a₃x₄",
+        "a₆x₁−a₄x₂+a₅x₃−a₃x₄",
+        "a₆x₁−a₄x₂+a₅x₃−a₃x₄+bu"
+      ],
+      "correct": 2,
+      "hint": "Isolate ẅ; right-hand terms unchanged.",
+      "solution": "ẅ=a₅v̇+a₆v−a₃ẇ−a₄w; no direct input."
+    },
+    {
+      "id": 16,
+      "batch": 4,
+      "prompt": "A matrix?",
+      "options": [
+        "[[0,1,0,0],[0,0,1,0],[−a₂,a₂,−a₁,a₁],[a₆,−a₄,a₅,−a₃]]",
+        "[[0,0,1,0],[0,0,0,1],[−a₂,a₂,−a₁,a₁],[a₆,−a₄,a₅,−a₃]]",
+        "[[0,0,1,0],[0,0,0,1],[a₂,a₂,a₁,a₁],[−a₆,−a₄,−a₅,−a₃]]",
+        "[[0,0,1,0],[0,0,0,1],[−a₂,a₂,a₁,−a₁],[a₆,a₄,a₅,a₃]]"
+      ],
+      "correct": 1,
+      "hint": "Rows = coefficients of ẋᵢ.",
+      "solution": "Collect x₁,x₂,x₃,x₄ coefficients in each state equation."
+    },
+    {
+      "id": 17,
+      "batch": 4,
+      "prompt": "B matrix?",
+      "options": [
+        "[b,0,0,0]ᵀ",
+        "[0,0,0,b]ᵀ",
+        "[0,b,0,0]ᵀ",
+        "[0,0,b,0]ᵀ"
+      ],
+      "correct": 3,
+      "hint": "bu ဘယ် equation မှာပါလဲ။",
+      "solution": "Only ẋ₃ has bu; Bu=[0,0,bu,0]ᵀ."
+    },
+    {
+      "id": 18,
+      "batch": 4,
+      "prompt": "C matrix?",
+      "options": [
+        "[[1,0,0,0],[−1,1,0,0]]",
+        "[[0,1,0,0],[1,−1,0,0]]",
+        "[[1,0,0,0],[1,−1,0,0]]",
+        "[[1,0,0,0],[1,1,0,0]]"
+      ],
+      "correct": 0,
+      "hint": "y₁=x₁, y₂=x₂−x₁.",
+      "solution": "Cx=[v,w−v]ᵀ."
+    },
+    {
+      "id": 19,
+      "batch": 4,
+      "prompt": "D matrix?",
+      "options": [
+        "[b,0]ᵀ",
+        "[0,b]ᵀ",
+        "[0,0]ᵀ",
+        "[1,1]ᵀ"
+      ],
+      "correct": 2,
+      "hint": "Output မှာ u ပါသလား။",
+      "solution": "No direct input; 2 outputs and one input give 2×1 zero matrix."
+    },
+    {
+      "id": 20,
+      "batch": 4,
+      "prompt": "Dimensions A,B,C,D?",
+      "options": [
+        "4×4,1×4,4×2,1×2",
+        "4×4,4×1,2×4,2×1",
+        "2×2,2×1,4×2,4×1",
+        "4×4,4×2,1×4,1×2"
+      ],
+      "correct": 1,
+      "hint": "n×n,n×m,p×n,p×m.",
+      "solution": "n=4,m=1,p=2; matrix products match."
+    },
+    {
+      "id": 21,
+      "batch": 5,
+      "prompt": "System order and state vector?",
+      "options": [
+        "1; [z]",
+        "2; [z,ż]ᵀ",
+        "3; [z,ż,z̈]ᵀ",
+        "4; [z,ż,z̈,z⁽³⁾]ᵀ"
+      ],
+      "correct": 2,
+      "hint": "Highest derivative order 3.",
+      "solution": "Three initial values; z⁽³⁾ follows from ODE."
+    },
+    {
+      "id": 22,
+      "batch": 5,
+      "prompt": "State equations?",
+      "options": [
+        "ẋ₁=x₂; ẋ₂=x₃; ẋ₃=−a₀x₁−a₁x₂−a₂x₃+bu",
+        "ẋ₁=x₂; ẋ₂=x₃; ẋ₃=a₀x₁+a₁x₂+a₂x₃+bu",
+        "ẋ₁=x₃; ẋ₂=x₁; ẋ₃=−a₀x₁−a₁x₂−a₂x₃",
+        "ẋ₁=x₂; ẋ₂=x₃; ẋ₃=−a₂x₁−a₁x₂−a₀x₃+bu"
+      ],
+      "correct": 0,
+      "hint": "Isolate z⁽³⁾.",
+      "solution": "z⁽³⁾=−a₀z−a₁ż−a₂z̈+bu."
+    },
+    {
+      "id": 23,
+      "batch": 5,
+      "prompt": "A?",
+      "options": [
+        "[[0,1,0],[0,0,1],[a₀,a₁,a₂]]",
+        "[[1,0,0],[0,1,0],[−a₀,−a₁,−a₂]]",
+        "[[0,1,0],[0,0,1],[−a₂,−a₁,−a₀]]",
+        "[[0,1,0],[0,0,1],[−a₀,−a₁,−a₂]]"
+      ],
+      "correct": 3,
+      "hint": "Collect coefficients.",
+      "solution": "First two rows shift the derivative chain; last row rearranged ODE."
+    },
+    {
+      "id": 24,
+      "batch": 5,
+      "prompt": "B?",
+      "options": [
+        "[b,0,0]ᵀ",
+        "[0,0,b]ᵀ",
+        "[0,b,0]ᵀ",
+        "[b,b,b]ᵀ"
+      ],
+      "correct": 1,
+      "hint": "bu only in ẋ₃.",
+      "solution": "Bu=[0,0,bu]ᵀ."
+    },
+    {
+      "id": 25,
+      "batch": 5,
+      "prompt": "C and D?",
+      "options": [
+        "[1,0,0], 0",
+        "[0,0,1], d",
+        "[1,0,0], d",
+        "[1,1,1], b"
+      ],
+      "correct": 2,
+      "hint": "y=x₁+du.",
+      "solution": "Cx=z and Du=du."
+    },
+    {
+      "id": 26,
+      "batch": 6,
+      "prompt": "Time set T?",
+      "options": [
+        "ℝ",
+        "[0,∞)",
+        "[−1,1]",
+        "ℤ"
+      ],
+      "correct": 1,
+      "hint": "t≥0.",
+      "solution": "Continuous time starts at zero."
+    },
+    {
+      "id": 27,
+      "batch": 6,
+      "prompt": "Input value set U?",
+      "options": [
+        "[0,1]",
+        "(−1,1)",
+        "[−1,1]",
+        "ℝ"
+      ],
+      "correct": 2,
+      "hint": "Absolute-value bound.",
+      "solution": "−1≤u(t)≤1, endpoints included."
+    },
+    {
+      "id": 28,
+      "batch": 6,
+      "prompt": "Admissible functions?",
+      "options": [
+        "u:T→U, piecewise continuous",
+        "u:T→U, differentiable everywhere only",
+        "u:U→T, piecewise continuous",
+        "u:T→U, constant only"
+      ],
+      "correct": 0,
+      "hint": "Domain time, range U.",
+      "solution": "𝒰 is a set of allowed functions."
+    },
+    {
+      "id": 29,
+      "batch": 6,
+      "prompt": "X,Y?",
+      "options": [
+        "ℝ²,ℝ⁴",
+        "ℝ²,ℝ²",
+        "ℝ⁴,ℝ⁴",
+        "ℝ⁴,ℝ²"
+      ],
+      "correct": 3,
+      "hint": "Count states and outputs.",
+      "solution": "Four states and two outputs."
+    },
+    {
+      "id": 30,
+      "batch": 6,
+      "prompt": "General state transition?",
+      "options": [
+        "e^(A(t−t₀))x₀",
+        "e^(A(t−t₀))x₀+∫ₜ₀ᵗe^(A(t−τ))Bu(τ)dτ",
+        "Cx+Du",
+        "Ax+Bu"
+      ],
+      "correct": 1,
+      "hint": "Initial plus forced response.",
+      "solution": "Variation of constants; at t=t₀ gives x₀."
+    },
+    {
+      "id": 31,
+      "batch": 7,
+      "prompt": "System 1 output map η?",
+      "options": [
+        "[x₁,x₂−x₁]ᵀ",
+        "[x₂,x₁−x₂]ᵀ",
+        "Ax+Bu",
+        "[x₁,x₂+x₁]ᵀ"
+      ],
+      "correct": 0,
+      "hint": "Cx+Du.",
+      "solution": "C gives requested outputs; D=0."
+    },
+    {
+      "id": 32,
+      "batch": 7,
+      "prompt": "System 2 T,U?",
+      "options": [
+        "[0,∞),ℝ",
+        "ℤ,[−1,1]",
+        "ℝ,(0,∞)",
+        "ℝ,[0,∞)"
+      ],
+      "correct": 3,
+      "hint": "Time all real; input nonnegative.",
+      "solution": "Zero included in U."
+    },
+    {
+      "id": 33,
+      "batch": 7,
+      "prompt": "System 2 admissible functions?",
+      "options": [
+        "All discontinuous functions",
+        "Constant positive only",
+        "Continuous u:ℝ→[0,∞)",
+        "Differentiable only"
+      ],
+      "correct": 2,
+      "hint": "Use given continuity condition.",
+      "solution": "Differentiability not required."
+    },
+    {
+      "id": 34,
+      "batch": 7,
+      "prompt": "System 2 X,Y?",
+      "options": [
+        "ℝ⁴,ℝ³",
+        "ℝ³,ℝ",
+        "ℝ,ℝ³",
+        "ℝ²,ℝ²"
+      ],
+      "correct": 1,
+      "hint": "Count x and y.",
+      "solution": "Three states, scalar output."
+    },
+    {
+      "id": 35,
+      "batch": 7,
+      "prompt": "System 2 output map?",
+      "options": [
+        "x₁+du",
+        "x₃+bu",
+        "x₁",
+        "x₃+du"
+      ],
+      "correct": 0,
+      "hint": "y=z+du.",
+      "solution": "z=x₁."
+    },
+    {
+      "id": 36,
+      "batch": 8,
+      "prompt": "General response at t₀=0?",
+      "options": [
+        "e^(At)x₀+∫₀ᵗe^(A(t−τ))Bu(τ)dτ",
+        "Ax₀+Bu(t)",
+        "e^(At)x₀",
+        "Cx₀+Du"
+      ],
+      "correct": 0,
+      "hint": "Natural + forced.",
+      "solution": "Variation of constants formula."
+    },
+    {
+      "id": 37,
+      "batch": 8,
+      "prompt": "Scale x₀ and u by α. Response?",
+      "options": [
+        "α²x(t)",
+        "x(t)+α",
+        "x(t)",
+        "αx(t)"
+      ],
+      "correct": 3,
+      "hint": "Matrix and integral linear.",
+      "solution": "Factor α from both terms."
+    },
+    {
+      "id": 38,
+      "batch": 8,
+      "prompt": "Scale only u, fixed nonzero x₀. Result?",
+      "options": [
+        "Always αx(t)",
+        "Always 0",
+        "Generally not αx(t)",
+        "Always x(t)"
+      ],
+      "correct": 2,
+      "hint": "Initial part unchanged.",
+      "solution": "x_natural+αx_forced differs from αx."
+    },
+    {
+      "id": 39,
+      "batch": 8,
+      "prompt": "x₀=0,u=0 gives?",
+      "options": [
+        "x(t)=1",
+        "x(t)=0",
+        "x(t)=e^(At)",
+        "x(t)=B"
+      ],
+      "correct": 1,
+      "hint": "Both terms vanish.",
+      "solution": "Zero initial and forced response."
+    },
+    {
+      "id": 40,
+      "batch": 8,
+      "prompt": "Does D≠0 break linearity?",
+      "options": [
+        "No, y=Cx+Du linear in (x,u)",
+        "Yes always",
+        "Only if D=1",
+        "Only for CT"
+      ],
+      "correct": 0,
+      "hint": "Matrix map linear.",
+      "solution": "Scaling both arguments scales output."
+    },
+    {
+      "id": 41,
+      "batch": 9,
+      "prompt": "Response to sum of two initial-state/input pairs?",
+      "options": [
+        "xₐ(t)+xᵦ(t)",
+        "xₐ(t)xᵦ(t)",
+        "xₐ(t)−xᵦ(t)",
+        "2xₐ(t)"
+      ],
+      "correct": 0,
+      "hint": "Distribute through integral.",
+      "solution": "Linearity of both terms proves additivity."
+    },
+    {
+      "id": 42,
+      "batch": 9,
+      "prompt": "Which term violates superposition?",
+      "options": [
+        "3x",
+        "Ax",
+        "Bu",
+        "x²"
+      ],
+      "correct": 3,
+      "hint": "Test scaling by 2.",
+      "solution": "(2x)²=4x², not 2x²."
+    },
+    {
+      "id": 43,
+      "batch": 9,
+      "prompt": "ẋ=−x+u, x₀=0,u=2. x(t)?",
+      "options": [
+        "2e⁻ᵗ",
+        "1−e⁻ᵗ",
+        "2(1−e⁻ᵗ)",
+        "2t"
+      ],
+      "correct": 2,
+      "hint": "Integrate 2e^(−(t−τ)).",
+      "solution": "2∫₀ᵗe^(−(t−τ))dτ=2(1−e⁻ᵗ)."
+    },
+    {
+      "id": 44,
+      "batch": 9,
+      "prompt": "ẋ=−x,x₀=3. Response?",
+      "options": [
+        "3eᵗ",
+        "3e⁻ᵗ",
+        "3t",
+        "3−e⁻ᵗ"
+      ],
+      "correct": 1,
+      "hint": "Natural response.",
+      "solution": "Derivative −3e⁻ᵗ, initial 3."
+    },
+    {
+      "id": 45,
+      "batch": 9,
+      "prompt": "Combine previous responses.",
+      "options": [
+        "2+e⁻ᵗ",
+        "5e⁻ᵗ",
+        "2−e⁻ᵗ",
+        "3+2t"
+      ],
+      "correct": 0,
+      "hint": "Add responses.",
+      "solution": "3e⁻ᵗ+2(1−e⁻ᵗ)=2+e⁻ᵗ; initial=3."
+    },
+    {
+      "id": 46,
+      "batch": 10,
+      "prompt": "ODE?",
+      "options": [
+        "y⁽³⁾+a₂ÿ+a₁ẏ+a₀y=b₀u",
+        "ẏ+a₀y=b₀u",
+        "y⁽³⁾=b₀u only",
+        "y⁽³⁾−a₂ÿ−a₁ẏ−a₀y=b₀u"
+      ],
+      "correct": 0,
+      "hint": "Multiply P(s)Y=b₀U.",
+      "solution": "Inverse Laplace at zero initial conditions."
+    },
+    {
+      "id": 47,
+      "batch": 10,
+      "prompt": "State vector?",
+      "options": [
+        "[y,u,b₀]ᵀ",
+        "[ẏ,ÿ,y⁽³⁾]ᵀ",
+        "[y,ẏ]ᵀ",
+        "[y,ẏ,ÿ]ᵀ"
+      ],
+      "correct": 3,
+      "hint": "Third-order.",
+      "solution": "Three derivative-chain states."
+    },
+    {
+      "id": 48,
+      "batch": 10,
+      "prompt": "A?",
+      "options": [
+        "[[0,1,0],[0,0,1],[a₀,a₁,a₂]]",
+        "[[0,1,0],[0,0,1],[−a₂,−a₁,−a₀]]",
+        "[[0,1,0],[0,0,1],[−a₀,−a₁,−a₂]]",
+        "diag(a₀,a₁,a₂)"
+      ],
+      "correct": 2,
+      "hint": "Isolate y⁽³⁾.",
+      "solution": "Last row negative ascending coefficients."
+    },
+    {
+      "id": 49,
+      "batch": 10,
+      "prompt": "B?",
+      "options": [
+        "[b₀,0,0]ᵀ",
+        "[0,0,b₀]ᵀ",
+        "[0,b₀,0]ᵀ",
+        "[b₀,b₀,b₀]ᵀ"
+      ],
+      "correct": 1,
+      "hint": "Input in highest derivative.",
+      "solution": "Collect u coefficients."
+    },
+    {
+      "id": 50,
+      "batch": 10,
+      "prompt": "C,D?",
+      "options": [
+        "[1,0,0],0",
+        "[0,0,1],0",
+        "[1,0,0],b₀",
+        "[b₀,0,0],1"
+      ],
+      "correct": 0,
+      "hint": "y=x₁.",
+      "solution": "No direct input."
+    },
+    {
+      "id": 51,
+      "batch": 11,
+      "prompt": "ODE right-hand side?",
+      "options": [
+        "b₁u̇+b₀u",
+        "b₁u+b₀",
+        "b₀u only",
+        "b₁ẏ+b₀y"
+      ],
+      "correct": 0,
+      "hint": "Multiply P(s)Y.",
+      "solution": "sU maps to u̇ at zero initial state."
+    },
+    {
+      "id": 52,
+      "batch": 11,
+      "prompt": "Use auxiliary P(d/dt)z=u. Output?",
+      "options": [
+        "z̈",
+        "b₀u",
+        "z only",
+        "b₁ż+b₀z"
+      ],
+      "correct": 3,
+      "hint": "Y=(b₁s+b₀)Z.",
+      "solution": "Avoid direct differentiation of input."
+    },
+    {
+      "id": 53,
+      "batch": 11,
+      "prompt": "x=[z,ż,z̈]ᵀ. B?",
+      "options": [
+        "[1,0,0]ᵀ",
+        "[0,1,0]ᵀ",
+        "[0,0,1]ᵀ",
+        "[0,0,b₀]ᵀ"
+      ],
+      "correct": 2,
+      "hint": "Auxiliary ODE uses u.",
+      "solution": "Only ẋ₃ contains +u."
+    },
+    {
+      "id": 54,
+      "batch": 11,
+      "prompt": "C?",
+      "options": [
+        "[b₁,b₀,0]",
+        "[b₀,b₁,0]",
+        "[1,0,0]",
+        "[0,b₁,b₀]"
+      ],
+      "correct": 1,
+      "hint": "y=b₀x₁+b₁x₂.",
+      "solution": "D=0 and C as above."
+    },
+    {
+      "id": 55,
+      "batch": 11,
+      "prompt": "Relative degree if b₁≠0?",
+      "options": [
+        "2",
+        "1",
+        "3",
+        "0"
+      ],
+      "correct": 0,
+      "hint": "Denominator degree minus numerator.",
+      "solution": "3−1=2, strictly proper."
+    },
+    {
+      "id": 56,
+      "batch": 12,
+      "prompt": "General G(s)?",
+      "options": [
+        "C(sI−A)⁻¹B+D",
+        "C(sI+A)B",
+        "(sI−A)⁻¹C+D",
+        "A+B+C+D"
+      ],
+      "correct": 0,
+      "hint": "Laplace state equation.",
+      "solution": "(sI−A)X=BU then Y=CX+DU."
+    },
+    {
+      "id": 57,
+      "batch": 12,
+      "prompt": "Denominator?",
+      "options": [
+        "s³+2s²+3s+4",
+        "s³−4s²−3s−2",
+        "s²+4s+3",
+        "s³+4s²+3s+2"
+      ],
+      "correct": 3,
+      "hint": "Negative ascending coefficients.",
+      "solution": "Companion determinant."
+    },
+    {
+      "id": 58,
+      "batch": 12,
+      "prompt": "Numerator?",
+      "options": [
+        "3s+1",
+        "s²+3",
+        "s+3",
+        "3"
+      ],
+      "correct": 2,
+      "hint": "C multiplies [1,s,s²]ᵀ.",
+      "solution": "3+s."
+    },
+    {
+      "id": 59,
+      "batch": 12,
+      "prompt": "Transfer function?",
+      "options": [
+        "3/(s³+4s²+3s+2)",
+        "(s+3)/(s³+4s²+3s+2)",
+        "(3s+1)/(s³+2s²+3s+4)",
+        "(s+3)/(s²+4s+2)"
+      ],
+      "correct": 1,
+      "hint": "Combine.",
+      "solution": "G=C(sI−A)⁻¹B."
+    },
+    {
+      "id": 60,
+      "batch": 12,
+      "prompt": "DC gain?",
+      "options": [
+        "3/2",
+        "2/3",
+        "3",
+        "0"
+      ],
+      "correct": 0,
+      "hint": "s=0.",
+      "solution": "G(0)=3/2."
+    },
+    {
+      "id": 61,
+      "batch": 13,
+      "prompt": "Observable companion A with C=[1,0,0]?",
+      "options": [
+        "[[-4,1,0],[-3,0,1],[-2,0,0]]",
+        "[[0,1,0],[0,0,1],[-2,-3,-4]]",
+        "[[4,1,0],[3,0,1],[2,0,0]]",
+        "diag(−2,−3,−4)"
+      ],
+      "correct": 0,
+      "hint": "Negative coefficients in first column.",
+      "solution": "This companion form has denominator P."
+    },
+    {
+      "id": 62,
+      "batch": 13,
+      "prompt": "B for this realization?",
+      "options": [
+        "[3,1,0]ᵀ",
+        "[1,0,3]ᵀ",
+        "[0,0,1]ᵀ",
+        "[0,1,3]ᵀ"
+      ],
+      "correct": 3,
+      "hint": "Numerator B₁s²+B₂s+B₃.",
+      "solution": "B₁=0,B₂=1,B₃=3."
+    },
+    {
+      "id": 63,
+      "batch": 13,
+      "prompt": "For x=Tz, transformed A?",
+      "options": [
+        "TAT",
+        "AT⁻¹",
+        "T⁻¹AT",
+        "A+T"
+      ],
+      "correct": 2,
+      "hint": "Differentiate x=Tz.",
+      "solution": "Tż=ATz+Bu."
+    },
+    {
+      "id": 64,
+      "batch": 13,
+      "prompt": "Transformed B,C?",
+      "options": [
+        "TB,CT⁻¹",
+        "T⁻¹B,CT",
+        "BT,TC",
+        "B,C always"
+      ],
+      "correct": 1,
+      "hint": "Substitute x=Tz.",
+      "solution": "ż=T⁻¹ATz+T⁻¹Bu; y=CTz+Du."
+    },
+    {
+      "id": 65,
+      "batch": 13,
+      "prompt": "Similarity preserves?",
+      "options": [
+        "Eigenvalues and transfer function",
+        "Every matrix entry",
+        "All state components",
+        "Coordinate basis"
+      ],
+      "correct": 0,
+      "hint": "Input-output relation unchanged.",
+      "solution": "C′(sI−A′)⁻¹B′=C(sI−A)⁻¹B."
+    },
+    {
+      "id": 66,
+      "batch": 14,
+      "prompt": "Isolate θ̈.",
+      "options": [
+        "−(g/ℓ)sinθ+τ/(mℓ²)",
+        "−gℓ sinθ+τ",
+        "−(g/m)sinθ+τ/ℓ²",
+        "(g/ℓ)sinθ+τ/(mℓ²)"
+      ],
+      "correct": 0,
+      "hint": "Divide by mℓ².",
+      "solution": "mℓ²θ̈=τ−mgℓ sinθ."
+    },
+    {
+      "id": 67,
+      "batch": 14,
+      "prompt": "State vector?",
+      "options": [
+        "[θ,θ̈]ᵀ",
+        "[τ,m]ᵀ",
+        "[θ̇,θ̈]ᵀ",
+        "[θ,θ̇]ᵀ"
+      ],
+      "correct": 3,
+      "hint": "Second order.",
+      "solution": "Angle and velocity."
+    },
+    {
+      "id": 68,
+      "batch": 14,
+      "prompt": "f₁?",
+      "options": [
+        "sin x₁",
+        "−gx₁/ℓ",
+        "x₂",
+        "τ"
+      ],
+      "correct": 2,
+      "hint": "x₁=θ.",
+      "solution": "ẋ₁=θ̇."
+    },
+    {
+      "id": 69,
+      "batch": 14,
+      "prompt": "f₂?",
+      "options": [
+        "−(g/ℓ)x₂+τ",
+        "−(g/ℓ)sin x₁+τ/(mℓ²)",
+        "(g/ℓ)sin x₁",
+        "−sin x₂+τ"
+      ],
+      "correct": 1,
+      "hint": "Substitute.",
+      "solution": "Replace θ with x₁."
+    },
+    {
+      "id": 70,
+      "batch": 14,
+      "prompt": "Why nonlinear?",
+      "options": [
+        "sin x₁",
+        "Two states",
+        "Input torque",
+        "Constant gravity"
+      ],
+      "correct": 0,
+      "hint": "Test sin(2x).",
+      "solution": "sin(2x) generally ≠2sin x."
+    },
+    {
+      "id": 71,
+      "batch": 15,
+      "prompt": "Equilibrium condition?",
+      "options": [
+        "x₂=0,sin x₁=0",
+        "x₂=1,x₁=0",
+        "x₁=x₂ always",
+        "sin x₂=0 only"
+      ],
+      "correct": 0,
+      "hint": "Set derivatives zero.",
+      "solution": "f₁=x₂, f₂=−g/ℓ sin x₁."
+    },
+    {
+      "id": 72,
+      "batch": 15,
+      "prompt": "All equilibrium angles?",
+      "options": [
+        "π/2+kπ",
+        "0 only",
+        "2k only",
+        "kπ,k∈ℤ"
+      ],
+      "correct": 3,
+      "hint": "Zeros of sine.",
+      "solution": "sin(kπ)=0."
+    },
+    {
+      "id": 73,
+      "batch": 15,
+      "prompt": "Jacobian A at θ*?",
+      "options": [
+        "[[0,1],[−(g/ℓ)sinθ*,0]]",
+        "[[1,0],[0,−g/ℓ]]",
+        "[[0,1],[−(g/ℓ)cosθ*,0]]",
+        "[[0,−1],[g/ℓ,0]]"
+      ],
+      "correct": 2,
+      "hint": "Derivative sin=cos.",
+      "solution": "Differentiate f₁ and f₂."
+    },
+    {
+      "id": 74,
+      "batch": 15,
+      "prompt": "Linearized B?",
+      "options": [
+        "[1/(mℓ²),0]ᵀ",
+        "[0,1/(mℓ²)]ᵀ",
+        "[0,mℓ²]ᵀ",
+        "[0,g/ℓ]ᵀ"
+      ],
+      "correct": 1,
+      "hint": "∂f/∂τ.",
+      "solution": "Only acceleration responds directly."
+    },
+    {
+      "id": 75,
+      "batch": 15,
+      "prompt": "Deviation state?",
+      "options": [
+        "δx=x−x*",
+        "x+x*",
+        "ẋ",
+        "u−x"
+      ],
+      "correct": 0,
+      "hint": "Shift equilibrium to zero.",
+      "solution": "Linearized δẋ=Aδx+Bδu."
+    },
+    {
+      "id": 76,
+      "batch": 16,
+      "prompt": "At θ*=0, linearized p(λ)?",
+      "options": [
+        "λ²+g/ℓ",
+        "λ²−g/ℓ",
+        "λ+g/ℓ",
+        "λ²+λ+g/ℓ"
+      ],
+      "correct": 0,
+      "hint": "cos0=1.",
+      "solution": "Compute determinant."
+    },
+    {
+      "id": 77,
+      "batch": 16,
+      "prompt": "Eigenvalues at 0?",
+      "options": [
+        "±√(g/ℓ)",
+        "−g/ℓ twice",
+        "0 twice",
+        "±i√(g/ℓ)"
+      ],
+      "correct": 3,
+      "hint": "λ²=−g/ℓ.",
+      "solution": "Distinct imaginary roots."
+    },
+    {
+      "id": 78,
+      "batch": 16,
+      "prompt": "Linearized stability at 0?",
+      "options": [
+        "Exponentially stable",
+        "Unstable",
+        "Marginally stable",
+        "Not equilibrium"
+      ],
+      "correct": 2,
+      "hint": "Pure imaginary simple roots.",
+      "solution": "Undamped bounded oscillations."
+    },
+    {
+      "id": 79,
+      "batch": 16,
+      "prompt": "At θ*=π, eigenvalues?",
+      "options": [
+        "±i√(g/ℓ)",
+        "±√(g/ℓ)",
+        "−√(g/ℓ) twice",
+        "0,1"
+      ],
+      "correct": 1,
+      "hint": "cosπ=−1.",
+      "solution": "λ²=g/ℓ."
+    },
+    {
+      "id": 80,
+      "batch": 16,
+      "prompt": "Nonlinear equilibrium at π?",
+      "options": [
+        "Unstable",
+        "Globally asymptotically stable",
+        "Marginally stable",
+        "Exponentially stable"
+      ],
+      "correct": 0,
+      "hint": "Positive Jacobian eigenvalue.",
+      "solution": "Linearization instability theorem."
+    },
+    {
+      "id": 81,
+      "batch": 17,
+      "prompt": "AM means?",
+      "options": [
+        "Root multiplicity in characteristic polynomial",
+        "Matrix entry count",
+        "Eigenspace dimension",
+        "Spectral radius"
+      ],
+      "correct": 0,
+      "hint": "Algebraic multiplicity.",
+      "solution": "Count repeated factors."
+    },
+    {
+      "id": 82,
+      "batch": 17,
+      "prompt": "GM formula?",
+      "options": [
+        "Polynomial degree",
+        "Nonzero entries",
+        "trace A",
+        "dim ker(A−λI)"
+      ],
+      "correct": 3,
+      "hint": "Nullity.",
+      "solution": "GM=n−rank(A−λI)."
+    },
+    {
+      "id": 83,
+      "batch": 17,
+      "prompt": "Semisimple condition?",
+      "options": [
+        "AM<GM",
+        "GM=0",
+        "AM=GM",
+        "AM=0"
+      ],
+      "correct": 2,
+      "hint": "All blocks size one.",
+      "solution": "No defective Jordan blocks."
+    },
+    {
+      "id": 84,
+      "batch": 17,
+      "prompt": "J₂(λ)?",
+      "options": [
+        "[[λ,0],[0,1]]",
+        "[[λ,1],[0,λ]]",
+        "[[1,λ],[λ,1]]",
+        "[[λ,0],[0,−λ]]"
+      ],
+      "correct": 1,
+      "hint": "Ones on superdiagonal.",
+      "solution": "One chain of length 2."
+    },
+    {
+      "id": 85,
+      "batch": 17,
+      "prompt": "AM,GM for J₂?",
+      "options": [
+        "2,1",
+        "2,2",
+        "1,2",
+        "1,1"
+      ],
+      "correct": 0,
+      "hint": "Rank(J−λI)=1.",
+      "solution": "AM=2,nullity=1."
+    },
+    {
+      "id": 86,
+      "batch": 18,
+      "prompt": "AM of 2?",
+      "options": [
+        "4",
+        "3",
+        "2",
+        "1"
+      ],
+      "correct": 0,
+      "hint": "Sum block sizes.",
+      "solution": "3+1=4."
+    },
+    {
+      "id": 87,
+      "batch": 18,
+      "prompt": "GM of 2?",
+      "options": [
+        "4",
+        "3",
+        "1",
+        "2"
+      ],
+      "correct": 3,
+      "hint": "Count blocks.",
+      "solution": "Two independent eigenvectors."
+    },
+    {
+      "id": 88,
+      "batch": 18,
+      "prompt": "AM,GM for −1?",
+      "options": [
+        "3,3",
+        "1,3",
+        "3,1",
+        "2,1"
+      ],
+      "correct": 2,
+      "hint": "One block size 3.",
+      "solution": "AM=3,GM=1."
+    },
+    {
+      "id": 89,
+      "batch": 18,
+      "prompt": "AM,GM for 0?",
+      "options": [
+        "3,1",
+        "3,3",
+        "1,3",
+        "2,2"
+      ],
+      "correct": 1,
+      "hint": "Three singleton blocks.",
+      "solution": "Semisimple zero."
+    },
+    {
+      "id": 90,
+      "batch": 18,
+      "prompt": "Diagonalizable?",
+      "options": [
+        "No",
+        "Yes all roots real",
+        "Yes even dimension",
+        "Yes if remove zero"
+      ],
+      "correct": 0,
+      "hint": "Check all AM=GM.",
+      "solution": "2 and −1 defective."
+    },
+    {
+      "id": 91,
+      "batch": 19,
+      "prompt": "Example with simple, repeated semisimple, defective eigenvalues?",
+      "options": [
+        "diag([1],[2],[2],J₂(3))",
+        "diag(1,2,3)",
+        "J₃(1)",
+        "diag(1,1,2,2)"
+      ],
+      "correct": 0,
+      "hint": "Need all three types.",
+      "solution": "1 simple,2 semisimple repeated,3 defective."
+    },
+    {
+      "id": 92,
+      "batch": 19,
+      "prompt": "For size 2, N²?",
+      "options": [
+        "I",
+        "N",
+        "λ²I",
+        "0"
+      ],
+      "correct": 3,
+      "hint": "Multiply [[0,1],[0,0]].",
+      "solution": "N²=0."
+    },
+    {
+      "id": 93,
+      "batch": 19,
+      "prompt": "e^(J₂t)?",
+      "options": [
+        "e^(λt)I",
+        "[[λ,t],[0,λ]]",
+        "e^(λt)[[1,t],[0,1]]",
+        "e^(λt)[[1,t²],[0,1]]"
+      ],
+      "correct": 2,
+      "hint": "Series truncates.",
+      "solution": "e^(λt)(I+tN)."
+    },
+    {
+      "id": 94,
+      "batch": 19,
+      "prompt": "Size 3 highest polynomial factor?",
+      "options": [
+        "t³",
+        "t²/2",
+        "t",
+        "1/t"
+      ],
+      "correct": 1,
+      "hint": "N³=0.",
+      "solution": "I+tN+t²N²/2."
+    },
+    {
+      "id": 95,
+      "batch": 19,
+      "prompt": "A=TJT⁻¹ gives e^(At)?",
+      "options": [
+        "Te^(Jt)T⁻¹",
+        "T⁻¹e^(Jt)T",
+        "e^(Jt)+A",
+        "TJT⁻¹t"
+      ],
+      "correct": 0,
+      "hint": "Similarity powers.",
+      "solution": "Aᵏ=TJᵏT⁻¹; sum series."
+    },
+    {
+      "id": 96,
+      "batch": 20,
+      "prompt": "Eigenvalues?",
+      "options": [
+        "−1,−2",
+        "1,2",
+        "−3,−2",
+        "±i"
+      ],
+      "correct": 0,
+      "hint": "λ²+3λ+2.",
+      "solution": "(λ+1)(λ+2)."
+    },
+    {
+      "id": 97,
+      "batch": 20,
+      "prompt": "Eigenvector λ=−1?",
+      "options": [
+        "[1,1]ᵀ",
+        "[1,−2]ᵀ",
+        "[0,1]ᵀ",
+        "[1,−1]ᵀ"
+      ],
+      "correct": 3,
+      "hint": "v₂=λv₁.",
+      "solution": "Av=−v."
+    },
+    {
+      "id": 98,
+      "batch": 20,
+      "prompt": "Eigenvector λ=−2?",
+      "options": [
+        "[1,2]ᵀ",
+        "[1,−1]ᵀ",
+        "[1,−2]ᵀ",
+        "[0,1]ᵀ"
+      ],
+      "correct": 2,
+      "hint": "v₂=λv₁.",
+      "solution": "Av=−2v."
+    },
+    {
+      "id": 99,
+      "batch": 20,
+      "prompt": "Stability?",
+      "options": [
+        "Marginal",
+        "Exponential",
+        "Unstable",
+        "Unknown"
+      ],
+      "correct": 1,
+      "hint": "Both real parts negative.",
+      "solution": "Every mode decays."
+    },
+    {
+      "id": 100,
+      "batch": 20,
+      "prompt": "Modal coefficients c₁,c₂?",
+      "options": [
+        "3,−2",
+        "1,1",
+        "−2,3",
+        "2,−1"
+      ],
+      "correct": 0,
+      "hint": "c₁+c₂=1, −c₁−2c₂=1.",
+      "solution": "x=3e⁻ᵗv₁−2e⁻²ᵗv₂."
+    },
+    {
+      "id": 101,
+      "batch": 21,
+      "prompt": "p(λ)?",
+      "options": [
+        "λ²+1",
+        "λ²−1",
+        "λ²+λ+1",
+        "λ+1"
+      ],
+      "correct": 0,
+      "hint": "det(λI−A).",
+      "solution": "λ²−(−1)(1)=λ²+1."
+    },
+    {
+      "id": 102,
+      "batch": 21,
+      "prompt": "Eigenvalues?",
+      "options": [
+        "1,−1",
+        "0,0",
+        "−1,−1",
+        "i,−i"
+      ],
+      "correct": 3,
+      "hint": "λ²=−1.",
+      "solution": "Distinct imaginary roots."
+    },
+    {
+      "id": 103,
+      "batch": 21,
+      "prompt": "Eigenvector for i?",
+      "options": [
+        "[1,−i]ᵀ",
+        "[1,1]ᵀ",
+        "[1,i]ᵀ",
+        "[0,i]ᵀ"
+      ],
+      "correct": 2,
+      "hint": "v₂=iv₁.",
+      "solution": "Av=[i,−1]ᵀ=iv."
+    },
+    {
+      "id": 104,
+      "batch": 21,
+      "prompt": "Stability?",
+      "options": [
+        "Exponential",
+        "Marginal",
+        "Unstable",
+        "Asymptotic"
+      ],
+      "correct": 1,
+      "hint": "Pure imaginary simple.",
+      "solution": "Bounded nondecaying oscillation."
+    },
+    {
+      "id": 105,
+      "batch": 21,
+      "prompt": "Response?",
+      "options": [
+        "[cos t+sin t,cos t−sin t]ᵀ",
+        "[eᵗ,e⁻ᵗ]ᵀ",
+        "[cos t−sin t,cos t+sin t]ᵀ",
+        "[1,1]ᵀ"
+      ],
+      "correct": 0,
+      "hint": "e^(At)=I cos t+A sin t.",
+      "solution": "Multiply rotation matrix by x₀."
+    },
+    {
+      "id": 106,
+      "batch": 22,
+      "prompt": "Eigenvalues?",
+      "options": [
+        "1,−2",
+        "−1,2",
+        "1,2",
+        "0,−2"
+      ],
+      "correct": 0,
+      "hint": "Diagonal.",
+      "solution": "Read diagonal."
+    },
+    {
+      "id": 107,
+      "batch": 22,
+      "prompt": "Eigenvector for 1?",
+      "options": [
+        "[0,1]ᵀ",
+        "[1,1]ᵀ",
+        "[0,0]ᵀ",
+        "[1,0]ᵀ"
+      ],
+      "correct": 3,
+      "hint": "First coordinate.",
+      "solution": "Av=v."
+    },
+    {
+      "id": 108,
+      "batch": 22,
+      "prompt": "Response from [1,1]ᵀ?",
+      "options": [
+        "[e⁻ᵗ,e²ᵗ]ᵀ",
+        "[1,1]ᵀ",
+        "[eᵗ,e⁻²ᵗ]ᵀ",
+        "[t,−2t]ᵀ"
+      ],
+      "correct": 2,
+      "hint": "Diagonal exponential.",
+      "solution": "Each coordinate evolves independently."
+    },
+    {
+      "id": 109,
+      "batch": 22,
+      "prompt": "Stability?",
+      "options": [
+        "Exponential",
+        "Unstable",
+        "Marginal",
+        "Stable since trace negative"
+      ],
+      "correct": 1,
+      "hint": "One positive root.",
+      "solution": "eᵗ grows."
+    },
+    {
+      "id": 110,
+      "batch": 22,
+      "prompt": "Which special initial state decays?",
+      "options": [
+        "[0,1]ᵀ",
+        "[1,0]ᵀ",
+        "[1,1]ᵀ",
+        "[−1,1]ᵀ"
+      ],
+      "correct": 0,
+      "hint": "Avoid unstable mode.",
+      "solution": "x₁(0)=0; x₂ decays."
+    },
+    {
+      "id": 111,
+      "batch": 23,
+      "prompt": "Already Jordan?",
+      "options": [
+        "No",
+        "Yes one Jordan block",
+        "Yes diagonal",
+        "Yes nilpotent"
+      ],
+      "correct": 0,
+      "hint": "Distinct eigenvalues linked.",
+      "solution": "Jordan blocks cannot join different eigenvalues."
+    },
+    {
+      "id": 112,
+      "batch": 23,
+      "prompt": "Eigenvalues?",
+      "options": [
+        "0,1",
+        "−1,−1",
+        "1,−1",
+        "0,−1"
+      ],
+      "correct": 3,
+      "hint": "Triangular.",
+      "solution": "Diagonal."
+    },
+    {
+      "id": 113,
+      "batch": 23,
+      "prompt": "AM,GM of zero?",
+      "options": [
+        "2,1",
+        "2,2",
+        "1,1",
+        "1,0"
+      ],
+      "correct": 2,
+      "hint": "Simple.",
+      "solution": "AM=GM=1."
+    },
+    {
+      "id": 114,
+      "batch": 23,
+      "prompt": "x₀=[a,b]ᵀ. x₂(t)?",
+      "options": [
+        "beᵗ",
+        "be⁻ᵗ",
+        "b",
+        "a+bt"
+      ],
+      "correct": 1,
+      "hint": "ẋ₂=−x₂.",
+      "solution": "Scalar exponential."
+    },
+    {
+      "id": 115,
+      "batch": 23,
+      "prompt": "x₁(t), stability?",
+      "options": [
+        "a+b(1−e⁻ᵗ); marginal",
+        "a+bt; unstable",
+        "ae⁻ᵗ; exponential",
+        "a+beᵗ; unstable"
+      ],
+      "correct": 0,
+      "hint": "Integrate ẋ₁=x₂.",
+      "solution": "Bounded; x₁→a+b not generally zero."
+    },
+    {
+      "id": 116,
+      "batch": 24,
+      "prompt": "Jordan form?",
+      "options": [
+        "J₂(0)",
+        "Distinct roots",
+        "Diagonal",
+        "Identity"
+      ],
+      "correct": 0,
+      "hint": "Superdiagonal one.",
+      "solution": "Single size-2 block."
+    },
+    {
+      "id": 117,
+      "batch": 24,
+      "prompt": "Eigenvalue and AM?",
+      "options": [
+        "1,2",
+        "0,1",
+        "−1,2",
+        "0,2"
+      ],
+      "correct": 3,
+      "hint": "p(λ)=λ².",
+      "solution": "Zero twice."
+    },
+    {
+      "id": 118,
+      "batch": 24,
+      "prompt": "GM?",
+      "options": [
+        "2",
+        "0",
+        "1",
+        "3"
+      ],
+      "correct": 2,
+      "hint": "rank A=1.",
+      "solution": "Nullity=1."
+    },
+    {
+      "id": 119,
+      "batch": 24,
+      "prompt": "x(t) from [a,b]ᵀ?",
+      "options": [
+        "[ae⁻ᵗ,b]ᵀ",
+        "[a+bt,b]ᵀ",
+        "[a,b+t]ᵀ",
+        "[a,b]ᵀ"
+      ],
+      "correct": 1,
+      "hint": "A²=0.",
+      "solution": "e^(At)=I+tA."
+    },
+    {
+      "id": 120,
+      "batch": 24,
+      "prompt": "Stability?",
+      "options": [
+        "Unstable",
+        "Marginal",
+        "Exponential",
+        "Asymptotic"
+      ],
+      "correct": 0,
+      "hint": "Defective boundary root.",
+      "solution": "b≠0 produces unbounded growth."
+    },
+    {
+      "id": 121,
+      "batch": 25,
+      "prompt": "p(s)?",
+      "options": [
+        "s⁴+2s³+3s²+s+1",
+        "s⁴+2s³+3s²+2s+1",
+        "s⁴−2s³+3s²+s+1",
+        "s⁴+3s³+2s²+s+1"
+      ],
+      "correct": 0,
+      "hint": "Expand det(sI−A).",
+      "solution": "Characteristic polynomial; trace −2, determinant 1."
+    },
+    {
+      "id": 122,
+      "batch": 25,
+      "prompt": "For p=s⁴+a₃s³+a₂s²+a₁s+a₀, first two H rows?",
+      "options": [
+        "[1,a₃,a₂,a₁];[0,1,a₃,a₂]",
+        "[a₀,a₁,a₂,a₃];[1,0,0,0]",
+        "[a₃,a₂,a₁,a₀];[0,0,0,1]",
+        "[a₃,a₁,0,0];[1,a₂,a₀,0]"
+      ],
+      "correct": 3,
+      "hint": "Alternate coefficients.",
+      "solution": "Hurwitz rows alternate odd/even descending coefficients."
+    },
+    {
+      "id": 123,
+      "batch": 25,
+      "prompt": "Δ₂ for given p?",
+      "options": [
+        "6",
+        "−5",
+        "5",
+        "1"
+      ],
+      "correct": 2,
+      "hint": "det[[2,1],[1,3]].",
+      "solution": "6−1=5."
+    },
+    {
+      "id": 124,
+      "batch": 25,
+      "prompt": "Δ₃?",
+      "options": [
+        "5",
+        "1",
+        "−1",
+        "0"
+      ],
+      "correct": 1,
+      "hint": "a₃a₂a₁−a₁²−a₃²a₀.",
+      "solution": "6−1−4=1."
+    },
+    {
+      "id": 125,
+      "batch": 25,
+      "prompt": "All leading minors, stability?",
+      "options": [
+        "2,5,1,1; exponential",
+        "2,5,−1,−1; unstable",
+        "2,0,1,1; marginal",
+        "1,2,3,4; stable"
+      ],
+      "correct": 0,
+      "hint": "Δ₄=a₀Δ₃.",
+      "solution": "All leading minors positive."
+    },
+    {
+      "id": 126,
+      "batch": 26,
+      "prompt": "H?",
+      "options": [
+        "[[a₂,a₀,0],[1,a₁,0],[0,a₂,a₀]]",
+        "[[1,a₂,a₁],[a₂,a₁,a₀],[a₁,a₀,0]]",
+        "diag(a₂,a₁,a₀)",
+        "[[a₀,a₁,0],[1,a₂,0],[0,a₁,a₂]]"
+      ],
+      "correct": 0,
+      "hint": "Alternate odd/even.",
+      "solution": "Rows shift by one."
+    },
+    {
+      "id": 127,
+      "batch": 26,
+      "prompt": "Δ₂?",
+      "options": [
+        "a₂+a₁−a₀",
+        "a₂a₁+a₀",
+        "a₀a₁−a₂",
+        "a₂a₁−a₀"
+      ],
+      "correct": 3,
+      "hint": "2×2 determinant.",
+      "solution": "det[[a₂,a₀],[1,a₁]]."
+    },
+    {
+      "id": 128,
+      "batch": 26,
+      "prompt": "Stability conditions?",
+      "options": [
+        "All coefficients positive always enough",
+        "a₂<0,a₀>0",
+        "a₂>0,a₀>0,a₂a₁>a₀",
+        "a₀=0"
+      ],
+      "correct": 2,
+      "hint": "All minors positive.",
+      "solution": "Δ₁=a₂,Δ₂=a₂a₁−a₀,Δ₃=a₀Δ₂."
+    },
+    {
+      "id": 129,
+      "batch": 26,
+      "prompt": "Which is Hurwitz?",
+      "options": [
+        "s³+s²+s+2",
+        "s³+6s²+11s+6",
+        "s³+s²+s",
+        "s³−s²+s+1"
+      ],
+      "correct": 1,
+      "hint": "Check product.",
+      "solution": "(s+1)(s+2)(s+3)."
+    },
+    {
+      "id": 130,
+      "batch": 26,
+      "prompt": "s³+s²+s+1 strictly stable?",
+      "options": [
+        "No; roots include ±i",
+        "Yes all coefficients positive",
+        "Yes Δ₂=2",
+        "No positive root 1"
+      ],
+      "correct": 0,
+      "hint": "Factor grouping.",
+      "solution": "(s+1)(s²+1); Δ₂=0."
+    },
+    {
+      "id": 131,
+      "batch": 27,
+      "prompt": "First H row?",
+      "options": [
+        "[a₄,a₂,a₀,0,0]",
+        "[1,a₄,a₃,a₂,a₁]",
+        "[a₀,a₂,a₄,0,0]",
+        "[a₃,a₁,0,0,0]"
+      ],
+      "correct": 0,
+      "hint": "Skip alternate coefficient.",
+      "solution": "Start s⁴."
+    },
+    {
+      "id": 132,
+      "batch": 27,
+      "prompt": "Second H row?",
+      "options": [
+        "[a₄,a₂,a₀,0,0]",
+        "[0,1,a₃,a₁,0]",
+        "[a₀,a₁,a₂,a₃,a₄]",
+        "[1,a₃,a₁,0,0]"
+      ],
+      "correct": 3,
+      "hint": "Start leading coefficient.",
+      "solution": "s⁵,s³,s¹."
+    },
+    {
+      "id": 133,
+      "batch": 27,
+      "prompt": "s⁵+s⁴+s³+s²+s+1 Hurwitz?",
+      "options": [
+        "Yes",
+        "Yes if a₀=1",
+        "No",
+        "Yes by positivity"
+      ],
+      "correct": 2,
+      "hint": "(s−1)p=s⁶−1.",
+      "solution": "Roots e^(±iπ/3) have positive real part."
+    },
+    {
+      "id": 134,
+      "batch": 27,
+      "prompt": "p=(s+1)⁵ stability?",
+      "options": [
+        "Marginal",
+        "Exponential",
+        "Unstable",
+        "Depends on input"
+      ],
+      "correct": 1,
+      "hint": "All roots −1.",
+      "solution": "Repeated negative root still exponential."
+    },
+    {
+      "id": 135,
+      "batch": 27,
+      "prompt": "Can monic real Hurwitz polynomial have zero or negative coefficient?",
+      "options": [
+        "No",
+        "Always",
+        "If degree odd",
+        "If constant zero"
+      ],
+      "correct": 0,
+      "hint": "Stable real linear and quadratic factors positive.",
+      "solution": "Product has strictly positive coefficients."
+    },
+    {
+      "id": 136,
+      "batch": 28,
+      "prompt": "Kalman matrix?",
+      "options": [
+        "[B,AB,…,Aⁿ⁻¹B]",
+        "[C;CA;…]",
+        "A−BK",
+        "A+B"
+      ],
+      "correct": 0,
+      "hint": "Input propagation.",
+      "solution": "Columns span reachable directions."
+    },
+    {
+      "id": 137,
+      "batch": 28,
+      "prompt": "Controllable iff?",
+      "options": [
+        "det A=0",
+        "rank B=1 always",
+        "trace A<0",
+        "rank ℛ=n"
+      ],
+      "correct": 3,
+      "hint": "Full row rank.",
+      "solution": "All state directions reachable."
+    },
+    {
+      "id": 138,
+      "batch": 28,
+      "prompt": "PBH test?",
+      "options": [
+        "rank[λI−A;C]=n",
+        "rank A=n",
+        "rank[λI−A,B]=n for every λ",
+        "rank B=n necessary"
+      ],
+      "correct": 2,
+      "hint": "Horizontal input append.",
+      "solution": "Check each eigenvalue."
+    },
+    {
+      "id": 139,
+      "batch": 28,
+      "prompt": "SISO repeated semisimple λ with GM≥2?",
+      "options": [
+        "Always controllable",
+        "Uncontrollable for every B",
+        "Always unstable",
+        "Always observable"
+      ],
+      "correct": 1,
+      "hint": "rank(λI−A)≤n−2.",
+      "solution": "Adding one column gains ≤1 rank."
+    },
+    {
+      "id": 140,
+      "batch": 28,
+      "prompt": "Stabilizable iff?",
+      "options": [
+        "All uncontrollable modes stable",
+        "All modes observable",
+        "All eigenvalues positive",
+        "B=0"
+      ],
+      "correct": 0,
+      "hint": "Only nonstable modes require control.",
+      "solution": "PBH required for Re λ≥0."
+    },
+    {
+      "id": 141,
+      "batch": 29,
+      "prompt": "Eigenvalues?",
+      "options": [
+        "2,−1,−3",
+        "−2,1,3",
+        "2,1,3",
+        "−1,−1,−3"
+      ],
+      "correct": 0,
+      "hint": "Triangular.",
+      "solution": "Read diagonal."
+    },
+    {
+      "id": 142,
+      "batch": 29,
+      "prompt": "Critical λ for stabilizability?",
+      "options": [
+        "−1 only",
+        "−3 only",
+        "None",
+        "2"
+      ],
+      "correct": 3,
+      "hint": "Re λ≥0.",
+      "solution": "Only λ=2 nonstable."
+    },
+    {
+      "id": 143,
+      "batch": 29,
+      "prompt": "[2I−A,B]?",
+      "options": [
+        "[[0,1,0,0],[0,3,1,1],[0,0,5,0]]",
+        "[[2,1,0,0],[0,−1,1,1],[0,0,−3,0]]",
+        "[[0,−1,0,0],[0,3,−1,1],[0,0,5,0]]",
+        "[[0,−1,0,1],[0,3,−1,0],[0,0,5,0]]"
+      ],
+      "correct": 2,
+      "hint": "Subtract and append.",
+      "solution": "2I−A, then B."
+    },
+    {
+      "id": 144,
+      "batch": 29,
+      "prompt": "Rank?",
+      "options": [
+        "2",
+        "3",
+        "1",
+        "0"
+      ],
+      "correct": 1,
+      "hint": "Columns 2,3,4 independent.",
+      "solution": "Row3 fixes col3; row2 has input; row1 col2."
+    },
+    {
+      "id": 145,
+      "batch": 29,
+      "prompt": "Conclusion?",
+      "options": [
+        "Stabilizable",
+        "Not stabilizable",
+        "Open loop exponential",
+        "Only marginal"
+      ],
+      "correct": 0,
+      "hint": "Unstable λ passes PBH.",
+      "solution": "Uncontrollable λ=−3 stable."
+    },
+    {
+      "id": 146,
+      "batch": 30,
+      "prompt": "A₁=[[3,4,4],[1,−3,−1],[−1,2,0]], B=e₃. AB?",
+      "options": [
+        "[4,−1,0]ᵀ",
+        "[3,1,−1]ᵀ",
+        "[4,−3,2]ᵀ",
+        "[0,0,1]ᵀ"
+      ],
+      "correct": 0,
+      "hint": "Select column 3.",
+      "solution": "AB=A[:,3]."
+    },
+    {
+      "id": 147,
+      "batch": 30,
+      "prompt": "A₁²B?",
+      "options": [
+        "[4,−1,0]ᵀ",
+        "[8,−7,6]ᵀ",
+        "[0,0,1]ᵀ",
+        "[8,7,−6]ᵀ"
+      ],
+      "correct": 3,
+      "hint": "Multiply A by AB.",
+      "solution": "[12−4,4+3,−4−2]."
+    },
+    {
+      "id": 148,
+      "batch": 30,
+      "prompt": "det ℛ?",
+      "options": [
+        "0",
+        "−36",
+        "36",
+        "7"
+      ],
+      "correct": 2,
+      "hint": "Expand along e₃.",
+      "solution": "det[[4,8],[−1,7]]=36."
+    },
+    {
+      "id": 149,
+      "batch": 30,
+      "prompt": "A₂=[[-1,5,0],[0,−2,0],[1,0,−3]], B=[1,0,1]ᵀ. rank ℛ?",
+      "options": [
+        "3",
+        "2",
+        "1",
+        "0"
+      ],
+      "correct": 1,
+      "hint": "Second row zero.",
+      "solution": "ℛ=[[1,−1,1],[0,0,0],[1,−2,5]] rank 2."
+    },
+    {
+      "id": 150,
+      "batch": 30,
+      "prompt": "A₃=[[0,1,0],[0,0,1],[−1,2,0]], B=3e₃. det ℛ?",
+      "options": [
+        "−27",
+        "27",
+        "0",
+        "−3"
+      ],
+      "correct": 0,
+      "hint": "AB=[0,3,0], A²B=[3,0,6].",
+      "solution": "det[[0,0,3],[0,3,0],[3,0,6]]=−27."
+    },
+    {
+      "id": 151,
+      "batch": 31,
+      "prompt": "Closed-loop A?",
+      "options": [
+        "A−BK",
+        "A+BK",
+        "A−KC",
+        "A+LC"
+      ],
+      "correct": 0,
+      "hint": "Substitute u.",
+      "solution": "ẋ=(A−BK)x."
+    },
+    {
+      "id": 152,
+      "batch": 31,
+      "prompt": "Desired polynomial?",
+      "options": [
+        "s³+9s²+27s+27",
+        "s³+3s²+10s+30",
+        "s³−9s²+28s−30",
+        "s³+9s²+28s+30"
+      ],
+      "correct": 3,
+      "hint": "[(s+3)²+1](s+3).",
+      "solution": "Multiply (s²+6s+10)(s+3)."
+    },
+    {
+      "id": 153,
+      "batch": 31,
+      "prompt": "A₃ last row [−1,2,0], B=3e₃. Closed-loop last row?",
+      "options": [
+        "[−1−k₁,2−k₂,−k₃]",
+        "[−1+3k₁,2+3k₂,3k₃]",
+        "[−1−3k₁,2−3k₂,−3k₃]",
+        "[3k₁,3k₂,3k₃]"
+      ],
+      "correct": 2,
+      "hint": "Subtract BK.",
+      "solution": "Only third row changes."
+    },
+    {
+      "id": 154,
+      "batch": 31,
+      "prompt": "Gain K?",
+      "options": [
+        "[30,28,9]",
+        "[29/3,10,3]",
+        "[10,29/3,3]",
+        "[−29/3,−10,−3]"
+      ],
+      "correct": 1,
+      "hint": "1+3k₁=30,−2+3k₂=28,3k₃=9.",
+      "solution": "Solve; last row [−30,−28,−9]."
+    },
+    {
+      "id": 155,
+      "batch": 31,
+      "prompt": "Uncontrollable system with all roots negative?",
+      "options": [
+        "Stabilizable",
+        "Never stabilizable",
+        "Arbitrary pole placement",
+        "Unstable"
+      ],
+      "correct": 0,
+      "hint": "Uncontrollable modes already stable.",
+      "solution": "K=0 already gives stability."
+    },
+    {
+      "id": 156,
+      "batch": 32,
+      "prompt": "Ackermann formula?",
+      "options": [
+        "K=eₙᵀℛ⁻¹p_d(A)",
+        "K=ℛp_d(A)",
+        "K=p_d(A)ℛ",
+        "K=eₙᵀA"
+      ],
+      "correct": 0,
+      "hint": "Invert full rank ℛ.",
+      "solution": "SISO state feedback u=−Kx."
+    },
+    {
+      "id": 157,
+      "batch": 32,
+      "prompt": "p_d(A) for s³+9s²+28s+30?",
+      "options": [
+        "A³+9A²+28A+30",
+        "A³−9A²+28A−30I",
+        "A²+9A+28I",
+        "A³+9A²+28A+30I"
+      ],
+      "correct": 3,
+      "hint": "Constant times I.",
+      "solution": "Evaluate polynomial at matrix."
+    },
+    {
+      "id": 158,
+      "batch": 32,
+      "prompt": "eₙᵀ for n=3?",
+      "options": [
+        "[1,0,0]",
+        "[0,1,0]",
+        "[0,0,1]",
+        "[1,1,1]"
+      ],
+      "correct": 2,
+      "hint": "Last row selector.",
+      "solution": "Standard formula."
+    },
+    {
+      "id": 159,
+      "batch": 32,
+      "prompt": "K for system 1?",
+      "options": [
+        "[29/3,10,3]",
+        "[199/18,83/9,9]",
+        "[30,28,9]",
+        "[−199/18,−83/9,−9]"
+      ],
+      "correct": 1,
+      "hint": "ℛ=[[0,4,8],[0,−1,7],[1,0,−6]].",
+      "solution": "Multiply e₃ᵀℛ⁻¹p_d(A)."
+    },
+    {
+      "id": 160,
+      "batch": 32,
+      "prompt": "Verification?",
+      "options": [
+        "det(sI−(A−BK))=p_d(s)",
+        "det A=det B",
+        "K=0",
+        "rank K=n"
+      ],
+      "correct": 0,
+      "hint": "Characteristic polynomial.",
+      "solution": "Closed-loop roots match targets."
+    },
+    {
+      "id": 161,
+      "batch": 33,
+      "prompt": "A−BK?",
+      "options": [
+        "[[0,1],[−k₀,−k₁]]",
+        "[[−k₀,1−k₁],[0,0]]",
+        "[[0,1],[k₀,k₁]]",
+        "[[0,0],[−k₀,−k₁]]"
+      ],
+      "correct": 0,
+      "hint": "Subtract BK.",
+      "solution": "Only last row changes."
+    },
+    {
+      "id": 162,
+      "batch": 33,
+      "prompt": "Characteristic polynomial?",
+      "options": [
+        "s²+k₀s+k₁",
+        "s²−k₁s−k₀",
+        "s+k₀",
+        "s²+k₁s+k₀"
+      ],
+      "correct": 3,
+      "hint": "2×2 determinant.",
+      "solution": "s(s+k₁)+k₀."
+    },
+    {
+      "id": 163,
+      "batch": 33,
+      "prompt": "Poles −0.1,−0.11: K?",
+      "options": [
+        "[0.21,0.011]",
+        "[0.11,0.1]",
+        "[0.011,0.21]",
+        "[−0.011,−0.21]"
+      ],
+      "correct": 2,
+      "hint": "Product and sum magnitudes.",
+      "solution": "(s+.1)(s+.11)."
+    },
+    {
+      "id": 164,
+      "batch": 33,
+      "prompt": "Poles −5,−5.5: K?",
+      "options": [
+        "[10.5,27.5]",
+        "[27.5,10.5]",
+        "[5,5.5]",
+        "[−27.5,−10.5]"
+      ],
+      "correct": 1,
+      "hint": "Multiply factors.",
+      "solution": "s²+10.5s+27.5."
+    },
+    {
+      "id": 165,
+      "batch": 33,
+      "prompt": "Faster noise-free settling?",
+      "options": [
+        "Fast gain",
+        "Slow gain",
+        "Same",
+        "Neither stable"
+      ],
+      "correct": 0,
+      "hint": "More negative poles.",
+      "solution": "e⁻⁵ᵗ decays faster than e⁻⁰·¹ᵗ."
+    },
+    {
+      "id": 166,
+      "batch": 34,
+      "prompt": "Input?",
+      "options": [
+        "−Kx−Kη",
+        "−Kx+η",
+        "Kx+Kη",
+        "−Kx only"
+      ],
+      "correct": 0,
+      "hint": "Substitute measurement.",
+      "solution": "u=−K(x+η)."
+    },
+    {
+      "id": 167,
+      "batch": 34,
+      "prompt": "Plant dynamics?",
+      "options": [
+        "ẋ=(A+BK)x+Bη",
+        "ẋ=Ax−η",
+        "ẋ=(A−LC)x",
+        "ẋ=(A−BK)x−BKη"
+      ],
+      "correct": 3,
+      "hint": "Substitute u.",
+      "solution": "Noise term −BKη."
+    },
+    {
+      "id": 168,
+      "batch": 34,
+      "prompt": "Why fast poles may amplify noise?",
+      "options": [
+        "Eigenvalues vanish",
+        "B becomes zero",
+        "Larger K multiplies errors",
+        "Noise always eliminated"
+      ],
+      "correct": 2,
+      "hint": "Look at −Kη.",
+      "solution": "Large gain causes large input fluctuations."
+    },
+    {
+      "id": 169,
+      "batch": 34,
+      "prompt": "MATLAB controllability check?",
+      "options": [
+        "rank(obsv(A,C))",
+        "rank(ctrb(A,B))",
+        "eig(B)",
+        "det(C)"
+      ],
+      "correct": 1,
+      "hint": "ctrb builds ℛ.",
+      "solution": "rank must equal n."
+    },
+    {
+      "id": 170,
+      "batch": 34,
+      "prompt": "Noise-free autonomous response?",
+      "options": [
+        "e^((A−BK)t)x₀",
+        "e^(At)x₀ always",
+        "Kx₀",
+        "(A−BK)t"
+      ],
+      "correct": 0,
+      "hint": "Matrix exponential.",
+      "solution": "Solve closed-loop homogeneous ODE."
+    },
+    {
+      "id": 171,
+      "batch": 35,
+      "prompt": "rank B?",
+      "options": [
+        "2",
+        "1",
+        "0",
+        "3"
+      ],
+      "correct": 0,
+      "hint": "det B=−1.",
+      "solution": "B invertible implies controllable."
+    },
+    {
+      "id": 172,
+      "batch": 35,
+      "prompt": "K dimension?",
+      "options": [
+        "1×2",
+        "2×1",
+        "1×1",
+        "2×2"
+      ],
+      "correct": 3,
+      "hint": "m×n.",
+      "solution": "Two inputs, two states."
+    },
+    {
+      "id": 173,
+      "batch": 35,
+      "prompt": "Choose Acl=diag(−1,−2). K?",
+      "options": [
+        "[[1,1],[0,2]]",
+        "[[0,−2],[−1,−1]]",
+        "[[0,2],[1,1]]",
+        "[[1,0],[0,2]]"
+      ],
+      "correct": 2,
+      "hint": "K=B⁻¹(A−Acl).",
+      "solution": "B⁻¹=B; multiply [[1,1],[0,2]]."
+    },
+    {
+      "id": 174,
+      "batch": 35,
+      "prompt": "Verify A−BK?",
+      "options": [
+        "diag(1,2)",
+        "diag(−1,−2)",
+        "A",
+        "diag(−2,−2)"
+      ],
+      "correct": 1,
+      "hint": "Compute BK.",
+      "solution": "Subtract [[1,1],[0,2]]."
+    },
+    {
+      "id": 175,
+      "batch": 35,
+      "prompt": "Gain unique?",
+      "options": [
+        "No, many matrices share poles",
+        "Yes always",
+        "Only if B singular",
+        "No solution"
+      ],
+      "correct": 0,
+      "hint": "Pole set not full matrix.",
+      "solution": "Different desired Acl give different gains."
+    },
+    {
+      "id": 176,
+      "batch": 36,
+      "prompt": "Observability matrix?",
+      "options": [
+        "[C;CA;…;CAⁿ⁻¹]",
+        "[B,AB,…]",
+        "A−BK",
+        "C⁻¹"
+      ],
+      "correct": 0,
+      "hint": "Stack rows.",
+      "solution": "Rows measure state combinations."
+    },
+    {
+      "id": 177,
+      "batch": 36,
+      "prompt": "Observable iff?",
+      "options": [
+        "rank C=1 always",
+        "det A=0",
+        "trace A<0",
+        "rank 𝒪=n"
+      ],
+      "correct": 3,
+      "hint": "Full column rank.",
+      "solution": "State uniquely distinguishable."
+    },
+    {
+      "id": 178,
+      "batch": 36,
+      "prompt": "CA?",
+      "options": [
+        "[−3,4,4]",
+        "[1,−3,−1]",
+        "[−1,2,0]",
+        "[0,0,1]"
+      ],
+      "correct": 2,
+      "hint": "Select third row.",
+      "solution": "Multiply C by A."
+    },
+    {
+      "id": 179,
+      "batch": 36,
+      "prompt": "CA²?",
+      "options": [
+        "[−5,10,6]",
+        "[5,−10,−6]",
+        "[−1,2,0]",
+        "[5,−10,6]"
+      ],
+      "correct": 1,
+      "hint": "Multiply CA by A.",
+      "solution": "[3+2,−4−6,−4−2]."
+    },
+    {
+      "id": 180,
+      "batch": 36,
+      "prompt": "rank 𝒪?",
+      "options": [
+        "2; unobservable",
+        "3; observable",
+        "1; unobservable",
+        "0"
+      ],
+      "correct": 0,
+      "hint": "Third row proportional combination.",
+      "solution": "CA²=−5CA−6C."
+    },
+    {
+      "id": 181,
+      "batch": 37,
+      "prompt": "CA?",
+      "options": [
+        "[[-1,5,0],[1,0,−3]]",
+        "[[0,−2,0],[1,0,−3]]",
+        "[[1,0,0],[0,0,1]]",
+        "[[−1,0,5],[−3,0,1]]"
+      ],
+      "correct": 0,
+      "hint": "Rows 1,3.",
+      "solution": "Multiply C A."
+    },
+    {
+      "id": 182,
+      "batch": 37,
+      "prompt": "rank [C;CA]?",
+      "options": [
+        "2",
+        "1",
+        "0",
+        "3"
+      ],
+      "correct": 3,
+      "hint": "e₁,e₃,[−1,5,0].",
+      "solution": "Obtain e₂ from third row."
+    },
+    {
+      "id": 183,
+      "batch": 37,
+      "prompt": "rank C=n implies?",
+      "options": [
+        "Never observable",
+        "Only if A stable",
+        "Observable",
+        "Only if B invertible"
+      ],
+      "correct": 2,
+      "hint": "C is part of 𝒪.",
+      "solution": "rank 𝒪≥rank C=n."
+    },
+    {
+      "id": 184,
+      "batch": 37,
+      "prompt": "rank C=n necessary?",
+      "options": [
+        "Yes always",
+        "No",
+        "Only for SISO",
+        "Yes if A singular"
+      ],
+      "correct": 1,
+      "hint": "Double integrator C=[1,0].",
+      "solution": "C rank 1 but 𝒪=I rank2."
+    },
+    {
+      "id": 185,
+      "batch": 37,
+      "prompt": "PBH observability?",
+      "options": [
+        "rank[λI−A;C]=n",
+        "rank[λI−A,B]=n",
+        "rank C=n only",
+        "det A>0"
+      ],
+      "correct": 0,
+      "hint": "Vertical stack.",
+      "solution": "Dual to controllability."
+    },
+    {
+      "id": 186,
+      "batch": 38,
+      "prompt": "Observer?",
+      "options": [
+        "x̂̇=Ax̂+Bu+L(y−Cx̂)",
+        "x̂̇=Ax̂−Bu",
+        "x̂̇=Ax+LC",
+        "x̂̇=(A−BK)x̂ only"
+      ],
+      "correct": 0,
+      "hint": "Predict + innovation.",
+      "solution": "Correction uses measurement residual."
+    },
+    {
+      "id": 187,
+      "batch": 38,
+      "prompt": "Error definition?",
+      "options": [
+        "e=x+x̂",
+        "e=y−u",
+        "e=Ax",
+        "e=x−x̂"
+      ],
+      "correct": 3,
+      "hint": "True minus estimate.",
+      "solution": "e=0 means exact estimate."
+    },
+    {
+      "id": 188,
+      "batch": 38,
+      "prompt": "Error dynamics?",
+      "options": [
+        "ė=(A+LC)e+Lη",
+        "ė=(A−BK)e",
+        "ė=(A−LC)e−Lη",
+        "ė=Ae+Bu"
+      ],
+      "correct": 2,
+      "hint": "Subtract equations.",
+      "solution": "Ax−Ax̂+Bu−Bu−L(Ce+η)."
+    },
+    {
+      "id": 189,
+      "batch": 38,
+      "prompt": "Input cancels why?",
+      "options": [
+        "B=0 always",
+        "Both use same Bu",
+        "Input ignored",
+        "C=B"
+      ],
+      "correct": 1,
+      "hint": "Subtract.",
+      "solution": "Bu−Bu=0 under exact model."
+    },
+    {
+      "id": 190,
+      "batch": 38,
+      "prompt": "Noise-free error convergence?",
+      "options": [
+        "A−LC Hurwitz",
+        "A−BK Hurwitz alone",
+        "L=0 always",
+        "C square only"
+      ],
+      "correct": 0,
+      "hint": "Error autonomous.",
+      "solution": "Negative real parts."
+    },
+    {
+      "id": 191,
+      "batch": 39,
+      "prompt": "A−LC?",
+      "options": [
+        "[[−l₁,1],[−l₂,0]]",
+        "[[0,1−l₁],[0,−l₂]]",
+        "[[l₁,1],[l₂,0]]",
+        "[[−l₂,1],[−l₁,0]]"
+      ],
+      "correct": 0,
+      "hint": "LC changes first column.",
+      "solution": "Subtract LC."
+    },
+    {
+      "id": 192,
+      "batch": 39,
+      "prompt": "Polynomial?",
+      "options": [
+        "s²+l₂s+l₁",
+        "s²−l₁s−l₂",
+        "s+l₁+l₂",
+        "s²+l₁s+l₂"
+      ],
+      "correct": 3,
+      "hint": "Determinant.",
+      "solution": "s(s+l₁)+l₂."
+    },
+    {
+      "id": 193,
+      "batch": 39,
+      "prompt": "Poles −.1,−.11: L?",
+      "options": [
+        "[.011,.21]ᵀ",
+        "[.1,.11]ᵀ",
+        "[.21,.011]ᵀ",
+        "[−.21,−.011]ᵀ"
+      ],
+      "correct": 2,
+      "hint": "Sum/product.",
+      "solution": "p=s²+.21s+.011."
+    },
+    {
+      "id": 194,
+      "batch": 39,
+      "prompt": "Poles −1,−1.1: L?",
+      "options": [
+        "[1.1,2.1]ᵀ",
+        "[2.1,1.1]ᵀ",
+        "[1,1.1]ᵀ",
+        "[−2.1,−1.1]ᵀ"
+      ],
+      "correct": 1,
+      "hint": "Compare coefficients.",
+      "solution": "p=s²+2.1s+1.1."
+    },
+    {
+      "id": 195,
+      "batch": 39,
+      "prompt": "Poles −10,−11: L?",
+      "options": [
+        "[21,110]ᵀ",
+        "[110,21]ᵀ",
+        "[10,11]ᵀ",
+        "[−21,−110]ᵀ"
+      ],
+      "correct": 0,
+      "hint": "Compare coefficients.",
+      "solution": "p=s²+21s+110."
+    },
+    {
+      "id": 196,
+      "batch": 40,
+      "prompt": "Speed/noise trade-off?",
+      "options": [
+        "Faster convergence can amplify noise",
+        "Faster removes all noise",
+        "Gain has no noise effect",
+        "Slow poles unstable"
+      ],
+      "correct": 0,
+      "hint": "−Lη.",
+      "solution": "Larger gain multiplies measurement errors."
+    },
+    {
+      "id": 197,
+      "batch": 40,
+      "prompt": "Detectability CT?",
+      "options": [
+        "All modes controllable",
+        "Outputs zero",
+        "Every λ positive",
+        "Unobservable modes have Re λ<0"
+      ],
+      "correct": 3,
+      "hint": "Unobserved errors must decay.",
+      "solution": "PBH only nonstable eigenvalues."
+    },
+    {
+      "id": 198,
+      "batch": 40,
+      "prompt": "u=−Kx̂,e=x−x̂. Plant?",
+      "options": [
+        "ẋ=(A−BK)x−BKe",
+        "ẋ=(A−LC)x",
+        "ẋ=(A−BK)x+BKe",
+        "ẋ=Ax+BKx"
+      ],
+      "correct": 2,
+      "hint": "x̂=x−e.",
+      "solution": "Substitute −Kx+Ke."
+    },
+    {
+      "id": 199,
+      "batch": 40,
+      "prompt": "Augmented matrix [x;e]?",
+      "options": [
+        "[[A−BK,0],[BK,A−LC]]",
+        "[[A−BK,BK],[0,A−LC]]",
+        "[[A+BK,BK],[0,A+LC]]",
+        "[[A,B],[C,D]]"
+      ],
+      "correct": 1,
+      "hint": "Error independent of x.",
+      "solution": "Block upper triangular."
+    },
+    {
+      "id": 200,
+      "batch": 40,
+      "prompt": "Augmented eigenvalues?",
+      "options": [
+        "Union of spectra A−BK and A−LC",
+        "Only spectrum A",
+        "Products of K,L",
+        "Only spectrum A−BK"
+      ],
+      "correct": 0,
+      "hint": "Block determinant.",
+      "solution": "Controller and observer independently designed."
+    },
+    {
+      "id": 201,
+      "batch": 41,
+      "prompt": "Exponential stability iff?",
+      "options": [
+        "All eigenvalue magnitudes <1",
+        "All Re λ<0",
+        "All λ>0",
+        "All magnitudes ≤1 unqualified"
+      ],
+      "correct": 0,
+      "hint": "Unit circle.",
+      "solution": "ρ(A)<1."
+    },
+    {
+      "id": 202,
+      "batch": 41,
+      "prompt": "A1 diagonal [1,−.5,i,−i], spectral radius?",
+      "options": [
+        ".5",
+        "2",
+        "−1",
+        "1"
+      ],
+      "correct": 3,
+      "hint": "Magnitude i=1.",
+      "solution": "max(1,.5,1,1)=1."
+    },
+    {
+      "id": 203,
+      "batch": 41,
+      "prompt": "A1 classification (distinct roots)?",
+      "options": [
+        "Exponential",
+        "Unstable",
+        "Marginal",
+        "Undefined"
+      ],
+      "correct": 2,
+      "hint": "Simple boundary roots.",
+      "solution": "Bounded, not all decay."
+    },
+    {
+      "id": 204,
+      "batch": 41,
+      "prompt": "A2 has J₂(.6+.8i),J₂(.6−.8i). Magnitude?",
+      "options": [
+        "1.4",
+        "1",
+        ".6",
+        ".8"
+      ],
+      "correct": 1,
+      "hint": "√(.6²+.8²).",
+      "solution": "√1=1."
+    },
+    {
+      "id": 205,
+      "batch": 41,
+      "prompt": "A2 classification?",
+      "options": [
+        "Unstable",
+        "Marginal",
+        "Exponential",
+        "Asymptotic"
+      ],
+      "correct": 0,
+      "hint": "Defective unit-circle roots.",
+      "solution": "Jordan powers contain kλ^(k−1)."
+    },
+    {
+      "id": 206,
+      "batch": 42,
+      "prompt": "Guaranteed eigenvalue of A3?",
+      "options": [
+        "1",
+        "−1",
+        "0",
+        "2"
+      ],
+      "correct": 0,
+      "hint": "Multiply ones vector.",
+      "solution": "A3·1=1."
+    },
+    {
+      "id": 207,
+      "batch": 42,
+      "prompt": "Induced infinity norm of A3?",
+      "options": [
+        "0",
+        "2",
+        "4",
+        "1"
+      ],
+      "correct": 3,
+      "hint": "Maximum absolute row sum.",
+      "solution": "Every row sums 1."
+    },
+    {
+      "id": 208,
+      "batch": 42,
+      "prompt": "Why bounded powers?",
+      "options": [
+        "A3ᵏ=0",
+        "Every entry 1",
+        "‖A3ᵏ‖∞≤1",
+        "ρ=0"
+      ],
+      "correct": 2,
+      "hint": "Submultiplicativity.",
+      "solution": "‖Aᵏ‖∞≤‖A‖∞ᵏ."
+    },
+    {
+      "id": 209,
+      "batch": 42,
+      "prompt": "A3 stability?",
+      "options": [
+        "Exponential",
+        "Marginal",
+        "Unstable",
+        "Unbounded"
+      ],
+      "correct": 1,
+      "hint": "Eigenvalue 1 and bounded powers.",
+      "solution": "Constant eigenmode does not decay."
+    },
+    {
+      "id": 210,
+      "batch": 42,
+      "prompt": "A4 eigenvalues and stability?",
+      "options": [
+        "0,0,1,−2; unstable",
+        "0,0,−1,2; marginal",
+        "0,0,1,2; stable",
+        "1,1,−1,−1; marginal"
+      ],
+      "correct": 0,
+      "hint": "p=z⁴+z³−2z².",
+      "solution": "z²(z+2)(z−1); magnitude 2>1."
+    },
+    {
+      "id": 211,
+      "batch": 43,
+      "prompt": "AB?",
+      "options": [
+        "[2−6α,6α−4]ᵀ",
+        "[−4α,−4+4α]ᵀ",
+        "[6α−2,4−6α]ᵀ",
+        "[α,1−α]ᵀ"
+      ],
+      "correct": 0,
+      "hint": "Matrix multiply.",
+      "solution": "−4α+2(1−α);2α−4(1−α)."
+    },
+    {
+      "id": 212,
+      "batch": 43,
+      "prompt": "det[B,AB]?",
+      "options": [
+        "2α−4",
+        "α²−1",
+        "0 always",
+        "4α−2"
+      ],
+      "correct": 3,
+      "hint": "α(6α−4)−(1−α)(2−6α).",
+      "solution": "Expand and cancel squares."
+    },
+    {
+      "id": 213,
+      "batch": 43,
+      "prompt": "Uncontrollable α?",
+      "options": [
+        "0",
+        "1",
+        "1/2",
+        "−1/2"
+      ],
+      "correct": 2,
+      "hint": "det=0.",
+      "solution": "4α−2=0."
+    },
+    {
+      "id": 214,
+      "batch": 43,
+      "prompt": "Controllable values?",
+      "options": [
+        "Only α=1/2",
+        "All real α except 1/2",
+        "Only α=0 or1",
+        "None"
+      ],
+      "correct": 1,
+      "hint": "Nonzero determinant.",
+      "solution": "Rank 2 exactly when α≠1/2."
+    },
+    {
+      "id": 215,
+      "batch": 43,
+      "prompt": "Reachable subspace at α=1/2?",
+      "options": [
+        "span{[1,1]ᵀ}",
+        "span{[1,−1]ᵀ}",
+        "ℝ²",
+        "{0}"
+      ],
+      "correct": 0,
+      "hint": "AB=−2B.",
+      "solution": "Both columns parallel; hidden eigenvalue −6."
+    },
+    {
+      "id": 216,
+      "batch": 44,
+      "prompt": "Disk center?",
+      "options": [
+        ".15",
+        "−.65",
+        "0",
+        ".8"
+      ],
+      "correct": 0,
+      "hint": "Diagonal.",
+      "solution": "Both .15."
+    },
+    {
+      "id": 217,
+      "batch": 44,
+      "prompt": "Disk radius?",
+      "options": [
+        ".15",
+        ".5",
+        ".8",
+        ".65"
+      ],
+      "correct": 3,
+      "hint": "Off-diagonal absolute row sum.",
+      "solution": "One off-diagonal .65."
+    },
+    {
+      "id": 218,
+      "batch": 44,
+      "prompt": "Disks lie within magnitude?",
+      "options": [
+        "1.15",
+        ".5",
+        ".8",
+        "1"
+      ],
+      "correct": 2,
+      "hint": "Center magnitude+radius.",
+      "solution": ".15+.65=.8<1."
+    },
+    {
+      "id": 219,
+      "batch": 44,
+      "prompt": "λ for v₁=[1,1]ᵀ?",
+      "options": [
+        ".8",
+        "−.5",
+        ".15",
+        "−.65"
+      ],
+      "correct": 1,
+      "hint": "Row sum.",
+      "solution": ".15−.65=−.5."
+    },
+    {
+      "id": 220,
+      "batch": 44,
+      "prompt": "λ for v₂=[1,−1]ᵀ?",
+      "options": [
+        ".8",
+        "−.5",
+        "−.8",
+        ".65"
+      ],
+      "correct": 0,
+      "hint": "Difference.",
+      "solution": ".15+.65=.8; both stable."
+    },
+    {
+      "id": 221,
+      "batch": 45,
+      "prompt": "x(k)?",
+      "options": [
+        "(−.5)ᵏ[1,1]ᵀ+(.8)ᵏ[1,−1]ᵀ",
+        "(.5)ᵏ[1,1]ᵀ+(.8)ᵏ[1,−1]ᵀ",
+        "(−.5)ᵏ[1,−1]ᵀ",
+        "(.8)ᵏ[1,1]ᵀ"
+      ],
+      "correct": 0,
+      "hint": "Eigenmode powers.",
+      "solution": "Aᵏvᵢ=λᵢᵏvᵢ."
+    },
+    {
+      "id": 222,
+      "batch": 45,
+      "prompt": "y(k)?",
+      "options": [
+        "2(.8)ᵏ",
+        "(−.5)ᵏ+(.8)ᵏ",
+        "0",
+        "2(−.5)ᵏ"
+      ],
+      "correct": 3,
+      "hint": "Cv₁=2,Cv₂=0.",
+      "solution": "Only alternating mode visible."
+    },
+    {
+      "id": 223,
+      "batch": 45,
+      "prompt": "CA?",
+      "options": [
+        "[.8,.8]",
+        "[.15,−.65]",
+        "[−.5,−.5]",
+        "[1,−1]"
+      ],
+      "correct": 2,
+      "hint": "Sum rows.",
+      "solution": "Both −.5."
+    },
+    {
+      "id": 224,
+      "batch": 45,
+      "prompt": "Observability rank?",
+      "options": [
+        "2",
+        "1",
+        "0",
+        "3"
+      ],
+      "correct": 1,
+      "hint": "CA=−.5C.",
+      "solution": "Proportional rows."
+    },
+    {
+      "id": 225,
+      "batch": 45,
+      "prompt": "Nonzero output without oscillation at u=0?",
+      "options": [
+        "No",
+        "Yes choose v₂",
+        "Yes any x₀",
+        "Yes choose v₁"
+      ],
+      "correct": 0,
+      "hint": "Visible pole −.5.",
+      "solution": "Every nonzero y changes sign."
+    },
+    {
+      "id": 226,
+      "batch": 46,
+      "prompt": "Polynomial?",
+      "options": [
+        "z²−1.8z+.8",
+        "z²+1.8z+.8",
+        "z²−.8z+1.8",
+        "z²−1.8z−.8"
+      ],
+      "correct": 0,
+      "hint": "det(zI−A).",
+      "solution": "z(z−1.8)+.8."
+    },
+    {
+      "id": 227,
+      "batch": 46,
+      "prompt": "Eigenvalues?",
+      "options": [
+        "−1,−.8",
+        "1.8,.8",
+        "0,1.8",
+        "1,.8"
+      ],
+      "correct": 3,
+      "hint": "Factor.",
+      "solution": "(z−1)(z−.8)."
+    },
+    {
+      "id": 228,
+      "batch": 46,
+      "prompt": "Open-loop stability?",
+      "options": [
+        "Exponential",
+        "Unstable",
+        "Marginal",
+        "Asymptotic"
+      ],
+      "correct": 2,
+      "hint": "Simple root 1.",
+      "solution": "Other root .8 inside."
+    },
+    {
+      "id": 229,
+      "batch": 46,
+      "prompt": "Controllability matrix?",
+      "options": [
+        "[[1,0],[0,1.8]]",
+        "[[0,1],[1,1.8]]",
+        "[[0,1],[1,−.8]]",
+        "[[0,0],[1,1]]"
+      ],
+      "correct": 1,
+      "hint": "AB second column.",
+      "solution": "det=−1."
+    },
+    {
+      "id": 230,
+      "batch": 46,
+      "prompt": "Observability matrix?",
+      "options": [
+        "[[1,0],[0,1]]",
+        "[[0,1],[−.8,1.8]]",
+        "[[1,0],[1,0]]",
+        "[[1,1],[0,0]]"
+      ],
+      "correct": 0,
+      "hint": "CA first row.",
+      "solution": "Rank 2."
+    },
+    {
+      "id": 231,
+      "batch": 47,
+      "prompt": "Desired polynomial?",
+      "options": [
+        "z²−z+.5",
+        "z²+z+.5",
+        "z²−z+.25",
+        "z²−.5z+.5"
+      ],
+      "correct": 0,
+      "hint": "Sum=1; product=.5.",
+      "solution": "Conjugate product .25+.25."
+    },
+    {
+      "id": 232,
+      "batch": 47,
+      "prompt": "A−BK last row?",
+      "options": [
+        "[−.8+k₁,1.8+k₂]",
+        "[−k₁,−k₂]",
+        "[.8−k₂,1.8−k₁]",
+        "[−.8−k₁,1.8−k₂]"
+      ],
+      "correct": 3,
+      "hint": "Subtract BK.",
+      "solution": "Only last row."
+    },
+    {
+      "id": 233,
+      "batch": 47,
+      "prompt": "Closed-loop polynomial?",
+      "options": [
+        "z²+(k₁−1.8)z+(.8+k₂)",
+        "z²−(k₂+1.8)z+.8",
+        "z²+(k₂−1.8)z+(.8+k₁)",
+        "z²+1.8z−.8"
+      ],
+      "correct": 2,
+      "hint": "Trace/determinant.",
+      "solution": "Trace=1.8−k₂; det=.8+k₁."
+    },
+    {
+      "id": 234,
+      "batch": 47,
+      "prompt": "K?",
+      "options": [
+        "[.3,.8]",
+        "[−.3,.8]",
+        "[.8,−.3]",
+        "[−.3,−.8]"
+      ],
+      "correct": 1,
+      "hint": ".8+k₁=.5, k₂−1.8=−1.",
+      "solution": "k₁=−.3,k₂=.8."
+    },
+    {
+      "id": 235,
+      "batch": 47,
+      "prompt": "Pole magnitude?",
+      "options": [
+        "√.5",
+        "1",
+        ".5",
+        "√2"
+      ],
+      "correct": 0,
+      "hint": "Square real and imaginary.",
+      "solution": "√(.25+.25)<1."
+    },
+    {
+      "id": 236,
+      "batch": 48,
+      "prompt": "Desired polynomial?",
+      "options": [
+        "z²−.4z+.08",
+        "z²+.4z+.08",
+        "z²−.2z+.04",
+        "z²−.4z+.04"
+      ],
+      "correct": 0,
+      "hint": "Sum=.4, product=.08.",
+      "solution": "Conjugate product .04+.04."
+    },
+    {
+      "id": 237,
+      "batch": 48,
+      "prompt": "A−LC?",
+      "options": [
+        "[[0,1−l₁],[−.8,1.8−l₂]]",
+        "[[l₁,1],[−.8+l₂,1.8]]",
+        "[[−l₂,1],[−.8−l₁,1.8]]",
+        "[[−l₁,1],[−.8−l₂,1.8]]"
+      ],
+      "correct": 3,
+      "hint": "First column changes.",
+      "solution": "Subtract LC."
+    },
+    {
+      "id": 238,
+      "batch": 48,
+      "prompt": "l₁ from trace?",
+      "options": [
+        ".4",
+        "1.8",
+        "1.4",
+        "−1.4"
+      ],
+      "correct": 2,
+      "hint": "1.8−l₁=.4.",
+      "solution": "l₁=1.4."
+    },
+    {
+      "id": 239,
+      "batch": 48,
+      "prompt": "l₂ from determinant?",
+      "options": [
+        ".08",
+        "1.8",
+        "−1.8",
+        "1.4"
+      ],
+      "correct": 1,
+      "hint": "−1.8l₁+.8+l₂=.08.",
+      "solution": "−2.52+.8+l₂=.08."
+    },
+    {
+      "id": 240,
+      "batch": 48,
+      "prompt": "Observer pole magnitude?",
+      "options": [
+        "√.08",
+        ".4",
+        ".2",
+        "1"
+      ],
+      "correct": 0,
+      "hint": "Magnitude formula.",
+      "solution": "√(.04+.04)<1."
+    },
+    {
+      "id": 241,
+      "batch": 49,
+      "prompt": "Augmented [x;e] matrix?",
+      "options": [
+        "[[A−BK,BK],[0,A−LC]]",
+        "[[A−BK,−BK],[0,A−LC]]",
+        "[[A+BK,BK],[0,A+LC]]",
+        "[[A−LC,0],[BK,A−BK]]"
+      ],
+      "correct": 0,
+      "hint": "x̂=x−e.",
+      "solution": "x⁺=(A−BK)x+BKe; e⁺=(A−LC)e."
+    },
+    {
+      "id": 242,
+      "batch": 49,
+      "prompt": "Noise error update?",
+      "options": [
+        "e⁺=(A−LC)e+Lη",
+        "e⁺=Ae+Bu",
+        "e⁺=(A−BK)e",
+        "e⁺=(A−LC)e−Lη"
+      ],
+      "correct": 3,
+      "hint": "Subtract innovation.",
+      "solution": "Input cancels; η remains."
+    },
+    {
+      "id": 243,
+      "batch": 49,
+      "prompt": "Combined eigenvalues?",
+      "options": [
+        "1,.8 only",
+        "Products of poles",
+        ".5±.5i and .2±.2i",
+        ".5,.2 only"
+      ],
+      "correct": 2,
+      "hint": "Block triangular.",
+      "solution": "Union of diagonal block spectra."
+    },
+    {
+      "id": 244,
+      "batch": 49,
+      "prompt": "Noise-free stability?",
+      "options": [
+        "Marginal",
+        "Exponential",
+        "Unstable",
+        "Only if K=L"
+      ],
+      "correct": 1,
+      "hint": "All magnitudes <1.",
+      "solution": "Schur both blocks."
+    },
+    {
+      "id": 245,
+      "batch": 49,
+      "prompt": "Bounded persistent noise means?",
+      "options": [
+        "Bounded error, not generally zero",
+        "Exactly zero error",
+        "Always unbounded",
+        "Noise has no effect"
+      ],
+      "correct": 0,
+      "hint": "Stable forced response.",
+      "solution": "Convolution of bounded input with decaying powers is bounded."
+    },
+    {
+      "id": 246,
+      "batch": 50,
+      "prompt": "A_d?",
+      "options": [
+        "e^(Ah)",
+        "I+Ah always exact",
+        "Ah",
+        "A/h"
+      ],
+      "correct": 0,
+      "hint": "Homogeneous response over h.",
+      "solution": "Matrix exponential."
+    },
+    {
+      "id": 247,
+      "batch": 50,
+      "prompt": "Exact B_d?",
+      "options": [
+        "hB always exact",
+        "A⁻¹B always",
+        "e^(Bh)",
+        "∫₀ʰe^(Aτ)B dτ"
+      ],
+      "correct": 3,
+      "hint": "Input constant.",
+      "solution": "Integrate forced response."
+    },
+    {
+      "id": 248,
+      "batch": 50,
+      "prompt": "If A invertible, B_d?",
+      "options": [
+        "A(e^(Ah)−I)B",
+        "e^(Ah)B",
+        "A⁻¹(e^(Ah)−I)B",
+        "A⁻¹(e^(Ah)+I)B"
+      ],
+      "correct": 2,
+      "hint": "Integrate exponential.",
+      "solution": "Derivative e^(Aτ)=Ae^(Aτ)."
+    },
+    {
+      "id": 249,
+      "batch": 50,
+      "prompt": "Pole λ maps to?",
+      "options": [
+        "λh",
+        "e^(λh)",
+        "λ/h",
+        "1/λ"
+      ],
+      "correct": 1,
+      "hint": "Eigenvalues of exponential.",
+      "solution": "Magnitude e^(Reλ h)."
+    },
+    {
+      "id": 250,
+      "batch": 50,
+      "prompt": "General discrete state response?",
+      "options": [
+        "Aᵏx₀+Σⱼ₌₀ᵏ⁻¹ Aᵏ⁻¹⁻ʲBu(j)",
+        "e^(Ak)x₀",
+        "Aᵏx₀+Bu(k)",
+        "Ax₀+Σu(j)"
+      ],
+      "correct": 0,
+      "hint": "Iterate recurrence.",
+      "solution": "Check k=1 gives Ax₀+Bu(0)."
+    },
+    {
+      "id": 251,
+      "batch": 51,
+      "prompt": "Lyapunov stability means?",
+      "options": [
+        "Small initial deviations stay small",
+        "Every trajectory reaches zero",
+        "Every trajectory grows",
+        "All inputs zero"
+      ],
+      "correct": 0,
+      "hint": "ε–δ.",
+      "solution": "For each ε>0 choose δ so ‖x₀‖<δ ⇒ ‖x(t)‖<ε for all t≥0."
+    },
+    {
+      "id": 252,
+      "batch": 51,
+      "prompt": "Asymptotic stability adds?",
+      "options": [
+        "Unbounded growth",
+        "Periodic motion required",
+        "Finite settling time",
+        "Convergence from a neighborhood"
+      ],
+      "correct": 3,
+      "hint": "Stability + attractivity.",
+      "solution": "Nearby trajectories approach equilibrium."
+    },
+    {
+      "id": 253,
+      "batch": 51,
+      "prompt": "Positive definite V?",
+      "options": [
+        "V(x)<0",
+        "V=0 always",
+        "V(0)=0,V(x)>0 away from 0",
+        "V(0)>0"
+      ],
+      "correct": 2,
+      "hint": "Energy-like.",
+      "solution": "Strictly positive outside equilibrium."
+    },
+    {
+      "id": 254,
+      "batch": 51,
+      "prompt": "V̇ along ẋ=f(x)?",
+      "options": [
+        "V(x)f(x) always",
+        "∇Vᵀf(x)",
+        "∂f/∂x",
+        "V(x+1)−V(x)"
+      ],
+      "correct": 1,
+      "hint": "Chain rule.",
+      "solution": "Sum ∂V/∂xᵢ fᵢ."
+    },
+    {
+      "id": 255,
+      "batch": 51,
+      "prompt": "V positive definite and V̇ negative definite near origin implies?",
+      "options": [
+        "Local asymptotic stability",
+        "Instability",
+        "Only marginal",
+        "No information"
+      ],
+      "correct": 0,
+      "hint": "Lyapunov sufficient theorem.",
+      "solution": "Strict decay certifies local convergence and stability."
+    },
+    {
+      "id": 256,
+      "batch": 52,
+      "prompt": "V̇ for ẋ=Ax?",
+      "options": [
+        "xᵀ(AᵀP+PA)x",
+        "xᵀ(AᵀPA−P)x",
+        "xᵀPx",
+        "xᵀ(A−P)x"
+      ],
+      "correct": 0,
+      "hint": "Product rule.",
+      "solution": "ẋᵀPx+xᵀPẋ."
+    },
+    {
+      "id": 257,
+      "batch": 52,
+      "prompt": "CT Lyapunov equation?",
+      "options": [
+        "AᵀPA−P=−Q",
+        "AP=Q",
+        "P+A=−Q",
+        "AᵀP+PA=−Q"
+      ],
+      "correct": 3,
+      "hint": "Set V̇=−xᵀQx.",
+      "solution": "P,Q positive definite certify Hurwitz."
+    },
+    {
+      "id": 258,
+      "batch": 52,
+      "prompt": "A=−2,Q=4 scalar. P?",
+      "options": [
+        "2",
+        "−1",
+        "1",
+        "4"
+      ],
+      "correct": 2,
+      "hint": "2AP=−Q.",
+      "solution": "−4P=−4."
+    },
+    {
+      "id": 259,
+      "batch": 52,
+      "prompt": "A=diag(−1,−2),Q=I. P?",
+      "options": [
+        "diag(2,4)",
+        "diag(1/2,1/4)",
+        "diag(−1/2,−1/4)",
+        "I"
+      ],
+      "correct": 1,
+      "hint": "2aᵢpᵢ=−1.",
+      "solution": "−2p₁=−1;−4p₂=−1."
+    },
+    {
+      "id": 260,
+      "batch": 52,
+      "prompt": "P=[[2,1],[1,2]] positive definite?",
+      "options": [
+        "Yes",
+        "No off-diagonal",
+        "No determinant negative",
+        "Only semidefinite"
+      ],
+      "correct": 0,
+      "hint": "Sylvester criterion.",
+      "solution": "2>0,det=3>0."
+    },
+    {
+      "id": 261,
+      "batch": 53,
+      "prompt": "ẋ=−x³,V=x²/2. V̇?",
+      "options": [
+        "−x⁴",
+        "−x²",
+        "x⁴",
+        "−3x²"
+      ],
+      "correct": 0,
+      "hint": "V′=x.",
+      "solution": "x(−x³)=−x⁴."
+    },
+    {
+      "id": 262,
+      "batch": 53,
+      "prompt": "Global asymptotic stability?",
+      "options": [
+        "No",
+        "Only unstable",
+        "Only marginal",
+        "Yes"
+      ],
+      "correct": 3,
+      "hint": "V radially unbounded, V̇ negative definite.",
+      "solution": "Global sufficient theorem applies."
+    },
+    {
+      "id": 263,
+      "batch": 53,
+      "prompt": "Spring-mass-damper energy V=(kx₁²+mx₂²)/2. V̇?",
+      "options": [
+        "−kx₁²",
+        "cx₂²",
+        "−cx₂²",
+        "−mx₁x₂"
+      ],
+      "correct": 2,
+      "hint": "m ẋ₂=−kx₁−cx₂.",
+      "solution": "kx₁x₂+x₂(−kx₁−cx₂)."
+    },
+    {
+      "id": 264,
+      "batch": 53,
+      "prompt": "For c>0, E={V̇=0}?",
+      "options": [
+        "Only x=0 immediately",
+        "{x:x₂=0}",
+        "{x:x₁=0}",
+        "All states"
+      ],
+      "correct": 1,
+      "hint": "−cx₂²=0.",
+      "solution": "Zero-velocity line."
+    },
+    {
+      "id": 265,
+      "batch": 53,
+      "prompt": "Largest invariant subset of E for k,m>0?",
+      "options": [
+        "{0}",
+        "Entire E",
+        "ℝ²",
+        "{x:x₁=1}"
+      ],
+      "correct": 0,
+      "hint": "Require ẋ₂=0 too.",
+      "solution": "x₂=0, ẋ₂=−kx₁/m ⇒ x₁=0; LaSalle."
+    },
+    {
+      "id": 266,
+      "batch": 54,
+      "prompt": "Lyapunov difference?",
+      "options": [
+        "V(x(k+1))−V(x(k))",
+        "dV/dt only",
+        "V(x(k))+V(x(k+1))",
+        "Ax"
+      ],
+      "correct": 0,
+      "hint": "Successive steps.",
+      "solution": "Negative difference means decrease."
+    },
+    {
+      "id": 267,
+      "batch": 54,
+      "prompt": "For x⁺=Ax,V=xᵀPx, ΔV?",
+      "options": [
+        "xᵀ(AᵀP+PA)x",
+        "xᵀPx",
+        "xᵀ(A−P)x",
+        "xᵀ(AᵀPA−P)x"
+      ],
+      "correct": 3,
+      "hint": "Insert Ax.",
+      "solution": "(Ax)ᵀP(Ax)−xᵀPx."
+    },
+    {
+      "id": 268,
+      "batch": 54,
+      "prompt": "Discrete Lyapunov equation?",
+      "options": [
+        "AᵀP+PA=−Q",
+        "AᵀPA+P=Q",
+        "AᵀPA−P=−Q",
+        "A−P=−Q"
+      ],
+      "correct": 2,
+      "hint": "Set difference negative definite.",
+      "solution": "P,Q≻0 certify Schur."
+    },
+    {
+      "id": 269,
+      "batch": 54,
+      "prompt": "A=.5,Q=3. P?",
+      "options": [
+        "3",
+        "4",
+        "−4",
+        "1"
+      ],
+      "correct": 1,
+      "hint": "(.25−1)P=−3.",
+      "solution": "−.75P=−3."
+    },
+    {
+      "id": 270,
+      "batch": 54,
+      "prompt": "x⁺=−x,V=x². ΔV, stability?",
+      "options": [
+        "0; marginal",
+        "−2x²; exponential",
+        "2x²; unstable",
+        "−x²; asymptotic"
+      ],
+      "correct": 0,
+      "hint": "Square −x.",
+      "solution": "Magnitude unchanged."
+    },
+    {
+      "id": 271,
+      "batch": 55,
+      "prompt": "Radially unbounded V?",
+      "options": [
+        "V→∞ as ‖x‖→∞",
+        "V→0 at infinity",
+        "V constant",
+        "V̇ positive"
+      ],
+      "correct": 0,
+      "hint": "Energy bounds norm.",
+      "solution": "Continuous radially unbounded V has compact sublevel sets."
+    },
+    {
+      "id": 272,
+      "batch": 55,
+      "prompt": "V positive definite, V̇≤0 implies generally?",
+      "options": [
+        "Always global asymptotic",
+        "Always unstable",
+        "Always finite-time",
+        "Stable, not necessarily asymptotic"
+      ],
+      "correct": 3,
+      "hint": "Undamped oscillator example.",
+      "solution": "Need extra invariance argument."
+    },
+    {
+      "id": 273,
+      "batch": 55,
+      "prompt": "LaSalle convergence target?",
+      "options": [
+        "Every point of E",
+        "Maximum V",
+        "Largest invariant subset of {V̇=0}",
+        "Arbitrary equilibrium"
+      ],
+      "correct": 2,
+      "hint": "Compact positively invariant set.",
+      "solution": "Invariant subset may be smaller than E."
+    },
+    {
+      "id": 274,
+      "batch": 55,
+      "prompt": "Hurwitz A and Q≻0 gives?",
+      "options": [
+        "Only P=0",
+        "Unique symmetric P≻0",
+        "Always indefinite",
+        "No solution"
+      ],
+      "correct": 1,
+      "hint": "Integral of e^(Aᵀt)Qe^(At).",
+      "solution": "Converges and solves CT equation."
+    },
+    {
+      "id": 275,
+      "batch": 55,
+      "prompt": "Schur A,Q≻0 gives P?",
+      "options": [
+        "Σⱼ₌₀∞(Aᵀ)ʲQAʲ",
+        "∫₀∞e^(At)Qdt",
+        "AᵀQ+A",
+        "Q−A"
+      ],
+      "correct": 0,
+      "hint": "Discrete sum.",
+      "solution": "Telescopes to AᵀPA−P=−Q."
+    },
+    {
+      "id": 276,
+      "batch": 56,
+      "prompt": "M=[[2,−3],[4,1]], λI−M?",
+      "options": [
+        "[[λ−2,3],[−4,λ−1]]",
+        "[[λ−2,−3],[4,λ−1]]",
+        "[[λ+2,3],[−4,λ+1]]",
+        "[[λ−2,0],[0,λ−1]]"
+      ],
+      "correct": 0,
+      "hint": "Subtract every entry.",
+      "solution": "0−(−3)=3;0−4=−4."
+    },
+    {
+      "id": 277,
+      "batch": 56,
+      "prompt": "M=[[2,1],[0,3]], λ=2 eigenvector?",
+      "options": [
+        "[0,1]ᵀ",
+        "[1,1]ᵀ",
+        "[0,0]ᵀ",
+        "[1,0]ᵀ"
+      ],
+      "correct": 3,
+      "hint": "(M−2I)v=0.",
+      "solution": "v₂=0, choose v₁=1."
+    },
+    {
+      "id": 278,
+      "batch": 56,
+      "prompt": "Fourth-order scalar ODE state count?",
+      "options": [
+        "3",
+        "5",
+        "4",
+        "1"
+      ],
+      "correct": 2,
+      "hint": "Orders 0 to 3.",
+      "solution": "Do not include highest derivative."
+    },
+    {
+      "id": 279,
+      "batch": 56,
+      "prompt": "Independent third-order and second-order equations: n?",
+      "options": [
+        "2",
+        "5",
+        "7",
+        "3"
+      ],
+      "correct": 1,
+      "hint": "Add orders.",
+      "solution": "3+2=5."
+    },
+    {
+      "id": 280,
+      "batch": 56,
+      "prompt": "Rearrange q̈+2q̇−3q=4r+u.",
+      "options": [
+        "q̈=−2q̇+3q+4r+u",
+        "q̈=−2q̇−3q−4r−u",
+        "q̈=2q̇−3q+4r+u",
+        "q̈=−2q̇+3q−4r+u"
+      ],
+      "correct": 0,
+      "hint": "Only moved terms change sign.",
+      "solution": "Subtract 2q̇ and add 3q."
+    },
+    {
+      "id": 281,
+      "batch": 57,
+      "prompt": "n=3,m=2,p=1. B dimension?",
+      "options": [
+        "3×2",
+        "2×3",
+        "3×1",
+        "1×2"
+      ],
+      "correct": 0,
+      "hint": "B maps inputs to state derivative.",
+      "solution": "n×m."
+    },
+    {
+      "id": 282,
+      "batch": 57,
+      "prompt": "C,D dimensions?",
+      "options": [
+        "3×1,2×1",
+        "2×3,3×2",
+        "3×3,2×2",
+        "1×3,1×2"
+      ],
+      "correct": 3,
+      "hint": "Outputs determine rows.",
+      "solution": "p×n,p×m."
+    },
+    {
+      "id": 283,
+      "batch": 57,
+      "prompt": "ẋ₁=x₂+2u; ẋ₂=−x₁+3u. B?",
+      "options": [
+        "[2,0]ᵀ",
+        "[0,3]ᵀ",
+        "[2,3]ᵀ",
+        "[1,1]ᵀ"
+      ],
+      "correct": 2,
+      "hint": "Input coefficients.",
+      "solution": "Bu=[2u,3u]ᵀ."
+    },
+    {
+      "id": 284,
+      "batch": 57,
+      "prompt": "x=[z,ż,z̈]ᵀ,y=2z̈−3u. C,D?",
+      "options": [
+        "[2,0,0],−3",
+        "[0,0,2],−3",
+        "[0,0,2],3",
+        "[0,2,0],0"
+      ],
+      "correct": 1,
+      "hint": "Output uses x₃.",
+      "solution": "y=2x₃−3u."
+    },
+    {
+      "id": 285,
+      "batch": 57,
+      "prompt": "Continuous u∈[−2,2], t≥0. Admissible functions?",
+      "options": [
+        "Continuous u:[0,∞)→[−2,2]",
+        "u:[−2,2]→[0,∞)",
+        "Integer u only",
+        "All real-valued functions"
+      ],
+      "correct": 0,
+      "hint": "Time domain, input range.",
+      "solution": "Continuous bounded functions."
+    },
+    {
+      "id": 286,
+      "batch": 58,
+      "prompt": "A=diag(−2,−3) CT stability?",
+      "options": [
+        "Exponential",
+        "Marginal",
+        "Unstable",
+        "Only BIBO"
+      ],
+      "correct": 0,
+      "hint": "Real parts negative.",
+      "solution": "Both modes decay."
+    },
+    {
+      "id": 287,
+      "batch": 58,
+      "prompt": "CT J₂(iω) at ω≠0?",
+      "options": [
+        "Marginal",
+        "Exponential",
+        "Always real",
+        "Unstable"
+      ],
+      "correct": 3,
+      "hint": "Defective boundary.",
+      "solution": "t e^(iωt) grows."
+    },
+    {
+      "id": 288,
+      "batch": 58,
+      "prompt": "ẋ=−2x+3u,y=4x+u. G?",
+      "options": [
+        "3/(s+2)",
+        "12/(s−2)+1",
+        "12/(s+2)+1",
+        "4/(s+2)"
+      ],
+      "correct": 2,
+      "hint": "C(sI−A)⁻¹B+D.",
+      "solution": "4·3/(s+2)+1."
+    },
+    {
+      "id": 289,
+      "batch": 58,
+      "prompt": "s³+2s²+3s+7 Hurwitz?",
+      "options": [
+        "Yes",
+        "No",
+        "Yes because coefficients positive",
+        "Yes because constant 7"
+      ],
+      "correct": 1,
+      "hint": "2·3>7?",
+      "solution": "6<7, Δ₂<0."
+    },
+    {
+      "id": 290,
+      "batch": 58,
+      "prompt": "ẋ=−3x,V=x². V̇?",
+      "options": [
+        "−6x²",
+        "−3x²",
+        "6x²",
+        "−9x²"
+      ],
+      "correct": 0,
+      "hint": "2x ẋ.",
+      "solution": "2x(−3x)=−6x²."
+    },
+    {
+      "id": 291,
+      "batch": 59,
+      "prompt": "A=diag(1,−2),B=[1,0]ᵀ CT stabilizable?",
+      "options": [
+        "Yes, inaccessible −2 stable",
+        "No rank B=1",
+        "No because λ=1",
+        "Always controllable"
+      ],
+      "correct": 0,
+      "hint": "Nonstable modes must be controllable.",
+      "solution": "λ=1 actuated; λ=−2 stable."
+    },
+    {
+      "id": 292,
+      "batch": 59,
+      "prompt": "A same,C=[0,1]. Detectable?",
+      "options": [
+        "Yes",
+        "Yes since rank C=1",
+        "Yes since −2 stable",
+        "No, hidden λ=1 unstable"
+      ],
+      "correct": 3,
+      "hint": "Check hidden mode.",
+      "solution": "First state invisible and grows."
+    },
+    {
+      "id": 293,
+      "batch": 59,
+      "prompt": "Discrete λ=−1.1 stability?",
+      "options": [
+        "Exponential",
+        "Marginal",
+        "Unstable",
+        "Stable because negative"
+      ],
+      "correct": 2,
+      "hint": "Magnitude 1.1.",
+      "solution": "Outside circle."
+    },
+    {
+      "id": 294,
+      "batch": 59,
+      "prompt": "x⁺=.5x+u,u=2,x₀=0. x(2)?",
+      "options": [
+        "2",
+        "3",
+        "4",
+        "1"
+      ],
+      "correct": 1,
+      "hint": "Iterate twice.",
+      "solution": "x₁=2,x₂=3."
+    },
+    {
+      "id": 295,
+      "batch": 59,
+      "prompt": "A=.5,P=2. ΔV?",
+      "options": [
+        "−1.5x²",
+        "−x²",
+        "1.5x²",
+        "−2x²"
+      ],
+      "correct": 0,
+      "hint": "(.25−1)P.",
+      "solution": "−.75·2=−1.5."
+    },
+    {
+      "id": 296,
+      "batch": 60,
+      "prompt": "Spectrum vs radius?",
+      "options": [
+        "Set of eigenvalues; max magnitude",
+        "Both matrices",
+        "Radius=trace",
+        "Spectrum=max real part"
+      ],
+      "correct": 0,
+      "hint": "Set vs scalar.",
+      "solution": "σ={λ},ρ=max magnitude."
+    },
+    {
+      "id": 297,
+      "batch": 60,
+      "prompt": "CT λ=−2,h=.5 maps to?",
+      "options": [
+        "−1",
+        "−4",
+        "e",
+        "e⁻¹"
+      ],
+      "correct": 3,
+      "hint": "z=e^(λh).",
+      "solution": "e^(−1) inside unit disk."
+    },
+    {
+      "id": 298,
+      "batch": 60,
+      "prompt": "Double integrator CT desired −2,−4. K?",
+      "options": [
+        "[6,8]",
+        "[−8,−6]",
+        "[8,6]",
+        "[2,4]"
+      ],
+      "correct": 2,
+      "hint": "(s+2)(s+4).",
+      "solution": "s²+6s+8."
+    },
+    {
+      "id": 299,
+      "batch": 60,
+      "prompt": "x⁺=1.2x+2u, u=−kx, desired .3. k?",
+      "options": [
+        ".9",
+        ".45",
+        "−.45",
+        ".15"
+      ],
+      "correct": 1,
+      "hint": "1.2−2k=.3.",
+      "solution": "2k=.9⇒k=.45."
+    },
+    {
+      "id": 300,
+      "batch": 60,
+      "prompt": "Both controller and observer blocks stable implies?",
+      "options": [
+        "Augmented exponential stability, noise-free exact model",
+        "Always unstable",
+        "Only if K=L",
+        "Only if B=C"
+      ],
+      "correct": 0,
+      "hint": "Block triangular.",
+      "solution": "Union of stable spectra."
+    }
+  ]
+}
